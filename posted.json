@@ -1778,5 +1778,21 @@
   "media_id": "18112067579207854",
   "file": "posts/2026-11-28/utd_brentford_predict_story.jpg",
   "time": "2026-11-28T16:20+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "story",
+  "story": "Live story: Al Ettifaq 1-1 Al Hilal, SPL MD13, 1st half ~43' (Watkins 30' Hilal, Medran 40' Ettifaq) - ESPN, 365Scores",
+  "media_id": "18130514722895731",
+  "file": "posts/2026-11-28/ettifaq_hilal_live_story.jpg",
+  "time": "2026-11-28T17:20+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "reel",
+  "story": "Match reel FT: Al Hazem 0-1 Al Nassr, SPL MD13 (Samu Costa 26'); Nassr 31 pts, Hazem 10 - Asharq Sports, Akhbaar24 (+Vetogate). From retry queue.",
+  "media_id": "18159066724540809",
+  "file": "posts/2026-11-28/hazem_nassr_ft_reel.mp4",
+  "time": "2026-11-28T17:22+02:00"
  }
 ]
