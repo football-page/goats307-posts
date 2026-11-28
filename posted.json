@@ -1840,5 +1840,29 @@
   "story": "Story: prediction card 'who will win?' Real Madrid v Alaves, LaLiga MD14, Sat 28 Nov 23:00 Mecca (no betting/odds)",
   "media_id": "18118509644332094",
   "published_at": "2026-11-28T20:30+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "story",
+  "story": "Story-only FT: Hamburg 0-0 Bayern, Bundesliga, 28 Nov; Bayern 2nd - ESPN, Khel Now (VAVEL)",
+  "media_id": "18121484455799261",
+  "file": "posts/2026-11-28/hamburg_bayern_story.jpg",
+  "time": "2026-11-28T21:35+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "story",
+  "story": "Story-only FT: Pyramids 2-0 Maghreb Fes (MAS), CAF CL Group D MD1, 28 Nov (Abdelrahman Magdy 57', Ahmed Abdelkader 90+2) - Le360, Afreeque, Pan Africa Football",
+  "media_id": "18074950790787461",
+  "file": "posts/2026-11-28/pyramids_fes_story.jpg",
+  "time": "2026-11-28T21:35+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "feed",
+  "story": "FT Zamalek 1-0 Club Africain, CAF CL group stage MD1, 28 Nov (Chico Banza early goal; minute omitted - one source); Zamalek & MC Alger 3 pts - 365Scores, Ahram Gate (+ahlmasrnews, sinai.news)",
+  "media_id": "18125564927291250",
+  "file": "posts/2026-11-28/zamalek_africain_ft.jpg",
+  "time": "2026-11-28T21:37+02:00"
  }
 ]
