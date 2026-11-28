@@ -3,7 +3,7 @@
   "date": "2026-11-28",
   "item": "Real Madrid v Alaves, LaLiga MD14, kicked off 22:00 Hebron (23:00 Mecca) - live/FT score",
   "kind": "live",
-  "reason": "22:00 run: match just started; no two live sources with a fresh in-play score (VAVEL stale pre-match, 365Scores no score, LiveScore page showed data not verifiable as this fixture)",
+  "reason": "22:00 run: match just started; no two live sources with a fresh in-play score (VAVEL stale pre-match, 365Scores no score, LiveScore page showed data not verifiable as this fixture); 23:00 run: ESPN + En Son Dakika agree 0-1 Alaves (Toni Martinez 22') but both stale at 23', no fresh source (beIN failed, TNT region-blocked, ESPN commentary permission timeout). Feed cap 10/10 reached -> FT must go as Story-only in 00:00 run",
   "added_at": "2026-11-28T22:15+02:00"
  }
 ]
