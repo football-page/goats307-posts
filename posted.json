@@ -1794,5 +1794,21 @@
   "media_id": "18159066724540809",
   "file": "posts/2026-11-28/hazem_nassr_ft_reel.mp4",
   "time": "2026-11-28T17:22+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "story",
+  "story": "Story-only FT: Real Betis 0-1 Rayo Vallecano, LaLiga MD14, 28 Nov (2nd-half goal; scorer omitted - not confirmed) - ESPN, Flashscore (+LaLiga.com 0-0 at 65')",
+  "media_id": "17887170051527408",
+  "file": "posts/2026-11-28/betis_rayo_story.jpg",
+  "time": "2026-11-28T18:30+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "feed",
+  "story": "FT Young Africans 0-1 MC Alger, CAF Champions League group stage MD1 (Zamalek/Club Africain group), 90th-minute winner in Tanzania (scorer omitted - single source) - Al Jazeera, Football Tunisien (+Ahram/El Watan headlines)",
+  "media_id": "18198962020396563",
+  "file": "posts/2026-11-28/mca_yanga_ft.jpg",
+  "time": "2026-11-28T18:30+02:00"
  }
 ]
