@@ -3,7 +3,14 @@
   "date": "2026-11-28",
   "item": "Barca final training Sat 28 Nov before Deportivo: Christensen & Rodri back, Balde & Bernal absent, Orian Goren (17) called up",
   "kind": "news",
-  "reason": "Only Barca Universal (Yahoo syndicates it) readable; Tribuna/LiveScore fetch failed - wait for official squad list; 15:00 run: official Deportivo squad list not yet published, still waiting; 16:00 run: no official squad list found yet, still waiting; 17:00 run: still no official squad list, still waiting",
+  "reason": "Only Barca Universal (Yahoo syndicates it) readable; Tribuna/LiveScore fetch failed - wait for official squad list; 15:00 run: official Deportivo squad list not yet published, still waiting; 16:00 run: no official squad list found yet, still waiting; 17:00 run: still no official squad list, still waiting; 18:00 run: still no official squad list, still waiting",
   "added_at": "2026-11-28T14:15+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "item": "FT result Al Ettifaq v Al Hilal (SPL MD13); 1-1 at HT (Watkins 30', Medran 40')",
+  "kind": "result",
+  "reason": "18:00 run: match finishing ~18:15 Hebron, no source yet showing full time (al-ain/vetogate HT only, ESPN.com needed permission)",
+  "added_at": "2026-11-28T18:25+02:00"
  }
 ]
