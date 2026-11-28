@@ -1,0 +1,72 @@
+{
+ "title": "صلاح ضد محرز",
+ "subtitle": "صراع نجمي العرب بالألقاب",
+ "theme": "green",
+ "slide_seconds": 3.8,
+ "slides": [
+  {
+   "tag": "مواجهة بالأرقام",
+   "theme": "red",
+   "headline": "ألقاب الدوري الإنجليزي",
+   "home": "صلاح",
+   "away": "محرز",
+   "home_score": "2",
+   "away_score": "5",
+   "status": "ألقاب",
+   "facts": [
+    "صلاح: لقبا 2020 و2025 مع ليفربول",
+    "محرز: لقب مع ليستر وأربعة مع السيتي"
+   ],
+   "source": "Premier League، SI، Wikipedia",
+   "date": "حتى 28.11.2026"
+  },
+  {
+   "tag": "مواجهة بالأرقام",
+   "theme": "blue",
+   "headline": "دوري أبطال أوروبا",
+   "home": "صلاح",
+   "away": "محرز",
+   "home_score": "1",
+   "away_score": "1",
+   "status": "ألقاب",
+   "facts": [
+    "صلاح: 2019 مع ليفربول",
+    "محرز: 2023 مع مانشستر سيتي"
+   ],
+   "source": "SI، Goal، SceneNow",
+   "date": "حتى 28.11.2026"
+  },
+  {
+   "tag": "مواجهة بالأرقام",
+   "theme": "gold",
+   "headline": "كأس أمم أفريقيا",
+   "home": "صلاح",
+   "away": "محرز",
+   "home_score": "0",
+   "away_score": "1",
+   "status": "ألقاب",
+   "facts": [
+    "محرز قاد الجزائر للقب 2019",
+    "صلاح ما زال يبحث عن اللقب الأول"
+   ],
+   "source": "The National، Gulf News، Wikipedia",
+   "date": "حتى 28.11.2026"
+  },
+  {
+   "tag": "مواجهة بالأرقام",
+   "theme": "purple",
+   "headline": "جائزة أفضل لاعب PFA",
+   "home": "صلاح",
+   "away": "محرز",
+   "home_score": "3",
+   "away_score": "1",
+   "status": "جوائز",
+   "facts": [
+    "صلاح: أعوام 2018 و2022 و2025",
+    "محرز: عام 2016 كأول أفريقي يفوز بها"
+   ],
+   "source": "Al Jazeera، SI، Africanews",
+   "date": "حتى 28.11.2026"
+  }
+ ]
+}
