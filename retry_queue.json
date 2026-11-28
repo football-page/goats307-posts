@@ -1,9 +1,9 @@
 [
  {
   "date": "2026-11-28",
-  "item": "Barca final training Sat 28 Nov before Deportivo: Christensen & Rodri back, Balde & Bernal absent, Orian Goren (17) called up",
-  "kind": "news",
-  "reason": "Only Barca Universal (Yahoo syndicates it) readable; Tribuna/LiveScore fetch failed - wait for official squad list; 15:00 run: official Deportivo squad list not yet published, still waiting; 16:00 run: no official squad list found yet, still waiting; 17:00 run: still no official squad list, still waiting; 18:00 run: still no official squad list, still waiting; 19:00 run: still no official squad list, still waiting; 20:00 run: still no official squad list, still waiting; 21:00 run: still no official squad list, still waiting",
-  "added_at": "2026-11-28T14:15+02:00"
+  "item": "Real Madrid v Alaves, LaLiga MD14, kicked off 22:00 Hebron (23:00 Mecca) - live/FT score",
+  "kind": "live",
+  "reason": "22:00 run: match just started; no two live sources with a fresh in-play score (VAVEL stale pre-match, 365Scores no score, LiveScore page showed data not verifiable as this fixture)",
+  "added_at": "2026-11-28T22:15+02:00"
  }
 ]
