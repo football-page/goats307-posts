@@ -1810,5 +1810,21 @@
   "media_id": "18198962020396563",
   "file": "posts/2026-11-28/mca_yanga_ft.jpg",
   "time": "2026-11-28T18:30+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "story",
+  "story": "Story-only FT: Man Utd 0-4 Brentford, PL, 28 Nov (Callum Wilson 2, Ajer, Schade; minutes omitted - one source only) - Khel Now, The Peoples Person (+ESPN search title, Masrawy widget)",
+  "media_id": "18351680731255090",
+  "file": "posts/2026-11-28/utd_brentford_ft_story.jpg",
+  "time": "2026-11-28T19:25+02:00"
+ },
+ {
+  "date": "2026-11-28",
+  "type": "feed",
+  "story": "FT Al Ettifaq 1-3 Al Hilal, SPL MD13, 28 Nov (Watkins 30' & 73', Milinkovic-Savic 61' FK; Medran 40'); Hilal top with 33 pts - Asharq Sports, Masrawy (+Akhbaar24 score)",
+  "media_id": "17914986096566067",
+  "file": "posts/2026-11-28/ettifaq_hilal_ft.jpg",
+  "time": "2026-11-28T19:25+02:00"
  }
 ]
