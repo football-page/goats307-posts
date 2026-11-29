@@ -1896,5 +1896,21 @@
   "media_id": "18111834275310513",
   "file": "posts/2026-11-29/reel_roundup_2911.mp4",
   "time": "2026-11-29T01:10+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story",
+  "story": "Story-only: Sunday 29 Nov fixtures (Mecca): Everton v Liverpool 15:00, Deportivo v Barcelona 18:15, Arsenal v Man City 19:30 - Sport News Africa, SI, fcbarcelona.com",
+  "media_id": "17914091517657890",
+  "file": "posts/2026-11-29/today_fixtures_2911_story.jpg",
+  "time": "2026-11-29T12:25+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "feed",
+  "story": "Preview Arsenal v Man City, PL MD12, Sun 29 Nov 19:30 Mecca, Emirates; Arsenal top 28 pts (11), 6 clear; City 3rd 22 level with Brighton - mancity.com, Sport News Africa (+littlebigreddot)",
+  "media_id": "18131119096987670",
+  "file": "posts/2026-11-29/arsenal_city_preview.jpg",
+  "time": "2026-11-29T12:25+02:00"
  }
 ]
