@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "date": "2026-11-29",
+  "item": "Deportivo v Barcelona, LaLiga MD14 (KO 17:15 Hebron) - live score / FT",
+  "kind": "live",
+  "reason": "17:00 run: match just kicked off; no live source updated within 10 min could be read (Sofascore/Blaugranes blocked, FotMob/VAVEL pre-match snapshots)",
+  "added_at": "2026-11-29T17:30+02:00"
+ }
+]
