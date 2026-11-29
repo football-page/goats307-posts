@@ -2062,5 +2062,21 @@
   "media_id": null,
   "file": "posts/2026-11-29/roma_monza_story.jpg",
   "time": "2026-11-29T23:25+02:00"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "story",
+  "story": "Story-only FT: Real Sociedad 2-4 Sevilla, LaLiga MD14, 29 Nov (Sevilla: F. Correia, R. Vargas 37', Fofana, Isaac Romero; RS: Sucic, Dani Diaz; other minutes omitted) - El Sevillista, Andalucia Informacion (+ElDesmarque). Resolves retry item.",
+  "media_id": "17920678488534957",
+  "file": "posts/2026-11-30/sociedad_sevilla_story.jpg",
+  "time": "2026-11-30T00:35+02:00"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "feed",
+  "story": "FT Como 3-0 Juventus, Serie A MD13, 29 Nov (Nico Paz free-kick before HT, Douvikas 2 in 2nd half - minutes omitted, one source); Kolo Muani red 5' - juventus.com, Yahoo Sports (+ESPN, Eurosport). Resolves retry item.",
+  "media_id": "18102858572402103",
+  "file": "posts/2026-11-30/como_juve_ft.jpg",
+  "time": "2026-11-30T00:35+02:00"
  }
 ]
