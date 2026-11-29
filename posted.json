@@ -1965,5 +1965,29 @@
   "story": "Story-only FT: Leeds 3-0 Coventry, PL, 28 Nov (Calvert-Lewin before HT - minute 40/41 differs, omitted; Longstaff 2, 2nd at 66'); HT 2-0 - ESPN, leedsunited.com, Guardian/AOL",
   "media_id": "17929411215205339",
   "time": "2026-11-29T17:35+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story",
+  "story": "Live HT story: Deportivo 1-2 Barcelona, LaLiga MD14, 29 Nov (Yamal, Aubameyang, Olmo - minutes omitted, sources differ by 1') - Riazor.org (updated 17:07 CET), ESPN, VAVEL. Resolves retry item.",
+  "media_id": "17947101672094696",
+  "file": "posts/2026-11-29/depor_barca_ht_story.jpg",
+  "time": "2026-11-29T18:20+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story",
+  "story": "Story-only FT: Udinese 1-0 Fiorentina, Serie A MD13, 29 Nov (scorer omitted - one source) - Football Italia, BozokMedia",
+  "media_id": "18190961677418613",
+  "file": "posts/2026-11-29/udinese_fiorentina_story.jpg",
+  "time": "2026-11-29T18:40+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "feed",
+  "story": "FT Al Ahli 3-1 Al Taawoun, SPL MD13, 28 Nov (Bajrami 39'; Toney 45+2' & 72' pen, Matheus late - minute 88/89 omitted); Ahli 4th 27 pts; Toney league top scorer - Asharq, Sabq, Alsaudi News",
+  "media_id": "17986862867901107",
+  "file": "posts/2026-11-29/ahli_taawoun_ft.jpg",
+  "time": "2026-11-29T18:40+02:00"
  }
 ]
