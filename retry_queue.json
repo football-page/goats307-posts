@@ -1,9 +1,9 @@
 [
  {
   "date": "2026-11-29",
-  "item": "FT Deportivo v Barcelona, LaLiga MD14 (last seen 1-4 at 84': Yamal, Aubameyang, Olmo, Raphinha 50', Raphinha ~82'; De Jong off injured ~64')",
+  "item": "Arsenal v Man City, PL MD12 (Haaland 34', Havertz 40' per VAVEL at HT 1-1; search title suggests 1-2 later)",
   "kind": "result",
-  "reason": "No source yet shows the final whistle (fetched pages stale/live at 84'); 2nd Raphinha goal only in one live source; 365Scores post-match piece says 1-4 (Barca 39 pts, 5 clear of Atletico) but looks auto-generated - needs a 2nd FT source",
-  "added_at": "2026-11-29T19:25+02:00"
+  "reason": "20:00 run: no live source updated within 10 min (VAVEL stale at HT, ESPN cache 0-0 at 12', Sky blog unavailable) - re-check as FT result",
+  "added_at": "2026-11-29T20:20+02:00"
  }
 ]
