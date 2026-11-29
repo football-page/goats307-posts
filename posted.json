@@ -1912,5 +1912,21 @@
   "media_id": "18131119096987670",
   "file": "posts/2026-11-29/arsenal_city_preview.jpg",
   "time": "2026-11-29T12:25+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story",
+  "story": "Story-only: prediction card 'who will win?' Deportivo v Barcelona, LaLiga MD14, Sun 29 Nov 18:15 Mecca (no betting/odds)",
+  "media_id": "18134982871747227",
+  "file": "posts/2026-11-29/depor_barca_predict_story.jpg",
+  "time": "2026-11-29T13:20+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "feed",
+  "story": "FT Inter 4-0 Genoa, Serie A MD13, 28 Nov (Lautaro 30', Thuram 40' & 54', Sucic pen before HT - minute omitted, sources differ); Inter 2nd 32 pts, 3 behind leaders Lazio - RT Arabic, Maspero (+Vetogate). From retry queue.",
+  "media_id": "18079742528731929",
+  "file": "posts/2026-11-29/inter_genoa_ft.jpg",
+  "time": "2026-11-29T13:20+02:00"
  }
 ]
