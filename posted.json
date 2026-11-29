@@ -2046,5 +2046,21 @@
   "media_id": "18080705843443212",
   "file": "posts/2026-11-29/sassuolo_napoli_story.jpg",
   "time": "2026-11-29T22:17+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story",
+  "story": "Story-only news: Kolo Muani (Juventus) straight red after 5 minutes v Como, Serie A MD13, 29 Nov, reaction towards Alex Valle - Il Messaggero, Tuttomercatoweb (+Leggo, Il Fatto Quotidiano); final score not included",
+  "media_id": "18210338770374776",
+  "file": "posts/2026-11-29/kolo_muani_red_story.jpg",
+  "time": "2026-11-29T23:25+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story_failed",
+  "story": "NOT CONFIRMED PUBLISHED: Story-only FT Roma 4-0 Monza (Malen, Soule 2, Castro; Roma 2nd 33 pts) - ANSA, Sky Sport, DAZN, AGI. create_story returned 'media not found' error; retry blocked to avoid a duplicate. Check the account before reposting.",
+  "media_id": null,
+  "file": "posts/2026-11-29/roma_monza_story.jpg",
+  "time": "2026-11-29T23:25+02:00"
  }
 ]
