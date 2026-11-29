@@ -1,0 +1,77 @@
+{
+ "title": "أبرز نتائج الليلة",
+ "subtitle": "الأحد 29.11.2026",
+ "theme": "gold",
+ "slides": [
+  {
+   "tag": "الدوري الإسباني",
+   "theme": "blue",
+   "headline": "هاتريك رافينيا وخماسية لبرشلونة",
+   "home": "ديبورتيفو",
+   "away": "برشلونة",
+   "home_score": 1,
+   "away_score": 5,
+   "facts": [
+    "برشلونة يبتعد في الصدارة بـ39 نقطة"
+   ],
+   "source": "OKDiario، Mundiario",
+   "date": "29.11.2026"
+  },
+  {
+   "tag": "الدوري الإنجليزي",
+   "theme": "red",
+   "headline": "تعادل مثير في قمة الإمارات",
+   "home": "أرسنال",
+   "away": "مان سيتي",
+   "home_score": 2,
+   "away_score": 2,
+   "facts": [
+    "أرسنال يبقى في الصدارة بفارق 6 نقاط"
+   ],
+   "source": "Sky Sports، الجزيرة",
+   "date": "29.11.2026"
+  },
+  {
+   "tag": "الدوري الإيطالي",
+   "theme": "green",
+   "headline": "كومو يكتسح يوفنتوس",
+   "home": "كومو",
+   "away": "يوفنتوس",
+   "home_score": 3,
+   "away_score": 0,
+   "facts": [
+    "نيكو باز وثنائية لدوفيكاس"
+   ],
+   "source": "juventus.com، Yahoo Sports",
+   "date": "29.11.2026"
+  },
+  {
+   "tag": "الدوري الإيطالي",
+   "theme": "purple",
+   "headline": "روما يكتسح مونزا برباعية",
+   "home": "روما",
+   "away": "مونزا",
+   "home_score": 4,
+   "away_score": 0,
+   "facts": [
+    "روما ثانياً برصيد 33 نقطة"
+   ],
+   "source": "ANSA، Sky Sport",
+   "date": "29.11.2026"
+  },
+  {
+   "tag": "الدوري الإنجليزي",
+   "theme": "gold",
+   "headline": "تعادل في ديربي ميرسيسايد",
+   "home": "إيفرتون",
+   "away": "ليفربول",
+   "home_score": 1,
+   "away_score": 1,
+   "facts": [
+    "سوبوسلاي يسجل لليفربول مبكراً"
+   ],
+   "source": "فيتو، Hayters",
+   "date": "29.11.2026"
+  }
+ ]
+}
