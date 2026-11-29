@@ -64,5 +64,15 @@
   "status": "answered",
   "media_id": "17946162393101151",
   "answer_story_media_id": "17964247785257576"
+ },
+ {
+  "date": "2026-11-29",
+  "spec": "quizzes/quiz_07_bergkamp_argentina_1998.json",
+  "video": "posts/2026-11-29/quiz_07.mp4",
+  "goal": "Dennis Bergkamp winner in the 90th (penultimate) minute, World Cup 1998 quarter-final, 4 July 1998, Stade Velodrome Marseille; long pass from Frank de Boer, three touches: right-foot control, inside touch past Roberto Ayala, outside-of-right-foot finish past Carlos Roa; Netherlands 2-1 Argentina (Kluivert 12', C. Lopez 17')",
+  "answer": "دينيس بيركامب",
+  "answer_sources": "Irish Times (Rob Smyth, 'World Cup moments'), arsenal.com ('Remembering Bergkamp's iconic World Cup 98 goal'), football.co.uk / 90min (Netherlands 2-1 Argentina)",
+  "status": "published",
+  "media_id": "17887458201627055"
  }
 ]
