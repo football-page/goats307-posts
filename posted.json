@@ -1928,5 +1928,21 @@
   "media_id": "18079742528731929",
   "file": "posts/2026-11-29/inter_genoa_ft.jpg",
   "time": "2026-11-29T13:20+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "story",
+  "story": "Story-only: today's match card Como v Juventus, Serie A MD13, Sun 29 Nov 22:45 Mecca (20:45 CET) - juventus.com, Diretta.it (ANSA)",
+  "media_id": "17875868235649083",
+  "file": "posts/2026-11-29/como_juve_kickoff_story.jpg",
+  "time": "2026-11-29T14:35+02:00"
+ },
+ {
+  "date": "2026-11-29",
+  "type": "feed",
+  "story": "FT Torino 1-2 Lazio, Serie A MD13, 28 Nov (Provstgaard 42', Isaksen 44'; Che Adams 62'); Lazio top 35 pts (gap to 2nd omitted - sources differ) - Vetogate, Cairo24 (+Xinhua score)",
+  "media_id": "17919891780545456",
+  "file": "posts/2026-11-29/torino_lazio_ft.jpg",
+  "time": "2026-11-29T14:35+02:00"
  }
 ]
