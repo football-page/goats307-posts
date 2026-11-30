@@ -2118,5 +2118,21 @@
   "media_id": "17965204295998173",
   "file": "posts/2026-11-30/u17_arabs_today.jpg",
   "time": "2026-11-30T12:45+02:00"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "story",
+  "story": "Story-only: Serie A table after MD13 (Milan, Atalanta to play 30 Nov): Lazio 35, Roma 33, Inter 32, Como 29 - Gazzetta delle Valli, La Voce d'Italia (+Napolicalcio24)",
+  "media_id": "18141485812734283",
+  "file": "posts/2026-11-30/seriea_table_md13_story.jpg",
+  "time": "2026-11-30T13:25+02:00"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "story",
+  "story": "Story-only: LaLiga top 4 after MD14: Barca 39, Atletico 34, Real Madrid 33, Betis 27 (all 14 games); Barca 5 clear - El Espectador, Dongqiudi",
+  "media_id": "18116759621130192",
+  "file": "posts/2026-11-30/laliga_table_md14_story.jpg",
+  "time": "2026-11-30T13:26+02:00"
  }
 ]
