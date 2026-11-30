@@ -3,14 +3,7 @@
   "date": "2026-11-30",
   "item": "Barcelona: Frenkie de Jong calf injury v Deportivo - official diagnosis/time out after Monday tests",
   "kind": "news",
-  "reason": "Only Flick's post-match 'seems like an injury' (Goal/ESPN) and radio reports of ~1 month; waiting for official club medical update + 2nd source; 13:00 re-check: reports say club decided against tests, still no official diagnosis; 14:00 re-check: still only 'fear'/radio reports (Yahoo, Tribuna, beIN), no official diagnosis; 15:00 re-check: still only Flick's 'calf' comments + reports of ~1 month (Particle, AfricaSoccer), no official club diagnosis; 16:00 re-check: only club's 16 Nov obturator update found (old), still no official diagnosis for the Deportivo injury; 17:00 re-check: still only old Nov injury reports in search, no official diagnosis; 19:00 re-check: no new official diagnosis found",
+  "reason": "Only Flick's post-match 'seems like an injury' (Goal/ESPN) and radio reports of ~1 month; waiting for official club medical update + 2nd source; 13:00 re-check: reports say club decided against tests, still no official diagnosis; 14:00 re-check: still only 'fear'/radio reports (Yahoo, Tribuna, beIN), no official diagnosis; 15:00 re-check: still only Flick's 'calf' comments + reports of ~1 month (Particle, AfricaSoccer), no official club diagnosis; 16:00 re-check: only club's 16 Nov obturator update found (old), still no official diagnosis for the Deportivo injury; 17:00 re-check: still only old Nov injury reports in search, no official diagnosis; 19:00 re-check: no new official diagnosis found; 20:00 re-check: no new official diagnosis (not re-searched beyond match reports)",
   "added_at": "2026-11-30T12:35+02:00"
- },
- {
-  "date": "2026-11-30",
-  "item": "Live/FT: Chile U17 v Morocco U17, U-17 World Cup R32 (FotMob+LiveScore at ~79': 1-4 MAR; Perez 8' CHI; Lougmani 22', El Khazri 44', El Aoud 68', Rabbaj 76' MAR; Chile red card Paez ~37')",
-  "kind": "live",
-  "reason": "18:15 Hebron: no live source updated within ~10 min (ESPN snapshot stale at 24', VAVEL/Fox pre-match). Post FT result card once 2 sources confirm; 19:00 re-check: FotMob+LiveScore agree 1-4 at 79' but cached copies (same snapshot ~15 min apart), not fresh enough for a live Story and no FT report yet -> post FT result card in 20:00 run once 2 sources confirm full time",
-  "added_at": "2026-11-30T18:20+02:00"
  }
 ]
