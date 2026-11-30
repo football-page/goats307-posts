@@ -2215,5 +2215,21 @@
   "media_id": "18123109325040538",
   "file": "posts/2026-11-30/goztepe_trabzon_ft_story.jpg",
   "time": "2026-11-30T21:25+02:00"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "story",
+  "story": "Story-only LIVE: Cagliari 0-1 Milan, Serie A MD13, first half (Rabiot 8' after Caprile error) - Football Italia, SempreMilan (both updated ~22:06 Hebron)",
+  "media_id": "18038134373898389",
+  "file": "posts/2026-11-30/cagliari_milan_live_story.jpg",
+  "time": "2026-11-30T22:09+02:00"
+ },
+ {
+  "date": "2026-11-30",
+  "type": "story",
+  "story": "Story-only FT: Besiktas 1-1 Galatasaray, Super Lig MD13, 30 Nov (Baris Alper Yilmaz 17' GS; Vlahovic 31' BJK, assist Orkun Kokcu); Galatasaray 32 pts, 1 clear of Trabzonspor - Cumhuriyet, Politikam, Haber Gazetesi (from retry queue)",
+  "media_id": "17968222431081932",
+  "file": "posts/2026-11-30/besiktas_gala_ft_story.jpg",
+  "time": "2026-11-30T22:10+02:00"
  }
 ]
