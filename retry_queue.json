@@ -8,9 +8,9 @@
  },
  {
   "date": "2026-11-30",
-  "item": "Live/FT: Belgium U17 v Saudi Arabia U17, U-17 World Cup R32 (ESPN 38': Belgium 1-0, Driessen 34')",
+  "item": "Live/FT: Chile U17 v Morocco U17, U-17 World Cup R32 (ESPN snapshot 24': 1-1, Amaro Perez 8' CHI, Rami Lougmani 22' MAR; Btolat video confirms 1-1)",
   "kind": "live",
-  "reason": "Only ESPN had live data at 16:15 Hebron; Fox Sports, Flashscore, 7msport empty, SofaScore failed - no 2nd live source. Post FT result card once 2 sources confirm; 17:00 re-check: ESPN page still stale at 38' 1-0, no FT in any 2nd source yet (OneFootball fetch failed)",
-  "added_at": "2026-11-30T16:20+02:00"
+  "reason": "18:15 Hebron: no live source updated within ~10 min (ESPN snapshot stale at 24', VAVEL/Fox pre-match). Post FT result card once 2 sources confirm",
+  "added_at": "2026-11-30T18:20+02:00"
  }
 ]
