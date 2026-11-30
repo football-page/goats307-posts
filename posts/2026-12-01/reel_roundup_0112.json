@@ -1,0 +1,22 @@
+{
+ "title": "أبرز نتائج الليلة",
+ "subtitle": "الإثنين 30.11.2026",
+ "theme": "gold",
+ "slides": [
+  {"tag": "الدوري الإيطالي", "theme": "red", "headline": "رابيو يقود ميلان للفوز في سردينيا",
+   "home": "كالياري", "away": "ميلان", "home_score": 0, "away_score": 1,
+   "facts": ["رابيو 8' بعد خطأ من الحارس كابريلي"], "source": "Football Italia، Adnkronos", "date": "30.11.2026"},
+  {"tag": "ديربي إسطنبول", "theme": "purple", "headline": "تعادل في الديربي وغلطة سراي متصدر",
+   "home": "بشكتاش", "away": "غلطة سراي", "home_score": 1, "away_score": 1,
+   "facts": ["فلاهوفيتش يعادل لبشكتاش 31'"], "source": "Cumhuriyet، Politikam", "date": "30.11.2026"},
+  {"tag": "كأس العالم للناشئين", "theme": "green", "headline": "أشبال الأطلس إلى ثمن النهائي",
+   "home": "تشيلي", "away": "المغرب", "home_score": 1, "away_score": 4,
+   "facts": ["رباعية مغربية بعد التأخر بهدف"], "source": "ESPN، Morocco World News", "date": "30.11.2026"},
+  {"tag": "الدوري التركي", "theme": "blue", "headline": "صلاح يصنع وطرابزون سبور يفوز",
+   "home": "غوزتيبه", "away": "طرابزون", "home_score": 0, "away_score": 1,
+   "facts": ["موتشي 47' بعد عرضية من صلاح"], "source": "Haberler، Kantan News", "date": "30.11.2026"},
+  {"tag": "الدوري الإيطالي", "theme": "gold", "headline": "أتالانتا يحسمها مبكراً في ليتشي",
+   "home": "ليتشي", "away": "أتالانتا", "home_score": 1, "away_score": 2,
+   "facts": ["هدفان في أول 6 دقائق لأتالانتا"], "source": "Corriere dello Sport، Adnkronos", "date": "30.11.2026"}
+ ]
+}
