@@ -3,14 +3,14 @@
   "date": "2026-11-30",
   "item": "Barcelona: Frenkie de Jong calf injury v Deportivo - official diagnosis/time out after Monday tests",
   "kind": "news",
-  "reason": "Only Flick's post-match 'seems like an injury' (Goal/ESPN) and radio reports of ~1 month; waiting for official club medical update + 2nd source; 13:00 re-check: reports say club decided against tests, still no official diagnosis; 14:00 re-check: still only 'fear'/radio reports (Yahoo, Tribuna, beIN), no official diagnosis; 15:00 re-check: still only Flick's 'calf' comments + reports of ~1 month (Particle, AfricaSoccer), no official club diagnosis; 16:00 re-check: only club's 16 Nov obturator update found (old), still no official diagnosis for the Deportivo injury",
+  "reason": "Only Flick's post-match 'seems like an injury' (Goal/ESPN) and radio reports of ~1 month; waiting for official club medical update + 2nd source; 13:00 re-check: reports say club decided against tests, still no official diagnosis; 14:00 re-check: still only 'fear'/radio reports (Yahoo, Tribuna, beIN), no official diagnosis; 15:00 re-check: still only Flick's 'calf' comments + reports of ~1 month (Particle, AfricaSoccer), no official club diagnosis; 16:00 re-check: only club's 16 Nov obturator update found (old), still no official diagnosis for the Deportivo injury; 17:00 re-check: still only old Nov injury reports in search, no official diagnosis",
   "added_at": "2026-11-30T12:35+02:00"
  },
  {
   "date": "2026-11-30",
   "item": "Live/FT: Belgium U17 v Saudi Arabia U17, U-17 World Cup R32 (ESPN 38': Belgium 1-0, Driessen 34')",
   "kind": "live",
-  "reason": "Only ESPN had live data at 16:15 Hebron; Fox Sports, Flashscore, 7msport empty, SofaScore failed - no 2nd live source. Post FT result card once 2 sources confirm",
+  "reason": "Only ESPN had live data at 16:15 Hebron; Fox Sports, Flashscore, 7msport empty, SofaScore failed - no 2nd live source. Post FT result card once 2 sources confirm; 17:00 re-check: ESPN page still stale at 38' 1-0, no FT in any 2nd source yet (OneFootball fetch failed)",
   "added_at": "2026-11-30T16:20+02:00"
  }
 ]
