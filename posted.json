@@ -2373,5 +2373,29 @@
   "time": "2026-12-01T21:25+02:00",
   "story": "Story-only: U-17 World Cup round of 32 - Mali 4-1 Dominican Republic (Koita 15', Sacko 20', Kone 30', Coulibaly 90+3'; Castillo 65'); France, Senegal, Serbia also into last 16 - Youm7, Concacaf, FIFA round-up headline",
   "media_id": "17899711224424765"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "story",
+  "time": "2026-12-01T22:20+02:00",
+  "story": "Story-only: Copa del Rey round of 32 upsets - Antequera 2-0 Levante (Gene, Destiny), Reus 3-1 Racing Santander - EFE/Infobae, El Sol de Antequera (+LiveSoccerTV)",
+  "media_id": "18003676443018391",
+  "file": "posts/2026-12-01/copa_upsets_story.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "story",
+  "time": "2026-12-01T22:20+02:00",
+  "story": "Story-only FT: Holstein Kiel 5-2 Koln, DFB-Pokal round of 16; de Regt hat-trick 7' 63' 68', Therkelsen 9', Harres pen 87'; El Mala pen 17', Maina 50' - DFB.de, Sportschau",
+  "media_id": "18038406635888147",
+  "file": "posts/2026-12-01/kiel_koeln_story.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "feed",
+  "time": "2026-12-01T22:21+02:00",
+  "story": "FT: Stuttgart 2-1 Dynamo Dresden, DFB-Pokal round of 16; Fuhrich 22', Keller pen 45+2', Bilal El Khannouss winner 53' - DFB.de, ad-hoc-news (dts)",
+  "media_id": "18151915885569099",
+  "file": "posts/2026-12-01/khannouss_stuttgart.jpg"
  }
 ]
