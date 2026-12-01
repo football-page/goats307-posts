@@ -2333,5 +2333,21 @@
   "media_id": "18389606146300858",
   "file": "posts/2026-12-01/dejong_injury.jpg",
   "time": "2026-12-01T18:30+02:00"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "story",
+  "story": "Story-only: Morocco U17 face Brazil in U-17 World Cup round of 16 (beat Chile 4-1); Saudi Arabia out vs Belgium - Al Jazeera, Elwatan",
+  "media_id": "17971532063973796",
+  "file": "posts/2026-12-01/mar_bra_story.jpg",
+  "time": "2026-12-01T19:25+02:00"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "feed",
+  "story": "FT: Egypt 1-2 Colombia, U-17 World Cup round of 32; Mosquera early, Daniel Tamer header early 2nd half, Colombia late winner (scorer omitted, one source) - Cairo24, Elwatan, Ahram. Resolves retry item.",
+  "media_id": "18128531306318289",
+  "file": "posts/2026-12-01/egy_col_ft.jpg",
+  "time": "2026-12-01T19:26+02:00"
  }
 ]
