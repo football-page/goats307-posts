@@ -2255,5 +2255,19 @@
   "media_id": "18016492622767108",
   "file": "posts/2026-12-01/reel_roundup_0112.mp4",
   "time": "2026-12-01T01:12+02:00"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "story",
+  "story": "Story-only: tonight's fixtures (Mecca): Al Ahly v Smouha (Egypt Capital Cup) 18:00, Bayern v Hertha (DFB-Pokal) 22:45, Inter v Genoa (Coppa Italia) 23:00, Coventry v Ipswich (PL) 23:00 - Elbalad, Al Nahar Egypt",
+  "media_id": "18191831392417573",
+  "file": "posts/2026-12-01/tonight_fixtures_story.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "feed",
+  "story": "Today's matches: U-17 World Cup - Egypt v Colombia 18:00 Mecca, Venezuela v Algeria 18:30 Mecca (round not stated - unconfirmed); Morocco already in R16 - Elbalad, Al Nahar Egypt",
+  "media_id": "17881859256565705",
+  "file": "posts/2026-12-01/arabs_u17_today.jpg"
  }
 ]
