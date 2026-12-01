@@ -2421,5 +2421,21 @@
   "story": "Story-only: DFB-Pokal QF so far - Bayern, Stuttgart, Holstein Kiel, Darmstadt; 4 places decided Wed incl. Frankfurt v Dortmund - Sportschau, DFB, Bundesliga.com",
   "media_id": "18156572200535724",
   "file": "posts/2026-12-01/pokal_qf_so_far_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "story",
+  "time": "2026-12-02T00:20+02:00",
+  "story": "Story-only FT: Coventry 2-0 Ipswich, Premier League, 1 Dec; Thomas-Asante 42', 88' (first PL goals); first 3 straight top-flight home wins since 1999 - Sports Mole, 101 Great Goals",
+  "media_id": "18646654234014745",
+  "file": "posts/2026-12-02/coventry_ipswich_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "feed",
+  "time": "2026-12-02T00:20+02:00",
+  "story": "FT: Inter 1-0 Genoa, Coppa Italia, 1 Dec, San Siro; Pavard first-half goal (33'/34' omitted); Inter through, Genoa out (round name omitted) - Vetogate, Youm7",
+  "media_id": "18118615637130698",
+  "file": "posts/2026-12-02/inter_genoa_coppa.jpg"
  }
 ]
