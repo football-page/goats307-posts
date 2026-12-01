@@ -2269,5 +2269,21 @@
   "story": "Today's matches: U-17 World Cup - Egypt v Colombia 18:00 Mecca, Venezuela v Algeria 18:30 Mecca (round not stated - unconfirmed); Morocco already in R16 - Elbalad, Al Nahar Egypt",
   "media_id": "17881859256565705",
   "file": "posts/2026-12-01/arabs_u17_today.jpg"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "story",
+  "story": "Story-only: prediction card 'who will win?' Real Sociedad v Real Madrid, LaLiga MD23 (brought forward), Wed 2 Dec, Anoeta; RM 3rd 33 pts; kick-off omitted (LaLiga 18:00 vs others 19:00 CET) - LaLiga.com, BetBrothers, Sport-Flash",
+  "media_id": "18192900766409707",
+  "file": "posts/2026-12-01/rso_rma_predict_story.jpg",
+  "time": "2026-12-01T13:40+02:00"
+ },
+ {
+  "date": "2026-12-01",
+  "type": "feed",
+  "story": "Preview: Barcelona v Atletico Madrid, LaLiga MD23 brought forward, Wed 2 Dec 21:30 CET (23:30 Mecca), Camp Nou; Barca 39 v Atletico 34 - El Debate, BetBrothers (+La Nacion)",
+  "media_id": "18119005312840356",
+  "file": "posts/2026-12-01/barca_atleti_preview.jpg",
+  "time": "2026-12-01T13:41+02:00"
  }
 ]
