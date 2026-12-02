@@ -2617,5 +2617,29 @@
   "time": "2026-12-02T23:17+02:00",
   "story": "CAF Awards 2026, Lagos: Morocco National Team of the Year, Mohamed Ouahbi Coach of the Year, Yassine Bounou (Al Hilal) Goalkeeper of the Year; POTY not yet announced - Daily News Egypt (citing CAF), AfricaSoccer",
   "media_id": "18142352509650171"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "story",
+  "time": "2026-12-03T00:10+02:00",
+  "story": "Story-only live: Barcelona 2-0 Atletico Madrid, second half (LaLiga MD23, 2 Dec), Raphinha 26' pen, Yamal 50' - Al Jazeera live blog (upd 01:04 Mecca), Almasdar24 (also TNT/VAVEL headlines). Score at that moment 2-0.",
+  "media_id": "18134901757701159",
+  "file": "posts/2026-12-03/barca_atleti_live_story.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "story",
+  "time": "2026-12-03T00:21+02:00",
+  "story": "Story-only: Lamine Yamal off injured in 2nd half v Atletico shortly after scoring, replaced by Karim Adeyemi, tests to determine extent (minute 61/62/63 - omitted) - Al Jazeera, 365Scores (also HiHi2)",
+  "media_id": "18446593306179791",
+  "file": "posts/2026-12-03/yamal_injury_story.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "feed",
+  "time": "2026-12-03T00:21+02:00",
+  "story": "CAF Awards 2026 Men's POTY: Achraf Hakimi retains award (back-to-back), ahead of finalists Brahim Diaz, Saibari, Mane, Pape Gueye; PSG UCL + Ligue 1; Morocco WC 2026 QF - Africa Top Sports, Pulse (also Yen, Vanguard)",
+  "media_id": "17867635551693800",
+  "file": "posts/2026-12-03/hakimi_caf_poty.jpg"
  }
 ]
