@@ -2469,5 +2469,21 @@
   "story": "Today's match: Real Sociedad v Real Madrid, LaLiga MD23 brought forward, Wed 2 Dec 21:00 Mecca, beIN Sports 1, Anoeta - Btolat, Cairo24",
   "media_id": "18173172727466751",
   "file": "posts/2026-12-02/rso_rma_today.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "story",
+  "time": "2026-12-02T13:15+02:00",
+  "story": "Story-only: PL MD13 tonight (Mecca): Liverpool v Sunderland 22:30, Man City v Leeds 22:30, Brentford v Arsenal 23:15 (channels omitted - one source) - Maspero, Youlyou",
+  "media_id": "17994063746871562",
+  "file": "posts/2026-12-02/pl_tonight_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "feed",
+  "time": "2026-12-02T13:15+02:00",
+  "story": "CAF Awards 2026 tonight, Lagos National Theatre, 21:00 Mecca; Moroccans Hakimi, Brahim Diaz, Saibari among 10 Men's POTY nominees; Algeria/Egypt/Morocco/Tunisia nominated National Team - CAF, Afrik-Foot",
+  "media_id": "18387409795235508",
+  "file": "posts/2026-12-02/caf_awards_tonight.jpg"
  }
 ]
