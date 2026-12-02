@@ -1,23 +1,16 @@
 [
  {
-  "date": "2026-12-02",
-  "item": "Fermin Lopez named LaLiga U-23 Player of the Month for November (3 goals, brace v Atletico)",
-  "kind": "news",
-  "reason": "only one source (SB Nation/Yahoo teaser citing LaLiga); laliga.com page blocked by fetch permission; 15:00 re-check: still only one source (LaLiga search shows no 2026 award page); 16:00 re-check: still only SB Nation/Yahoo teaser; 17:00 re-check: still no LaLiga 2026 award page or second source; 18:00 re-check: LaLiga search shows only older U-23 award pages, still no second source; 19:00 re-check: search shows only older LaLiga U-23 award pages, still no second source; 20:00 re-check: LaLiga search still shows only older U-23 award pages, no second source; 21:00 re-check: LaLiga search shows only older U-23 award pages, still no second source; 22:00 re-check: LaLiga search still shows only older U-23 award pages, no second source; 23:00: not re-checked further (no second source all day)",
-  "added_at": "2026-12-02T14:25+02:00"
- },
- {
-  "date": "2026-12-02",
-  "item": "CAF Awards 2026 remaining winners (Men's POTY - Hakimi/Brahim/Saibari among final five, National Team, Coach etc.)",
-  "kind": "news",
-  "reason": "21:00 run: no winners announced yet in any source (365Scores results table still blank at last update); re-check at 22:00; 22:00 run: only Men's Young Player announced (Diomande - published as Story); POTY not yet announced in any source; re-check at 23:00; 23:00 run: coach/national team/GK/interclub/goal winners published; Men's & Women's POTY still not in any source read (DNE live blog 20:45 GMT 'still to be announced')",
-  "added_at": "2026-12-02T21:45+02:00"
- },
- {
-  "date": "2026-12-02",
-  "item": "Leverkusen v Leipzig extra-time scorers (Henrichs 105', Kofane 113', Nkunku 119') and red cards (Medina, Gruda)",
+  "date": "2026-12-03",
+  "item": "FT Barcelona v Atletico Madrid (LaLiga MD23, 2 Dec): 2-0 at ~70' (Raphinha 26' pen, Yamal 50'); FT score and standings not yet in any source",
   "kind": "result",
-  "reason": "only dpa/Tagesspiegel has them; fussballdaten/reviersport failed; FT card posted without them; 22:00: not re-checked (FT feed card already posted); 23:00: not re-checked (FT card already posted)",
-  "added_at": "2026-12-02T21:45+02:00"
+  "reason": "00:00 run: match still in progress/just ended; no indexed source with full-time yet (Al Jazeera blog stops at 70'). Publish FT card/reel once two sources confirm.",
+  "added_at": "2026-12-03T00:20+02:00"
+ },
+ {
+  "date": "2026-12-03",
+  "item": "FT Newcastle v Man Utd (PL MD13, 2 Dec): Barnes brace; final score",
+  "kind": "result",
+  "reason": "only Britbrief has a final (2-0, with internal inconsistency); VAVEL only HT 1-0",
+  "added_at": "2026-12-03T00:20+02:00"
  }
 ]
