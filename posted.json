@@ -2453,5 +2453,21 @@
   "story": "Story-only: quiz #8 answer - Carlos Alberto, Brazil 4-1 Italy, World Cup 1970 final, 21 Jun 1970, Estadio Azteca - FIFA, FourFourTwo",
   "media_id": "17962880532016457",
   "file": "posts/2026-12-02/quiz_08_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "story",
+  "time": "2026-12-02T12:25+02:00",
+  "story": "Story-only: tonight's big matches (Mecca): Real Sociedad v Real Madrid 21:00, Newcastle v Man Utd 23:15, Barcelona v Atletico 23:30 - Btolat, Cairo24",
+  "media_id": "18044847182643423",
+  "file": "posts/2026-12-02/tonight_fixtures_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "feed",
+  "time": "2026-12-02T12:25+02:00",
+  "story": "Today's match: Real Sociedad v Real Madrid, LaLiga MD23 brought forward, Wed 2 Dec 21:00 Mecca, beIN Sports 1, Anoeta - Btolat, Cairo24",
+  "media_id": "18173172727466751",
+  "file": "posts/2026-12-02/rso_rma_today.jpg"
  }
 ]
