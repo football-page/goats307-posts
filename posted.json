@@ -2509,5 +2509,21 @@
   "story": "Story-only: prediction card 'who wins tonight?' Newcastle v Man Utd, PL MD13, 23:15 Mecca (no betting) - Btolat, Cairo24",
   "media_id": "18026386871933388",
   "file": "posts/2026-12-02/new_mun_predict_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "story",
+  "time": "2026-12-02T17:20+02:00",
+  "story": "Story-only: prediction card 'who wins tonight?' Barcelona v Atletico Madrid, LaLiga, 23:30 Mecca (no betting) - Btolat, Youlyou",
+  "media_id": "18137452564863493",
+  "file": "posts/2026-12-02/barca_atleti_predict_story.jpg"
+ },
+ {
+  "date": "2026-12-02",
+  "type": "feed",
+  "time": "2026-12-02T17:20+02:00",
+  "story": "Official: Appeals Committee rejects Real Madrid appeal; Bellingham serves 1-match ban (2nd yellow for simulation v Alaves, 88', penalty overturned after VAR) and misses Real Sociedad v Real Madrid tonight - FutbolFantasy, Sportingpedia. Resolves retry item.",
+  "media_id": "18172681162473549",
+  "file": "posts/2026-12-02/bellingham_ban.jpg"
  }
 ]
