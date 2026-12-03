@@ -3,14 +3,7 @@
   "date": "2026-12-03",
   "item": "Story stat: Ivan Toney (Al Ahli) scored in 7 straight SPL games, can equal his 8-game record v Al Faisaly (4 Dec)",
   "kind": "news",
-  "reason": "17:00 run: only spl.com.sa preview (30 Nov) has it; Okaz/Sabq pages give no 2026-27 streak, Al-Madina fetch failed (permission not answered); 18:00 run: not re-checked (no new source); 20:00 run: re-searched, still no second source; 21:00 run: not re-checked (no new source)",
+  "reason": "17:00 run: only spl.com.sa preview (30 Nov) has it; Okaz/Sabq pages give no 2026-27 streak, Al-Madina fetch failed (permission not answered); 18:00 run: not re-checked (no new source); 20:00 run: re-searched, still no second source; 21:00 run: not re-checked (no new source); 22:00 run: not re-checked (no new source)",
   "added_at": "2026-12-03T17:35+02:00"
- },
- {
-  "date": "2026-12-03",
-  "item": "Al Hilal v Al Diriyah (SPL MD14, KO 20:30 Mecca) live score / full-time result",
-  "kind": "live",
-  "reason": "20:00 run: ESPN, FotMob, Al Jazeera live blog and 365Scores pages all still showed pre-match state ~40 min after kick-off (stale); score could not be confirmed by two live sources; 21:00 run (21:07-21:30 Hebron): 2-0 Al Hilal agreed by Al Mashhad (64', upd 22:01 Mecca; Martinelli 38', Watkins 51') and so3ody ticker (68'), but no source updated within 10 min and no full-time report indexed by 22:27 Mecca (ESPN/Fox/365Scores/Al Jazeera still pre-match) - live Story skipped; check FT next run (match-reel slot free after 22:15 Hebron, 2h after quiz reel)",
-  "added_at": "2026-12-03T20:20+02:00"
  }
 ]
