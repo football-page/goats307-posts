@@ -1,23 +1,16 @@
 [
  {
   "date": "2026-12-03",
-  "item": "Kounde diagnosis / availability v Celta (5 Dec) after Barca 2-1 Atletico",
-  "kind": "news",
-  "reason": "17:00 run: still no club diagnosis; 365Scores (citing Sport, 14:09 CET) says Kounde joined running drills with Atletico starters, Barca Universal says trained with group - no official/major second source; availability v Celta unconfirmed",
-  "added_at": "2026-12-03T15:20+02:00"
- },
- {
-  "date": "2026-12-03",
   "item": "Brazil U17 v Morocco U17, U17 World Cup round of 16 (KO 18:00 Mecca) - live score / full-time result",
   "kind": "live",
-  "reason": "17:00 run: only VAVEL had live data (0-0, 2', 15:06 GMT, with a conflicting 'goal' label); Al-Ain live blog empty, YSScores pre-match only - no second live source",
+  "reason": "18:00 run: VAVEL still frozen at 0-0, 2' (15:06 GMT); ESPN and 365Scores match pages show pre-match only; Kooora fetch needed permission (not answered) - no live source confirmed",
   "added_at": "2026-12-03T17:35+02:00"
  },
  {
   "date": "2026-12-03",
   "item": "Story stat: Ivan Toney (Al Ahli) scored in 7 straight SPL games, can equal his 8-game record v Al Faisaly (4 Dec)",
   "kind": "news",
-  "reason": "17:00 run: only spl.com.sa preview (30 Nov) has it; Okaz/Sabq pages give no 2026-27 streak, Al-Madina fetch failed (permission not answered)",
+  "reason": "17:00 run: only spl.com.sa preview (30 Nov) has it; Okaz/Sabq pages give no 2026-27 streak, Al-Madina fetch failed (permission not answered); 18:00 run: not re-checked (no new source)",
   "added_at": "2026-12-03T17:35+02:00"
  }
 ]
