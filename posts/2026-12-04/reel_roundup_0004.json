@@ -1,0 +1,18 @@
+{"title":"أبرز نتائج الليلة","subtitle":"الخميس 03.12.2026","theme":"gold",
+ "slides":[
+  {"tag":"دوري روشن - الجولة 14","theme":"purple","headline":"الهلال يكتسح الدرعية بثلاثية",
+   "home":"الهلال","away":"الدرعية","home_score":3,"away_score":0,
+   "facts":["الهلال يبتعد بالصدارة بفارق 5 نقاط"],"source":"Goal، الشرق الأوسط","date":"03.12.2026"},
+  {"tag":"كأس إيطاليا - دور الـ16","theme":"blue","headline":"يوفنتوس يعبر ساسولو إلى ربع النهائي",
+   "home":"يوفنتوس","away":"ساسولو","home_score":2,"away_score":1,
+   "facts":["دوغلاس لويز وكولو مواني من ركلة جزاء"],"source":"Football Italia، Goal","date":"03.12.2026"},
+  {"tag":"الدوري الإنجليزي","theme":"green","headline":"تعادل في ديربي لندن",
+   "home":"توتنهام","away":"فولهام","home_score":1,"away_score":1,
+   "facts":["نقطة لكل فريق في ملعب توتنهام"],"source":"Wire Report، TNT Sports","date":"03.12.2026"},
+  {"tag":"كأس ملك إسبانيا","theme":"gold","headline":"فالنسيا يُقصي ريال خاين",
+   "home":"ريال خاين","away":"فالنسيا","home_score":0,"away_score":2,
+   "facts":["هارفي إليوت افتتح التسجيل 47'"],"source":"El Gol Digital، ESPN","date":"03.12.2026"},
+  {"tag":"كأس العالم للناشئين - دور الـ16","theme":"red","headline":"البرازيل تُنهي مغامرة أشبال الأطلس",
+   "home":"البرازيل","away":"المغرب","home_score":2,"away_score":0,
+   "facts":["المغرب يودّع البطولة"],"source":"بطولات، VAVEL","date":"03.12.2026"}
+ ]}
