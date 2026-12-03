@@ -2742,5 +2742,21 @@
   "story": "Story-only: Kounde did running drills with Atletico starters in Thursday recovery session before Celta (Sat 5 Dec); not official - Sport (via YSScores), Barca Universal/Nil Sola (via Yahoo)",
   "media_id": "18223290754357168",
   "file": "posts/2026-12-03/kounde_training_story.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "story",
+  "time": "2026-12-03T19:25+02:00",
+  "story": "Story-only: SPL MD14 results - Al Taawoun 2-1 Abha (first league win; Hamdallah equals Al Somah's record), Al Shabab 1-0 Al Ettifaq (Carrasco pen 90'); Al Hilal v Al Diriyah 20:30 Mecca - Asharq, Akhbaar24, Sabq, Ajel",
+  "media_id": "18644912809017894",
+  "file": "posts/2026-12-03/saudi_results_story.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "feed",
+  "time": "2026-12-03T19:25+02:00",
+  "story": "FT: Brazil 2-0 Morocco, U-17 World Cup round of 16, 3 Dec; Lucca Caramico 2nd half, Rodrigo Junior late (minutes 72/74 and 89/90 omitted - sources differ); Morocco out - Btolat, VAVEL (+lesiteinfo). Resolves retry item.",
+  "media_id": "18123882476060821",
+  "file": "posts/2026-12-03/bra_mar_u17_ft.jpg"
  }
 ]
