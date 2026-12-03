@@ -2781,5 +2781,14 @@
   "description": "Match reel FT: Al Hilal 3-0 Al Diriyah, SPL MD14, 3 Dec; Martinelli 2 (first 39'), Watkins (Neves cross); Al Hilal 36 pts, 5 clear - Goal, Asharq Al-Awsat, Al Mashhad",
   "media_id": "18091554725327971",
   "time": "2026-12-03T22:16+02:00"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "reel",
+  "roundup": true,
+  "time": "2026-12-04T01:09+02:00",
+  "description": "Nightly round-up reel (3 Dec results): Al Hilal 3-0 Al Diriyah, Juventus 2-1 Sassuolo, Tottenham 1-1 Fulham, Real Jaén 0-2 Valencia, Brazil 2-0 Morocco U17 - published silently by Claude in 01:00 fallback (Razi had not posted it)",
+  "media_id": "18083465807397731",
+  "file": "posts/2026-12-04/reel_roundup_0004.mp4"
  }
 ]
