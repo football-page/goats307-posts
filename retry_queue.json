@@ -1,16 +1,1 @@
-[
- {
-  "date": "2026-12-03",
-  "item": "FT Barcelona v Atletico Madrid (LaLiga MD23, 2 Dec): 2-0 at ~70' (Raphinha 26' pen, Yamal 50'); FT score and standings not yet in any source",
-  "kind": "result",
-  "reason": "00:00 run: match still in progress/just ended; no indexed source with full-time yet (Al Jazeera blog stops at 70'). Publish FT card/reel once two sources confirm.",
-  "added_at": "2026-12-03T00:20+02:00"
- },
- {
-  "date": "2026-12-03",
-  "item": "FT Newcastle v Man Utd (PL MD13, 2 Dec): Barnes brace; final score",
-  "kind": "result",
-  "reason": "only Britbrief has a final (2-0, with internal inconsistency); VAVEL only HT 1-0",
-  "added_at": "2026-12-03T00:20+02:00"
- }
-]
+[]
