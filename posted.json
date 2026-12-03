@@ -2697,5 +2697,21 @@
   "story": "Today's match: Brazil v Morocco, FIFA U17 World Cup round of 16, Thu 3 Dec 18:00 Mecca, Al Kass 1 - Btolat, Al Mashhad",
   "media_id": "18084881567427378",
   "file": "posts/2026-12-03/bra_mar_u17_today.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "story",
+  "time": "2026-12-03T14:25+02:00",
+  "story": "Story-only prediction card: Al Hilal v Al Diriyah, SPL MD14, 20:30 Mecca tonight - who will win? (no odds)",
+  "media_id": "18082480292426430",
+  "file": "posts/2026-12-03/hilal_diriyah_predict_story.jpg"
+ },
+ {
+  "date": "2026-12-03",
+  "type": "feed",
+  "time": "2026-12-03T14:25+02:00",
+  "story": "FT: Brentford 1-1 Arsenal, PL, 2 Dec; Eze 29', Ouattara 88'; Arsenal 1st 30 pts, Man City 2nd 26 (gap 4); 3rd straight PL game without a win - ESPN, Africa Soccer (also Sportingpedia)",
+  "media_id": "18361328956217462",
+  "file": "posts/2026-12-03/bre_ars_ft.jpg"
  }
 ]
