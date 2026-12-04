@@ -5,5 +5,12 @@
   "kind": "news",
   "reason": "only RotoWire (citing AS) confirmed; Tribuna page failed",
   "added_at": "2026-12-04T16:22+02:00"
+ },
+ {
+  "date": "2026-12-04",
+  "item": "FT Al Ahli v Al Faisaly, SPL MD14 (Toney 2 pens 21', 24' per so3ody; 2-0 at 35')",
+  "kind": "result",
+  "reason": "match just finished at 18:00 run; no full-time report from two sources yet (so3ody live snapshot 35', almasdar24 1-0 at 23')",
+  "added_at": "2026-12-04T18:25+02:00"
  }
 ]
