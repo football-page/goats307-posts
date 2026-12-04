@@ -1,0 +1,18 @@
+{"title":"أبرز نتائج الليلة","subtitle":"الجمعة 04.12.2026","theme":"gold",
+ "slides":[
+  {"tag":"دوري روشن - الجولة 14","theme":"gold","headline":"رأسية رونالدو تُسقط القادسية",
+   "home":"النصر","away":"القادسية","home_score":1,"away_score":0,
+   "facts":["النصر ثانياً بـ34 نقطة خلف الهلال (36)"],"source":"عاجل، Khel Now","date":"04.12.2026"},
+  {"tag":"الدوري الإيطالي - الجولة 14","theme":"red","headline":"بولونيا يوقف روما",
+   "home":"بولونيا","away":"روما","home_score":1,"away_score":0,
+   "facts":["هدف بوبيغا، وسكوروبسكي يصد ركلة جزاء مالين"],"source":"Sky Sport Italia، Gazzetta del Sud","date":"04.12.2026"},
+  {"tag":"الدوري الفرنسي - الجولة 13","theme":"blue","headline":"باريس ينتصر في تولوز",
+   "home":"تولوز","away":"باريس","home_score":0,"away_score":2,
+   "facts":["طرد مايولو لاعب باريس"],"source":"ESPN، Ouest-France","date":"04.12.2026"},
+  {"tag":"الدوري الألماني","theme":"purple","headline":"أوليسيه يمنح بايرن الفوز",
+   "home":"بايرن ميونخ","away":"بادربورن","home_score":1,"away_score":0,
+   "facts":["بايرن يعود إلى الصدارة"],"source":"Bundesliga.com، Wire Report","date":"04.12.2026"},
+  {"tag":"دوري روشن - الجولة 14","theme":"green","headline":"ثنائية توني تقود الأهلي",
+   "home":"الأهلي","away":"الفيصلي","home_score":2,"away_score":1,
+   "facts":["هدفا توني من ركلتي جزاء"],"source":"الشرق الأوسط، Koraplus","date":"04.12.2026"}
+ ]}
