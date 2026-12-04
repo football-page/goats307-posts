@@ -2949,5 +2949,14 @@
   "description": "FT: Bayern Munich 1-0 Paderborn, Bundesliga, 4 Dec; Olise 11', Ulreich standout; Bayern back top - Bundesliga.com, Wire Report (also La Nacion, Yahoo/BFW, FCBinside)",
   "media_id": "18508823218097656",
   "time": "2026-12-04T23:40+02:00"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "reel",
+  "roundup": true,
+  "time": "2026-12-05T01:10+02:00",
+  "description": "Nightly round-up reel (4 Dec results): Al Nassr 1-0 Al Qadsiah, Bologna 1-0 Roma, Toulouse 0-2 PSG, Bayern 1-0 Paderborn, Al Ahli 2-1 Al Faisaly - published silently by Claude (01:00 fallback; not found on @goats_307 in Windsor data)",
+  "media_id": "18033046847920824",
+  "file": "posts/2026-12-05/reel_roundup_0005.mp4"
  }
 ]
