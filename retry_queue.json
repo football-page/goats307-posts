@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-04",
+  "item": "SPL MD14 results Story: Al-Khaleej v Al-Ittihad (1-1 HT: Danilo Pereira OG 10', En-Nesyri 14') and NEOM v Al-Kholood (1-1 at 65' per Korabia only)",
+  "kind": "result",
+  "reason": "live score only in one fresh source each (Korabia match page partly conflicting, Youm7 HT only); confirm FT in two sources next run",
+  "added_at": "2026-12-04T16:22+02:00"
+ },
+ {
+  "date": "2026-12-04",
+  "item": "Endrick back in full Real Madrid team training, possible for Athletic Club on Sunday",
+  "kind": "news",
+  "reason": "only RotoWire (citing AS) confirmed; Tribuna page failed",
+  "added_at": "2026-12-04T16:22+02:00"
+ }
+]
