@@ -2790,5 +2790,29 @@
   "description": "Nightly round-up reel (3 Dec results): Al Hilal 3-0 Al Diriyah, Juventus 2-1 Sassuolo, Tottenham 1-1 Fulham, Real Jaén 0-2 Valencia, Brazil 2-0 Morocco U17 - published silently by Claude in 01:00 fallback (Razi had not posted it)",
   "media_id": "18083465807397731",
   "file": "posts/2026-12-04/reel_roundup_0004.mp4"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "time": "2026-12-04T12:15+02:00",
+  "description": "Story-only: quiz #9 answer - Andres Iniesta, Netherlands 0-1 Spain (aet), World Cup 2010 final, 116', 11 Jul 2010, Soccer City Johannesburg - UEFA, MLSsoccer",
+  "media_id": "18123179770986656",
+  "file": "posts/2026-12-04/quiz_09_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "time": "2026-12-04T12:16+02:00",
+  "description": "Story-only: Europe tonight (Mecca): Bayern v Paderborn 22:30, Toulouse v PSG 22:45, Bologna v Roma 22:45 (channels omitted) - Goal, Btolat (also 365Scores)",
+  "media_id": "18103575026544372",
+  "file": "posts/2026-12-04/europe_tonight_story.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "feed",
+  "time": "2026-12-04T12:16+02:00",
+  "description": "Today's match: Al Nassr v Al Qadsiah, Saudi Pro League, Fri 4 Dec 20:30 Mecca, Thmanyah 1; both on 31 pts behind Al Hilal 36 - Goal, Btolat (also 365Scores)",
+  "media_id": "18116673272145603",
+  "file": "posts/2026-12-04/nassr_qadsiah_today.jpg"
  }
 ]
