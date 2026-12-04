@@ -3,14 +3,14 @@
   "date": "2026-12-04",
   "item": "Endrick back in full Real Madrid team training, possible for Athletic Club on Sunday",
   "kind": "news",
-  "reason": "only RotoWire (citing AS) confirmed; 20:00 run: still no second source",
+  "reason": "only RotoWire (citing AS) confirmed; 20:00 run: still no second source; 21:00 run: still no second source",
   "added_at": "2026-12-04T16:22+02:00"
  },
  {
   "date": "2026-12-04",
   "item": "Al Nassr v Al Qadsiah, SPL MD14 (KO 20:30 Mecca) - live score",
   "kind": "live",
-  "reason": "20:00 run: live pages fetched were pre-kickoff snapshots (Al Jazeera, ESPN, VAVEL, FotMob); only So3ody widget showed 0-0 37' - unconfirmed. Recheck at 21:00 as full-time result.",
+  "reason": "20:00 run: live pages fetched were pre-kickoff snapshots (Al Jazeera, ESPN, VAVEL, FotMob); only So3ody widget showed 0-0 37' - unconfirmed. Recheck at 21:00 as full-time result.; 21:00 run: newest live pages stale (Al Jazeera 47' 0-0 at 20:37 Hebron, Ajel 30'), no FT report yet. Recheck at 22:00 as FT result.",
   "added_at": "2026-12-04T20:30+02:00"
  }
 ]

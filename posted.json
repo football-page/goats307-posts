@@ -2902,5 +2902,21 @@
   "description": "Creative Reel (player stats): Ivan Toney season in numbers - 16 SPL goals in first 11 games (record, beat Wesley 14 in 2012-13), 7 straight games scored, Ronaldo 2nd on 9 (to 28.11.2026; Goal, World Soccer Talk, The National); FT Al Ahli 2-1 Al Faisaly 4 Dec, Toney pens 21' 24', Mendy 80', Al Ahli 4th 30 pts (Asharq, Koraplus). Resolves retry item.",
   "media_id": "18405728578204202",
   "file": "posts/2026-12-04/reel_stats_toney.mp4"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "description": "Story-only: FT Al Ahli 2-1 Al Faisaly, SPL MD14, 4 Dec, Jeddah; Toney 21' & 24' (both pens), Alexandre Mendy 80'; Ahli 30 pts - YSScores, Hal Al Khaleej (also Makkah News, gives Mendy 83')",
+  "media_id": "18131323237873899",
+  "image_path": "posts/2026-12-04/ahli_faisaly_story.jpg",
+  "published_at": "2026-12-04T21:14+02:00"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "feed",
+  "description": "Yassir Zabiri (Morocco, Racing Santander) LaLiga Player of the Month Nov 2026, beat Bellingham, Yamal, Julian Alvarez (and Fortuno); 4 goals in Nov, 12 league goals in 14 apps - Goal, YSScores (also French Football Weekly)",
+  "media_id": "18120653165037811",
+  "image_path": "posts/2026-12-04/zabiri_potm.jpg",
+  "published_at": "2026-12-04T21:15+02:00"
  }
 ]
