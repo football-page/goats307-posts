@@ -2830,5 +2830,21 @@
   "description": "Story-only: FT Atletico Paso 1-8 Sevilla, Copa del Rey R2, 3 Dec (Manu Bueno 2', Robbie Ure 23' for 3-0) - ESPN, Complete Sports (also Scottish Football Kick-off for 8-1); Ure goal count conflicting so omitted",
   "media_id": "17980343460175334",
   "file": "posts/2026-12-04/sevilla_paso_story.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "time": "2026-12-04T15:25+02:00",
+  "description": "Story-only: kick-off card Barcelona v Celta Vigo, LaLiga MD15, Sat 5 Dec 23:00 Mecca, Spotify Camp Nou, beIN Sports - Al Jazeera, Al Mashhad (channel also Goal)",
+  "media_id": "17966997318251997",
+  "file": "posts/2026-12-04/barca_celta_kickoff_story.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "feed",
+  "time": "2026-12-04T15:26+02:00",
+  "description": "Barcelona record: 14 wins from first 15 LaLiga games (2nd time ever, matching 2012/13 Vilanova), 42 pts, +6 on Real Madrid, 58 goals - FC Barcelona, Goal, Al Jazeera",
+  "media_id": "18138019732664246",
+  "file": "posts/2026-12-04/barca_record_start.jpg"
  }
 ]
