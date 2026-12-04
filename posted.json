@@ -2918,5 +2918,21 @@
   "media_id": "18120653165037811",
   "image_path": "posts/2026-12-04/zabiri_potm.jpg",
   "published_at": "2026-12-04T21:15+02:00"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "time": "2026-12-04T22:10+02:00",
+  "description": "Story-only: SPL top-3 after Al Nassr 1-0 Al Qadsiah (MD14): Al Hilal 36, Al Nassr 34, Al Qadsiah 31 - OneFootball (Yahoo), Khel Now (gap 2), Ajel (31 each pre-match)",
+  "media_id": "18122438315056109",
+  "file": "posts/2026-12-04/spl_top3_story.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "time": "2026-12-04T22:10+02:00",
+  "description": "Story-only stat: Ronaldo 988 career goals, 12 short of 1,000, latest the header v Al Qadsiah, aged 41 - OneFootball (Yahoo), Khel Now",
+  "media_id": "17888692023511480",
+  "file": "posts/2026-12-04/ronaldo_988_story.jpg"
  }
 ]
