@@ -2854,5 +2854,21 @@
   "description": "Flick pre-Celta presser: Yamal out 2-3 weeks as precaution, club won't risk losing him 2-3 months; 'losing a top player is not easy'; Barca host Celta Sat (LaLiga MD15) - Youm7, Hihi2 (citing AS)",
   "media_id": "17996196210074073",
   "file": "posts/2026-12-04/flick_yamal_presser.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "story",
+  "time": "2026-12-04T17:20+02:00",
+  "description": "Story-only: FT NEOM 1-3 Al Kholood, SPL MD14, 4 Dec (scorers omitted - only ESPN lists them) - ESPN, Flashscore. Resolves retry item.",
+  "media_id": "17921605794538440",
+  "file": "posts/2026-12-04/neom_kholood_story.jpg"
+ },
+ {
+  "date": "2026-12-04",
+  "type": "feed",
+  "time": "2026-12-04T17:21+02:00",
+  "description": "FT: Al Khaleej 2-2 Al Ittihad, SPL MD14, 4 Dec; Danilo Pereira OG 10', En-Nesyri 15', Mansour Hamzi 60', En-Nesyri 72' - ESPN, YSScores. Resolves retry item.",
+  "media_id": "18102389000672185",
+  "file": "posts/2026-12-04/khaleej_ittihad_ft.jpg"
  }
 ]
