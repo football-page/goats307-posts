@@ -3,14 +3,14 @@
   "date": "2026-12-04",
   "item": "Endrick back in full Real Madrid team training, possible for Athletic Club on Sunday",
   "kind": "news",
-  "reason": "only RotoWire (citing AS) confirmed; Tribuna page failed",
+  "reason": "only RotoWire (citing AS) confirmed; Tribuna page failed; 19:00 run: no second source found",
   "added_at": "2026-12-04T16:22+02:00"
  },
  {
   "date": "2026-12-04",
-  "item": "FT Al Ahli v Al Faisaly, SPL MD14 (Toney 2 pens 21', 24' per so3ody; 2-0 at 35')",
+  "item": "FT Al Ahli v Al Faisaly, SPL MD14 (Toney pens 21', 24'; Mendy 80' for Faisaly per ESPN AU at 84' = 2-1)",
   "kind": "result",
-  "reason": "match just finished at 18:00 run; no full-time report from two sources yet (so3ody live snapshot 35', almasdar24 1-0 at 23')",
+  "reason": "19:00 run: still not finished in sources (ESPN UK 58' 2-0, ESPN AU 84' 2-1); recheck at 20:00",
   "added_at": "2026-12-04T18:25+02:00"
  }
 ]
