@@ -3132,5 +3132,13 @@
   "description": "Match reel FT: Barcelona 4-1 Celta Vigo, LaLiga MD15, 5 Dec; Gavi 42', Gordon 57', Raphinha 68' 81', Swedberg 89'; Barca 45 pts top - ESPN, Hihi2 (hay kora). Resolves retry item.",
   "media_id": "18057473459811692",
   "file": "posts/2026-12-06/reel_barca_celta.mp4"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "time": "2026-12-06T01:10+02:00",
+  "description": "Nightly round-up reel (made 00:00 run 6 Dec, Razi did not post it by 01:00; published silent by Claude): Barca 4-1 Celta, Chelsea 3-0 Liverpool, Man Utd 3-1 Coventry, Leverkusen 3-1 Gladbach, Napoli 0-1 Lecce",
+  "media_id": "17946607179388408",
+  "file": "posts/2026-12-06/reel_roundup_0006.mp4"
  }
 ]
