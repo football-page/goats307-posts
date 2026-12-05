@@ -3092,5 +3092,21 @@
   "description": "FT: Man Utd 3-1 Coventry, PL MD14, 5 Dec, Old Trafford; Pochettino's first win; Cunha double in first 10 min, Bruno Fernandes 3rd ~30' (minutes omitted), kick-off 95 min late after fan protest blocked team bus - Sky Sports, Yahoo Sports (dpa + Leahy), Flashscore. Resolves retry item.",
   "media_id": "18102762110443954",
   "file": "posts/2026-12-05/manutd_coventry_ft.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "story",
+  "time": "2026-12-05T22:18+02:00",
+  "description": "Story-only: Sat evening results - Frankfurt 2-1 Werder Bremen (Fares Chaibi 2nd-half winner), Nottingham Forest 0-0 Brighton - Yahoo Sports (Bulinews), The Library, VAVEL, ESPN",
+  "media_id": "18082224434569087",
+  "file": "posts/2026-12-05/sat_evening_results_story.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "feed",
+  "time": "2026-12-05T22:19+02:00",
+  "description": "FT: Villarreal 3-1 Real Sociedad, LaLiga MD15, 5 Dec; Carlos Romero 57', Mikautadze, Ayoze Perez; Villarreal 4 straight wins all comps; RS scorer omitted (one source) - VAVEL, Canadian Soccer Daily",
+  "media_id": "18082522502771592",
+  "file": "posts/2026-12-05/villarreal_sociedad_ft.jpg"
  }
 ]
