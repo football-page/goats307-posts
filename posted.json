@@ -2982,5 +2982,29 @@
   "description": "Story-only: LaLiga top 4 before Barca v Celta - Barcelona 42 (15), Real Madrid 36 (15), Atletico 34 (15), Betis 27 (14) - LaLiga.com, Sports Mole",
   "media_id": "17917832817473216",
   "file": "posts/2026-12-05/laliga_table_story.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "story",
+  "time": "2026-12-05T14:25+02:00",
+  "description": "Story-only: Bundesliga Sat (Mecca): 17:30 Leverkusen v Gladbach, Leipzig v Mainz, Freiburg v Hoffenheim, Union v Hamburg, Augsburg v Koln; 20:30 Frankfurt v Bremen - Asharq Sports, Goal",
+  "media_id": "18185547919440452",
+  "file": "posts/2026-12-05/bundesliga_sat_story.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "story",
+  "time": "2026-12-05T14:25+02:00",
+  "description": "Story-only: PL MD14 Sat evening (Mecca): 18:00 Man Utd v Coventry, Villa v Palace, Leeds v Ipswich, Bournemouth v Hull; 20:30 Forest v Brighton - Asharq Sports, Goal, Sport News Africa",
+  "media_id": "18468279850132422",
+  "file": "posts/2026-12-05/pl_1800_story.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "feed",
+  "time": "2026-12-05T14:25+02:00",
+  "description": "Today: Arab clubs in CAF competitions (Mecca): CL - Orlando Pirates v RS Berkane 16:00, Club Africain v Young Africans 19:00, MAS Fes v Al Hilal Sudan 22:00; Confed - Singida v CS Belouizdad 16:00, Primeiro de Agosto v Raja 19:00 (Ahly v FAR omitted - club identity unclear) - Asharq Sports, Goal",
+  "media_id": "17980723301935725",
+  "file": "posts/2026-12-05/arab_clubs_africa_today.jpg"
  }
 ]
