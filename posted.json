@@ -3116,5 +3116,21 @@
   "description": "Story-only live: Barcelona 1-0 Celta Vigo at half-time, LaLiga MD15; Gavi 42' (shot from outside the box) - Ajel live (23:53 Mecca), Al Mashhad (23:59 Mecca). Resolves retry item (live); FT still queued.",
   "media_id": "18030533180868796",
   "file": "posts/2026-12-05/barca_celta_ht_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "time": "2026-12-06T00:27+02:00",
+  "description": "Story-only: Sat late results - Napoli 0-1 Lecce (Geubbels; McTominay penalty saved), Brentford 1-1 Man City - ANSA, Fanpage/Virgilio, Wire Report, VAVEL. Resolves retry items.",
+  "media_id": "18156364558468273",
+  "file": "posts/2026-12-06/late_results_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "time": "2026-12-06T00:28+02:00",
+  "description": "Match reel FT: Barcelona 4-1 Celta Vigo, LaLiga MD15, 5 Dec; Gavi 42', Gordon 57', Raphinha 68' 81', Swedberg 89'; Barca 45 pts top - ESPN, Hihi2 (hay kora). Resolves retry item.",
+  "media_id": "18057473459811692",
+  "file": "posts/2026-12-06/reel_barca_celta.mp4"
  }
 ]
