@@ -2958,5 +2958,21 @@
   "description": "Nightly round-up reel (4 Dec results): Al Nassr 1-0 Al Qadsiah, Bologna 1-0 Roma, Toulouse 0-2 PSG, Bayern 1-0 Paderborn, Al Ahli 2-1 Al Faisaly - published silently by Claude (01:00 fallback; not found on @goats_307 in Windsor data)",
   "media_id": "18033046847920824",
   "file": "posts/2026-12-05/reel_roundup_0005.mp4"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "story",
+  "time": "2026-12-05T12:20+02:00",
+  "description": "Story-only: Europe Sat evening (Mecca): Villarreal v Real Sociedad 20:30, Napoli v Lecce 22:45, Brentford v Man City 23:00 - Sky Sports, ScoreMondo",
+  "media_id": "18197658556410017",
+  "file": "posts/2026-12-05/europe_tonight_story.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "feed",
+  "time": "2026-12-05T12:21+02:00",
+  "description": "Today's match: Chelsea v Liverpool, PL, Sat 5 Dec 15:30 Mecca, Stamford Bridge; Liverpool 5 pts behind leaders Arsenal; doubts Joao Pedro, Gakpo, Gravenberch (channel omitted) - Sky Sports, Yahoo Sports/EPL Index, Pollar",
+  "media_id": "18088390085355582",
+  "file": "posts/2026-12-05/chelsea_liverpool_today.jpg"
  }
 ]
