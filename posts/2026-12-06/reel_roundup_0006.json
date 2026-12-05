@@ -1,0 +1,18 @@
+{"title":"أبرز نتائج الليلة","subtitle":"السبت 05.12.2026","theme":"gold",
+ "slides":[
+  {"tag":"الدوري الإسباني - الجولة 15","theme":"blue","headline":"رباعية برشلونة تكتسح سيلتا",
+   "home":"برشلونة","away":"سيلتا فيغو","home_score":4,"away_score":1,
+   "facts":["غافي وغوردون وثنائية رافينيا"],"source":"ESPN، هاي كورة","date":"05.12.2026"},
+  {"tag":"الدوري الإنجليزي - الجولة 14","theme":"red","headline":"تشيلسي يكتسح ليفربول",
+   "home":"تشيلسي","away":"ليفربول","home_score":3,"away_score":0,
+   "facts":["كايسيدو وإيميغا وإستيفاو، وطرد باركولا"],"source":"Sky Sports، Liverpool FC","date":"05.12.2026"},
+  {"tag":"الدوري الإنجليزي - الجولة 14","theme":"purple","headline":"أول فوز لبوتشيتينو مع يونايتد",
+   "home":"مان يونايتد","away":"كوفنتري","home_score":3,"away_score":1,
+   "facts":["ثنائية كونيا في أول 10 دقائق"],"source":"Sky Sports، Yahoo Sports","date":"05.12.2026"},
+  {"tag":"الدوري الألماني","theme":"green","headline":"هاتريك شيك من دكة البدلاء",
+   "home":"ليفركوزن","away":"غلادباخ","home_score":3,"away_score":1,
+   "facts":["شيك يسجل 3 أهداف بعد الدقيقة 80"],"source":"ESPN، dpa","date":"05.12.2026"},
+  {"tag":"الدوري الإيطالي","theme":"gold","headline":"ليتشي يصدم نابولي",
+   "home":"نابولي","away":"ليتشي","home_score":0,"away_score":1,
+   "facts":["هدف غيبلس وماكتوميناي يضيع ركلة جزاء"],"source":"ANSA، Fanpage","date":"05.12.2026"}
+ ]}
