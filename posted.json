@@ -3108,5 +3108,13 @@
   "description": "FT: Villarreal 3-1 Real Sociedad, LaLiga MD15, 5 Dec; Carlos Romero 57', Mikautadze, Ayoze Perez; Villarreal 4 straight wins all comps; RS scorer omitted (one source) - VAVEL, Canadian Soccer Daily",
   "media_id": "18082522502771592",
   "file": "posts/2026-12-05/villarreal_sociedad_ft.jpg"
+ },
+ {
+  "date": "2026-12-05",
+  "type": "story",
+  "time": "2026-12-05T23:22+02:00",
+  "description": "Story-only live: Barcelona 1-0 Celta Vigo at half-time, LaLiga MD15; Gavi 42' (shot from outside the box) - Ajel live (23:53 Mecca), Al Mashhad (23:59 Mecca). Resolves retry item (live); FT still queued.",
+  "media_id": "18030533180868796",
+  "file": "posts/2026-12-05/barca_celta_ht_story.jpg"
  }
 ]
