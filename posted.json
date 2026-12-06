@@ -3276,5 +3276,23 @@
   "description": "Creative Reel (player stats): Raphinha vs Lamine Yamal LaLiga 2026-27 to 06.12.2026 - goals 21 v 12, assists 3 v 11, apps 15 v 15, G+A 24 v 23; Raphinha top scorer, Yamal 4th; Yamal injured until January - LaLiga.com, FotMob, Sports Mole",
   "media_id": "18129336304898980",
   "file": "posts/2026-12-06/reel_stats_raphinha_yamal.mp4"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "description": "Story-only result (resolves retry item): Juventus 4-0 Udinese, Serie A, 6 Dec - Kabasele OG, Woltemade, Alajbegovic, Boga - Fanpage, DAZN, ESPN",
+  "media_id": "18157858894551308"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "feed",
+  "description": "FT (resolves retry items): CAF Confed MD2 - ASKO de Kara 0-2 Al Ahly (Yasser Ibrahim, Aktay Abdallah late; Lome); Real Bamako 1-4 CS Sfaxien (Maaloul pen); both 6 pts - Al Ahly official, Ahram, Asharq, Babnet",
+  "media_id": "18119328965168220"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "feed",
+  "description": "FT (resolves retry item): Tottenham 1-1 Arsenal, PL MD14, 6 Dec - Kudus overhead kick 1st half, Gabriel header 74' from Rice free kick; Arsenal 4th straight draw, top by 4 pts over Man City - Al Jazeera, The National",
+  "media_id": "18193874836414795"
  }
 ]
