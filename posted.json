@@ -3235,5 +3235,21 @@
   "description": "FT: Newcastle 0-1 Sunderland, PL MD14, 6 Dec, St James' Park; Trai Hume penalty (after VAR, before HT); Amar Dedic (NEW) sent off second yellow in first-half stoppage time - NBC Sports, Brit Brief (also VAVEL, Independent/Yahoo)",
   "media_id": "18136856137606964",
   "file": "posts/2026-12-06/newcastle_sunderland_ft.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "time": "2026-12-06T19:12+02:00",
+  "description": "Story-only result (resolves retry item): Everton 2-2 Fulham, PL MD14, 6 Dec - Barry 19', Dewsbury-Hall 68' (EVE); Larsson 22', Tete 82' (FUL); Fulham 7 without a win - Sky Sports, Complete Sports (also Dave.sport)",
+  "media_id": "18095714390224965",
+  "file": "posts/2026-12-06/everton_fulham_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "time": "2026-12-06T19:12+02:00",
+  "description": "Story-only live: Athletic Club 1-1 Real Madrid, LaLiga MD15, final minutes (88-89'); Laporte 51', Huijsen 56'; Tchouameni sent off 1st half - OKDiario (18:07 CET), Dongqiudi live, Yallakora",
+  "media_id": "18137668652506155",
+  "file": "posts/2026-12-06/athletic_madrid_live_story.jpg"
  }
 ]
