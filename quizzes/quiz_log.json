@@ -105,7 +105,8 @@
   "goal": "Youssef En-Nesyri header, 42nd minute, FIFA World Cup 2022 quarter-final, 10 Dec 2022, Al Thumama Stadium (Qatar); long hanging cross by Yahya Attiat-Allah (from the left per Sky), En-Nesyri beat goalkeeper Diogo Costa (who came for it / hesitated, collided with Ruben Dias per Sky) to head home; Morocco 1-0 Portugal - first African side in a World Cup semi-final",
   "answer": "يوسف النصيري",
   "answer_sources": "Sky Sports match report (Morocco 1-0 Portugal, 10 Dec 2022), ESPN report gameId 633845 (Al Thumama Stadium, 42', Attiat-Allah cross)",
-  "status": "published",
-  "media_id": "18138158359674191"
+  "status": "answered",
+  "media_id": "18138158359674191",
+  "answer_story_media_id": "17895742740511569"
  }
 ]

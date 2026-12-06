@@ -3140,5 +3140,29 @@
   "description": "Nightly round-up reel (made 00:00 run 6 Dec, Razi did not post it by 01:00; published silent by Claude): Barca 4-1 Celta, Chelsea 3-0 Liverpool, Man Utd 3-1 Coventry, Leverkusen 3-1 Gladbach, Napoli 0-1 Lecce",
   "media_id": "17946607179388408",
   "file": "posts/2026-12-06/reel_roundup_0006.mp4"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "time": "2026-12-06T12:20+02:00",
+  "description": "Story-only: quiz #10 answer - Youssef En-Nesyri, Morocco 1-0 Portugal, WC 2022 QF, 10 Dec 2022, Al Thumama, 42' - Sky Sports, ESPN",
+  "media_id": "17895742740511569",
+  "file": "posts/2026-12-06/quiz_10_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "time": "2026-12-06T12:20+02:00",
+  "description": "Story-only: PL Sunday fixtures (Mecca): 17:00 Everton v Fulham, Newcastle v Sunderland; 19:30 Tottenham v Arsenal (leaders) - Sport News Africa, Sport-Flash",
+  "media_id": "18147211534721873",
+  "file": "posts/2026-12-06/pl_sunday_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "feed",
+  "time": "2026-12-06T12:21+02:00",
+  "description": "Today's match: Athletic Club v Real Madrid, LaLiga MD15, Sun 6 Dec 18:15 Mecca (15:15 GMT), San Mames; Real Madrid 2nd, coach Mourinho (channel omitted) - Real Madrid official, Sports Mole, Flashscore",
+  "media_id": "18161673334583155",
+  "file": "posts/2026-12-06/athletic_madrid_today.jpg"
  }
 ]
