@@ -3203,5 +3203,13 @@
   "description": "Story-only result (resolves retry item): Genoa 2-2 Torino, Serie A MD14, 6 Dec - Casadei (TOR), Traore, Messias (GEN), Pellegri late equaliser (minutes differ 13/14, 60/61, 89/90 - omitted) - Goal, La Voce di Genova",
   "media_id": "18119938306835691",
   "published_at": "2026-12-06T16:25+02:00"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "story": "Story-only result: Osasuna 2-0 Elche, LaLiga MD15, 6 Dec - Oroz 3', Budimir 50' pen; Osasuna 19 pts - La Nacion, Navarra.com (okdiario)",
+  "media_id": "17927360211221195",
+  "file": "posts/2026-12-06/osasuna_elche_story.jpg",
+  "time": "2026-12-06T17:27+02:00"
  }
 ]
