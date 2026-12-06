@@ -5,5 +5,19 @@
   "kind": "result",
   "reason": "FT score only in Elbalad; second source (akhbrna) labels its 3-2 as a 'hypothetical scenario' - needs a 2nd reliable source",
   "added_at": "2026-12-06T17:25+02:00"
+ },
+ {
+  "date": "2026-12-06",
+  "item": "Athletic Club v Real Madrid FT (LaLiga MD15; 0-0 at HT, Tchouameni red)",
+  "kind": "live",
+  "reason": "2nd half in progress at 18:40 Hebron; post FT result (match reel slot or feed) once 2 sources confirm",
+  "added_at": "2026-12-06T18:40+02:00"
+ },
+ {
+  "date": "2026-12-06",
+  "item": "Everton v Fulham FT (PL MD14, 6 Dec)",
+  "kind": "result",
+  "reason": "Only VAVEL sidebar showed 1-1 live; no final score/scorers in 2 sources yet",
+  "added_at": "2026-12-06T18:40+02:00"
  }
 ]
