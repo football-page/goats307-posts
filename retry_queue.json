@@ -10,14 +10,7 @@
   "date": "2026-12-06",
   "item": "Athletic Club v Real Madrid FT (LaLiga MD15; 0-0 at HT, Tchouameni red)",
   "kind": "live",
-  "reason": "2nd half in progress at 18:40 Hebron; post FT result (match reel slot or feed) once 2 sources confirm",
-  "added_at": "2026-12-06T18:40+02:00"
- },
- {
-  "date": "2026-12-06",
-  "item": "Everton v Fulham FT (PL MD14, 6 Dec)",
-  "kind": "result",
-  "reason": "Only VAVEL sidebar showed 1-1 live; no final score/scorers in 2 sources yet",
-  "added_at": "2026-12-06T18:40+02:00"
+  "reason": "19:10 Hebron: 1-1 at 88-89' (Laporte 51', Huijsen 56'; OKDiario, Dongqiudi, Yallakora) - no source shows full time yet; post FT as feed once 2 sources confirm",
+  "added_at": "2026-12-06T19:10+02:00"
  }
 ]
