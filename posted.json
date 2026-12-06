@@ -3294,5 +3294,19 @@
   "type": "feed",
   "description": "FT (resolves retry item): Tottenham 1-1 Arsenal, PL MD14, 6 Dec - Kudus overhead kick 1st half, Gabriel header 74' from Rice free kick; Arsenal 4th straight draw, top by 4 pts over Man City - Al Jazeera, The National",
   "media_id": "18193874836414795"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "description": "Story-only result: Getafe 0-3 Valencia, LaLiga MD15, 6 Dec - Pepelu pen 65', Danjuma 68' 78'; Boselli (GET) sent off 90+2' - VAVEL, Football.com (Wire Report confirms 3-0, 65/68/78)",
+  "media_id": "18360740947171341",
+  "published_at": "2026-12-06T22:15+02:00"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "feed",
+  "description": "SPL table after MD14: Al Hilal 36 (game in hand), Al Nassr 34, Al Qadsiah 31, Al Ahli 30, Al Ittihad 28 (game in hand), NEOM 22; Al Hazm 6-2 Al Riyadh - Sabq, Al Jazirah (WAS), also Ahwal, UrduPoint",
+  "media_id": "18092163350292305",
+  "published_at": "2026-12-06T22:15+02:00"
  }
 ]
