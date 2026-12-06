@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "date": "2026-12-06",
+  "item": "Genoa v Torino FT result (Serie A MD14): last seen Genoa 2-1 Torino ~68-77' - Casadei 13' (TOR), Hamed Traore 35', Messias 61' (GEN) per Sky Sport Italia; CBS 2-1 at 77'",
+  "kind": "result",
+  "reason": "Final whistle not yet confirmed by two sources at 15:20 Hebron (Sky still live, CBS no scorers, Sofascore fetch failed); Story-only smaller result",
+  "added_at": "2026-12-06T15:20+02:00"
+ }
+]
