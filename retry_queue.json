@@ -1,16 +1,30 @@
 [
  {
   "date": "2026-12-06",
-  "item": "CAF Confed Cup Group D MD2: Black Bulls 2-3 USM Alger (HT 2-2; Khaldi ~40', Boulaya 45+2', 3rd goal ~68' scorer unclear)",
+  "item": "Tottenham v Arsenal FT (PL MD14; Kudus 37' confirmed; Gabriel equaliser 1-1 confirmed, minute ~74' only Ajel)",
   "kind": "result",
-  "reason": "FT score only in Elbalad; second source (akhbrna) labels its 3-2 as a 'hypothetical scenario' - needs a 2nd reliable source",
-  "added_at": "2026-12-06T17:25+02:00"
+  "reason": "20:30 Hebron: no FT report indexed yet; last confirmed state 1-1 (~18:09 GMT). Post FT as feed (Reel spacing) once 2 sources confirm",
+  "added_at": "2026-12-06T20:50+02:00"
  },
  {
   "date": "2026-12-06",
-  "item": "Athletic Club v Real Madrid FT (LaLiga MD15; 0-0 at HT, Tchouameni red)",
-  "kind": "live",
-  "reason": "19:10 Hebron: 1-1 at 88-89' (Laporte 51', Huijsen 56'; OKDiario, Dongqiudi, Yallakora) - no source shows full time yet; post FT as feed once 2 sources confirm",
-  "added_at": "2026-12-06T19:10+02:00"
+  "item": "CAF Confed: ASKO de Kara v Al Ahly - Al Ahly won, Yasser Ibrahim 84/85'",
+  "kind": "result",
+  "reason": "Final score disputed 1-0 (365Scores) vs 2-0 (Koraplus ticker/twaslnews)",
+  "added_at": "2026-12-06T20:50+02:00"
+ },
+ {
+  "date": "2026-12-06",
+  "item": "CAF Confed: Real Bamako v CS Sfaxien - Sfaxien won (HT 1-2: Kamara 6'; Diarra 14', Maaloul 45+4' pen)",
+  "kind": "result",
+  "reason": "FT 1-4 only on Korabia, no second source",
+  "added_at": "2026-12-06T20:50+02:00"
+ },
+ {
+  "date": "2026-12-06",
+  "item": "Juventus v Udinese (Serie A) - 2-0 ~60' (Kabasele OG; 2nd goal 51' Woltemade vs Fullkrug disputed)",
+  "kind": "result",
+  "reason": "Not finished at 20:25 Hebron; 2nd scorer disputed",
+  "added_at": "2026-12-06T20:50+02:00"
  }
 ]

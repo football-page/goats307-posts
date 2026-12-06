@@ -3251,5 +3251,30 @@
   "description": "Story-only live: Athletic Club 1-1 Real Madrid, LaLiga MD15, final minutes (88-89'); Laporte 51', Huijsen 56'; Tchouameni sent off 1st half - OKDiario (18:07 CET), Dongqiudi live, Yallakora",
   "media_id": "18137668652506155",
   "file": "posts/2026-12-06/athletic_madrid_live_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "story",
+  "time": "2026-12-06T20:50+02:00",
+  "description": "Story-only: Arab clubs in CAF 6 Dec - Confed: Black Bulls 2-3 USM Alger (Khaldi 40' 68', Boulaya 45+2'); CL: Horoya 0-3 Pyramids (Abdelrahman Magdy, Youssef Obama, Mostafa Fathy) - PanAfrica Football, Madar / Cairo24, Al Dawla News. Resolves retry item (USMA).",
+  "media_id": "18183728344433183",
+  "file": "posts/2026-12-06/caf_arab_results_story.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "feed",
+  "time": "2026-12-06T20:51+02:00",
+  "description": "FT: Athletic Club 1-1 Real Madrid, LaLiga, 6 Dec, San Mames; Laporte 51', Huijsen 56'; Tchouameni sent off 33' (VAR); Real Madrid 37 pts, 8 behind Barcelona (45) - Youm7, Al Araby, Kashqol. Resolves retry item.",
+  "media_id": "17931178482427826",
+  "file": "posts/2026-12-06/athletic_madrid_ft.jpg"
+ },
+ {
+  "date": "2026-12-06",
+  "type": "reel",
+  "creative": "player_stats",
+  "time": "2026-12-06T20:52+02:00",
+  "description": "Creative Reel (player stats): Raphinha vs Lamine Yamal LaLiga 2026-27 to 06.12.2026 - goals 21 v 12, assists 3 v 11, apps 15 v 15, G+A 24 v 23; Raphinha top scorer, Yamal 4th; Yamal injured until January - LaLiga.com, FotMob, Sports Mole",
+  "media_id": "18129336304898980",
+  "file": "posts/2026-12-06/reel_stats_raphinha_yamal.mp4"
  }
 ]
