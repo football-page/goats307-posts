@@ -1,3 +1,16 @@
 [
- {"date": "2026-12-07", "item": "Al Hilal v Al Ain, ACL Elite MD6, Kingdom Arena, KO 21:15 Mecca - live score / full-time result", "kind": "live", "reason": "21:00 run: in progress but no live source updated within ~10 min (Ajel last update at kick-off 0-0; Al Jazeera liveblog stale; Flashscore/SofaScore/AiScore gave no data)", "added_at": "2026-12-07T21:15+02:00"}
+ {
+  "date": "2026-12-07",
+  "item": "Al Hilal v Al Ain, ACL Elite MD6, Kingdom Arena, KO 21:15 Mecca - live score / full-time result",
+  "kind": "live",
+  "reason": "22:00 run: match ending ~23:10 Mecca; only HT 0-0 confirmed (Youm7, So3ody); no FT report indexed yet, Dongqiudi 1-0 at 90' unconfirmed/untimestamped",
+  "added_at": "2026-12-07T21:15+02:00"
+ },
+ {
+  "date": "2026-12-07",
+  "item": "Al Sadd v Al Quwa Al Jawiya (Arab clubs), ACL Elite MD6, KO 21:15 Mecca - full-time result",
+  "kind": "result",
+  "reason": "22:00 run: only HT 5-1 Sadd from Vetogate (single source); FT not reported yet",
+  "added_at": "2026-12-07T22:20+02:00"
+ }
 ]
