@@ -3468,5 +3468,21 @@
   "description": "Story-only: Egyptian Premier League round 10 (Tue 8 - Thu 10 Dec) - table Pyramids 27, Zamalek 22, Al Ahly 20; Wed Petrojet v Pyramids, Zamalek v Al Masry; Thu Ghazl El Mahalla v Al Ahly - Al Jazeera Net, Egy2day",
   "media_id": "18125384554947730",
   "file": "posts/2026-12-07/egypt_md10_story.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "story",
+  "time": "2026-12-07T23:16+02:00",
+  "description": "Story-only result (resolves retry item): Al Sadd 6-1 Al Quwa Al Jawiya (Air Force), ACL Elite MD6, 7 Dec - Abdulrazzaq 7' 43', Kamara 9', Afif 37', Firmino 41', Claudinho 80' pen (SAD); Abbas Fawzi 25' (AF); Air Force 6 pts, Sadd 5 - Shafaq News, Shorouk (also Akhbaar24, AFC)",
+  "media_id": "17973805907965880",
+  "file": "posts/2026-12-07/sadd_airforce_ft_story.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "reel",
+  "time": "2026-12-07T23:17+02:00",
+  "description": "Match reel FT: Al Hilal 1-0 Al Ain, ACL Elite MD6, 7 Dec, Kingdom Arena - Watkins late winner (88' per Ajel), Al Ain's first defeat, both 13 pts (resolves retry item) - AFC, Goal, Ajel",
+  "media_id": "18141514219653465",
+  "file": "posts/2026-12-07/hilal_ain_ft_reel.mp4"
  }
 ]
