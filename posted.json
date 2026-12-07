@@ -3340,5 +3340,21 @@
   "description": "Nightly round-up reel 'أبرز نتائج الليلة' (6 Dec): Atletico 5-6 Betis, Tottenham 1-1 Arsenal, Athletic 1-1 Real Madrid, Schalke 0-1 Dortmund, Newcastle 0-1 Sunderland - Part D fallback, Razi did not post it, published silent by Claude",
   "media_id": "18038935088665234",
   "file": "posts/2026-12-07/reel_roundup_0007.mp4"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "story",
+  "time": "2026-12-07T12:25+02:00",
+  "description": "Story-only: UCL MD6 big week (Mecca): Tue 8 Dec 23:00 Barcelona v Man City (Spotify Camp Nou), Wed 9 Dec 23:00 Arsenal v Real Madrid; Barca 4th 12 pts, City 8th 10 pts - FC Barcelona match page, Sport Flash, Bundesliga.com, littlebigreddot, ESPN",
+  "media_id": "18115869455219474",
+  "file": "posts/2026-12-07/ucl_big_week_story.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "feed",
+  "time": "2026-12-07T12:25+02:00",
+  "description": "Pedri mild right groin injury (club statement), misses Barcelona v Man City UCL Tue 8 Dec; evolution will determine availability; Barca 4th 12 pts in UCL - ESPN, Goal (also Yahoo/SB Nation)",
+  "media_id": "18014919756004403",
+  "file": "posts/2026-12-07/pedri_injury.jpg"
  }
 ]
