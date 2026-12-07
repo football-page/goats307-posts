@@ -3403,5 +3403,21 @@
   "description": "Story-only prediction card: Barcelona v Man City, UCL league phase MD6, Tue 8 Dec 23:00 Mecca, Spotify Camp Nou - who wins? (no odds) - FC Barcelona match page, SportsCafe",
   "media_id": "18132496543900740",
   "file": "posts/2026-12-07/barca_city_predict_story.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "story",
+  "time": "2026-12-07T18:20+02:00",
+  "description": "Story-only: LaLiga top 4 (MD15 bar Sevilla v Malaga) - Barca 45, Real Madrid 37, Atletico 34, Betis 33 (30 + win 6-5 at Atletico) - El Debate, Sky Sports",
+  "media_id": "18138727297763468",
+  "file": "posts/2026-12-07/laliga_top4_story.jpg"
+ },
+ {
+  "date": "2026-12-07",
+  "type": "feed",
+  "time": "2026-12-07T18:20+02:00",
+  "description": "Mbappe doubt for Arsenal v Real Madrid (UCL Wed 9 Dec): muscle problem in leg felt in Saturday training, came on ~71' v Athletic, Mourinho no guarantees, tests pending - Football London (AOL), Madrid Universal (Yahoo)",
+  "media_id": "18084958193439688",
+  "file": "posts/2026-12-07/mbappe_doubt.jpg"
  }
 ]
