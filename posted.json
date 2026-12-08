@@ -3595,5 +3595,30 @@
   "description": "Story-only table: UCL league phase top 8 before MD6 - Real Madrid 15, PSG 13, Como 12, Barcelona 12, Liverpool 12, Real Betis 12, Arsenal 11, Man City 10 - NigFooty, PlayNaija",
   "media_id": "18165488221499670",
   "file": "posts/2026-12-08/ucl_table_md5_story.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "story",
+  "time": "2026-12-08T20:30+02:00",
+  "description": "Story-only: Bundesliga top scorers to 08.12.2026 - Schick 13 (12 apps), Fullkrug 11, Olise 7 - ESPN, Vavel",
+  "media_id": "18030269270733104",
+  "file": "posts/2026-12-08/bundesliga_scorers_story.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "reel",
+  "creative": "player_stats",
+  "time": "2026-12-08T20:31+02:00",
+  "description": "Creative Reel (player stats): Raphinha vs Mbappe LaLiga 2026-27 to 08.12.2026 - goals 21 v 14 (1st v 2nd), apps 15 v 16, assists 3 v 3, G+A 24 v 17; Mbappe scored in all 5 UCL league-phase games (6 goals) - ESPN, LaLiga, FotMob, Vavel, realmadrid.com",
+  "media_id": "18180267928455105",
+  "file": "posts/2026-12-08/reel_stats_raphinha_mbappe.mp4"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "feed",
+  "time": "2026-12-08T20:32+02:00",
+  "description": "FT: Al Gharafa 1-3 Al Nassr, ACL Elite MD6 West, 8 Dec, Doha - OG 50' (Amro Surag/Abdelfatah, name differs - omitted), Al-Oui 72', Joao Felix 89', Rakan Al-Ghamdi 90+6' - Kicker, Fixtured (ESPN to 86' 1-1 agrees). Resolves retry item. Caption mentions Ronaldo cross for OG (Almashhad only)",
+  "media_id": "18027748937959458",
+  "file": "posts/2026-12-08/gharafa_nassr_ft.jpg"
  }
 ]
