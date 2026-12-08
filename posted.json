@@ -3564,5 +3564,21 @@
   "media_id": "18090178256651300",
   "file": "posts/2026-12-08/ucl_tuesday_fixtures_story.jpg",
   "published_at": "2026-12-08T16:20+02:00"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "story",
+  "time": "2026-12-08T17:20+02:00",
+  "description": "Story-only stat card: Al Nassr 4 wins in last 5 (Al Qadsiah, Al Hazem, Al Sadd, Pakhtakor; only loss Al Ahli), 11 goals - before Al Gharafa v Al Nassr (kick-off not repeated) - Sports Mole, VAVEL",
+  "media_id": "18181863349452100",
+  "file": "posts/2026-12-08/nassr_form_story.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "feed",
+  "time": "2026-12-08T17:20+02:00",
+  "description": "Barcelona squad v Man City (UCL MD6 Tue 8 Dec): Marc Bernal returns after missing 3 games, Cancelo fit; out Lamine Yamal, Pedri, De Jong, Christensen (also Espart, Bardghji); Barca Atletic call-ups Alex Campos, Orian Goren, Jesse Bisiwu - Barca Universal (Yahoo), YSScores",
+  "media_id": "18155927275534688",
+  "file": "posts/2026-12-08/barca_squad_city.jpg"
  }
 ]
