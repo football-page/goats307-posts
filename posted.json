@@ -3517,5 +3517,21 @@
   "type": "feed",
   "description": "Today's match feed card: Barcelona v Man City, UCL MD6 Tue 8 Dec 23:00 Mecca, Spotify Camp Nou; Barca 4th 12 pts, City 8th 10 pts; Rodri v former club, first European meeting in 10 years - Al Jazeera, Goal, Fox Sports",
   "media_id": "18229457113341666"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "story",
+  "time": "2026-12-08T13:25+02:00",
+  "description": "Story-only stat card: Real Madrid 5 wins from 5 in UCL league phase; Arsenal 3W 2D; Arsenal v Real Madrid Wed 9 Dec 23:00 Mecca, Emirates; Rodrygo & Asencio still in rehab (Mbappe status conflicting - omitted) - Forbes, The False 9, realmadrid.com, Fox Sports (AP)",
+  "media_id": "17942852103408749",
+  "file": "posts/2026-12-08/rm_arsenal_stat_story.jpg"
+ },
+ {
+  "date": "2026-12-08",
+  "type": "feed",
+  "time": "2026-12-08T13:26+02:00",
+  "description": "Today's match: Al Gharafa v Al Nassr, ACL Elite MD6 (West), Tue 8 Dec 19:00 Mecca, Thani bin Jassim Stadium Doha, beIN SPORTS 3; Al Nassr without Sultan Al Ghannam (ACL injury); standings omitted (single source) - 365Scores, Cairo Mubasher, Khel Now",
+  "media_id": "18137069245774236",
+  "file": "posts/2026-12-08/gharafa_nassr_today.jpg"
  }
 ]
