@@ -3767,5 +3767,21 @@
   "description": "Story-only team news: Real Madrid before Arsenal (UCL MD6) - Mbappe doubt, minor problem, Mourinho: player and medical dept decide; Konate back in squad; Rodrygo and Asencio long-term injured - Forbes, GiveMeSport",
   "media_id": "18663985807002654",
   "published_at": "2026-12-09T18:20+02:00"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "story",
+  "time": "2026-12-09T19:20+02:00",
+  "description": "Story-only prediction card: Dortmund v Inter, UCL MD6 Wed 9 Dec 23:00 Mecca; H2H 7 meetings - Inter 4 W, Dortmund 2, 1 D; Dortmund 10 pts from 5 - UEFA, Inter.it, Khel Now",
+  "media_id": "18169224439496257",
+  "file": "posts/2026-12-09/dortmund_inter_story.jpg"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "story",
+  "time": "2026-12-09T19:21+02:00",
+  "description": "Story-only (resolves retry item): Barca Femeni reach 2,000 league goals with 4-1 derby win v Espanyol (8 Dec, Estadi Johan Cruyff); Claudia Pina hat-trick (85 league goals); Barca stay top of Liga F - fcbarcelona.com, Reinas del Balon, ara.cat",
+  "media_id": "18139170763836330",
+  "file": "posts/2026-12-09/barca_femeni_2000_story.jpg"
  }
 ]
