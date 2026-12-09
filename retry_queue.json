@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "date": "2026-12-09",
+  "item": "Live story: Arsenal v Real Madrid UCL MD6 (HT 2-3 per ESPN/Sports Mole; Mbappe 2' 19', Diomande 4', Odegaard 13', Gyokeres 38')",
+  "kind": "live",
+  "reason": "23:00 run: current second-half score could not be confirmed - only ESPN had live data (cached at 45+4'), other live pages were stale snapshots or failed; search titles hinted 2-4, unconfirmed",
+  "added_at": "2026-12-09T23:30+02:00"
+ }
+]
