@@ -3694,5 +3694,23 @@
   "description": "Round-up reel 'أبرز نتائج الليلة' (8 Dec): Barca 2-1 Man City, Bayern 3-5 Slavia, Al Gharafa 1-3 Al Nassr, Aston Villa 1-1 PSG, Man Utd 1-1 Leipzig - Part D fallback, published silent by Claude (Razi had not posted it)",
   "media_id": "17998724970021882",
   "file": "posts/2026-12-09/reel_roundup_0009.mp4"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "story",
+  "description": "Story-only (resolves 3 retry items): UCL MD6 Tue 8 Dec other results - Napoli 2-1 Club Brugge, AEK Athens 3-3 Galatasaray, Roma 0-0 Sporting CP - Tuttosport, Khel Now, SportsCafe",
+  "media_id": "18134595139856366"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "story",
+  "description": "Story-only: UCL MD6 Wednesday 9 Dec fixtures (Mecca): 20:45 Betis v Como, Slovan Bratislava v Shakhtar; 23:00 Arsenal v Real Madrid, Dortmund v Inter, Liverpool v Porto, PSV v Atletico, Stuttgart v Lille, Lens v Bodo/Glimt, LASK v Fenerbahce - realmadrid.com, SI",
+  "media_id": "17895340176619345"
+ },
+ {
+  "date": "2026-12-09",
+  "type": "feed",
+  "description": "Today's match feed card: Arsenal v Real Madrid, UCL MD6 Wed 9 Dec 23:00 Mecca, Emirates; RM 15 pts (5/5 wins) retake top from Barca with a win; Arsenal 11 pts unbeaten in 5 - realmadrid.com, SI, AfricaSoccer",
+  "media_id": "18350587324258688"
  }
 ]
