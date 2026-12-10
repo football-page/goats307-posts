@@ -3871,5 +3871,23 @@
   "description": "Nightly round-up reel (UCL MD6 Wed 9 Dec): Arsenal 2-4 RM, Liverpool 1-2 Porto, Dortmund 2-1 Inter, Lens 4-0 Bodo/Glimt, PSV 1-1 Atletico - published silently by Claude in 01:00 fallback (Razi did not post it)",
   "media_id": "18132700960869250",
   "file": "posts/2026-12-10/reel_roundup_0010.mp4"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "story",
+  "description": "Answer Story for quiz #12: scorer Mohamed Salah - Liverpool 2-0 Chelsea, Premier League, 14 Apr 2019, Anfield, 53' - Sky Sports, Premier League",
+  "media_id": "18134613601695652"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "story",
+  "description": "Story-only fixtures: UEL Thu 10 Dec (Mecca) - 20:45 Marseille v Celta Vigo; 23:00 Milan v Sunderland, Leverkusen v Besiktas - ESPN, Football Web Pages (Sport Flash agrees)",
+  "media_id": "17928609804441905"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "feed",
+  "description": "Mourinho defends Vinicius Jr after benching him for whole 4-2 win at Arsenal (UCL MD6, 9 Dec): 'I'm a defender of Vinicius', would have brought him on if game changed, ready for Sunday - Sports Mole, Yahoo Sports (Madrid Universal)",
+  "media_id": "17958583722302895"
  }
 ]
