@@ -3975,5 +3975,19 @@
   "description": "Story-only: Hakimi named CAF African Player of the Year 2026 for second year running (Lagos, 2 Dec); Temwa Chawinga women's winner - Reuters (Dubai Eye), Blueprint",
   "media_id": "18018643280974719",
   "file": "posts/2026-12-10/hakimi_caf_story.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "story",
+  "description": "Story-only FT: Marseille 1-1 Celta Vigo, UEL MD6, 10 Dec, Velodrome behind closed doors - Hugo Alvarez 70', Igor Paixao pen (minute differs 73/74, omitted) - Metropolitano, Football.com (VAVEL confirms closed doors). Resolves retry item",
+  "media_id": "18133404985846577",
+  "file": "posts/2026-12-10/marseille_celta_story.jpg"
+ },
+ {
+  "date": "2026-12-10",
+  "type": "story",
+  "description": "Story-only FT: Riga 1-6 Atalanta, UECL, 10 Dec, snow - Ederson 14' + pen (late), Rowe 38' 64', De Ketelaere 53', Samardzic 75'; Jurkovskis 88' - Italpress, QN, Fanpage (soccerstats agrees). Resolves retry item",
+  "media_id": "17918908758489287",
+  "file": "posts/2026-12-10/riga_atalanta_story.jpg"
  }
 ]
