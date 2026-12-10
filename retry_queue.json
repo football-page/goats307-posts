@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-10",
+  "item": "FT Marseille v Celta Vigo, UEL MD6 (Story-only result)",
+  "kind": "result",
+  "reason": "Only Flashscore metadata shows 1-1, no FT status/scorers; VAVEL and Bleacher Report snapshots stale (0-0, first half)",
+  "added_at": "2026-12-10T21:50+02:00"
+ },
+ {
+  "date": "2026-12-10",
+  "item": "FT Riga v Atalanta, UECL (Story-only result)",
+  "kind": "result",
+  "reason": "Only Flashscore metadata shows 1-6, no FT status/scorers; ESPN page pre-match only",
+  "added_at": "2026-12-10T21:50+02:00"
+ }
+]
