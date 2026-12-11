@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-11",
+  "item": "FT Hamburger SV v Schalke 04, Bundesliga MD13, 11 Dec (Story-only result)",
+  "kind": "result",
+  "reason": "No live source confirmed score/status: ESPN snapshot 0-2 (Karaman 10', Sylla 11') conflicts with its own 'No Goals'; bundesliga.com and sporty cached pre-match; TNT region-blocked; reviersport robots error",
+  "added_at": "2026-12-11T23:15+02:00"
+ },
+ {
+  "date": "2026-12-11",
+  "item": "FT Elche v Sevilla, LaLiga, 11 Dec (Story-only result)",
+  "kind": "result",
+  "reason": "Only Dongqiudi (0-0 at 45') shows this match; Sporting Life/LiveScore pages show an older 2025-26 fixture",
+  "added_at": "2026-12-11T23:15+02:00"
+ }
+]
