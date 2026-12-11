@@ -130,5 +130,15 @@
   "status": "answered",
   "media_id": "18109668536634348",
   "answer_story_media_id": "18134613601695652"
+ },
+ {
+  "date": "2026-12-11",
+  "spec": "quizzes/quiz_13_ronaldo_juventus_2018.json",
+  "video": "posts/2026-12-11/quiz_13.mp4",
+  "goal": "Cristiano Ronaldo bicycle kick, 64th minute (his 2nd goal; he opened at 2'47\" from Isco's cross), UEFA Champions League quarter-final 1st leg, 3 Apr 2018, Allianz Stadium Turin; Vazquez shot saved by Buffon, Carvajal delivered the ball back to the penalty spot; Juventus 0-3 Real Madrid",
+  "answer": "كريستيانو رونالدو",
+  "answer_sources": "AP via Washington Times (64th minute, 3-0, QF 1st leg, Buffon), Mail & Guardian/AFP (Turin, after 64 minutes, Carvajal crossed, 3-0); also theScore (build-up, 3 Apr 2018, Allianz Stadium) and The Standard (Carvajal's chipped ball, 3-0)",
+  "status": "published",
+  "media_id": "18152861176538172"
  }
 ]
