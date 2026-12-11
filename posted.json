@@ -4084,5 +4084,21 @@
   "description": "Story-only: FIFA Women's World Cup 2027 final draw tonight 11 Dec, 19:30 Mecca (16:30 UTC), Museum of Modern Art Rio; Morocco and Algeria in Pot 4 of 32 teams; tournament 24 Jun-25 Jul 2027 - FIFA, Le360, Morocco World News (GHANAsoccernet confirms Pot 4)",
   "media_id": "17988591198092492",
   "file": "posts/2026-12-11/wwc2027_draw_story.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "story",
+  "time": "2026-12-11T16:25+02:00",
+  "description": "Story-only: Real Madrid Friday training - Rodrygo completed part of session with group (partial return), Raul Asencio training alone; Osasuna Sun MD16 - EFE (Infobae), FutbolFantasy",
+  "media_id": "18049974269838657",
+  "file": "posts/2026-12-11/rodrygo_return_story.jpg"
+ },
+ {
+  "date": "2026-12-11",
+  "type": "feed",
+  "time": "2026-12-11T16:26+02:00",
+  "description": "Flick presser before Malaga v Barcelona (Sat 12 Dec): keep 8-point lead; Espart back Monday, Pedri after Zaragoza match; dream to win UCL; doesn't need long contract, never said he wouldn't stay; January signings not easy - FCBarcelona.com, Goal (Yahoo/Barca Universal agrees)",
+  "media_id": "18112752515630756",
+  "file": "posts/2026-12-11/flick_malaga_presser.jpg"
  }
 ]
