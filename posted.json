@@ -4328,5 +4328,19 @@
   "description": "Match Reel FT: Malaga 0-6 Barcelona, LaLiga MD16, La Rosaleda, 12 Dec - Fermin Lopez 15', 33'; Raphinha pen 45+4'; sub Gabriel Jesus 2; Adeyemi; Barca 11 pts clear - Reuters (Arab News), AFP (Yahoo)",
   "media_id": "18157981732540273",
   "file": "posts/2026-12-12/reel_malaga_barca_ft.mp4"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "2026-12-12T23:20+02:00",
+  "type": "story",
+  "description": "Story-only results: Bundesliga MD13 Sat 12 Dec - Dortmund 4-2 Augsburg (4 points clear of Bayern), Koln 4-1 Leipzig, Stuttgart 2-1 Union, Elversberg 4-1 Paderborn, Gladbach 2-2 Frankfurt - dpa (Yahoo), AFP (Channels TV), SID (web.de)",
+  "media_id": "18489394837113354"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "2026-12-12T23:22+02:00",
+  "type": "story",
+  "description": "Story-only result: PSG 2-0 Paris FC, Ligue 1 Paris derby, 12 Dec - Vitinha pen 10', Ndjantou 42'; PSG top - ESPN, AFP (SuperSport). (First publish attempt returned 'media not found' error; retry succeeded)",
+  "media_id": "17951231625374597"
  }
 ]
