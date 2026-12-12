@@ -4201,5 +4201,21 @@
   "description": "Barcelona squad v Malaga (LaLiga MD16, Sat 12 Dec 20:30 Mecca, La Rosaleda): 22 players, without Lamine Yamal, Pedri, Frenkie de Jong; 8-point lead - Goal, World Today Journal",
   "media_id": "18119924651150873",
   "file": "posts/2026-12-12/barca_malaga_squad.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "story",
+  "time": "2026-12-12T13:25+02:00",
+  "description": "Story-only prediction card: Man City v Chelsea, Premier League, Etihad, Sat 12 Dec 20:30 Mecca - Football Web Pages, Sport Flash (Particle 12:30pm ET agrees)",
+  "media_id": "18157884691547729",
+  "file": "posts/2026-12-12/city_chelsea_predict_story.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "feed",
+  "time": "2026-12-12T13:26+02:00",
+  "description": "Mourinho presser 12 Dec: 'Vinicius will play tomorrow because he deserves it' v Osasuna (Sun 13 Dec, Bernabeu); Vinicius unused in 4-2 win at Arsenal; Camavinga remark omitted (single source) - Madrid Universal/Yahoo (via AS), Business Upturn; Comuniate agrees",
+  "media_id": "18093339851253524",
+  "file": "posts/2026-12-12/mourinho_vinicius.jpg"
  }
 ]
