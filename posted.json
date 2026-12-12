@@ -4304,5 +4304,29 @@
   "description": "Live Story-only: Malaga 0-3 Barcelona, 74' (Fermin Lopez 15', 33'; Raphinha 45+4' pen), LaLiga MD16 - Ajel (updated 22:07 Mecca), Youm7 (HT 0-3, same scorers)",
   "media_id": "18021742997973731",
   "file": "posts/2026-12-12/malaga_barca_live2_story.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "story",
+  "time": "2026-12-12T22:09+02:00",
+  "description": "Story-only result: Man City 3-3 Chelsea, PL MD15, Etihad, 12 Dec - Colwill 20', Haaland 52' (later goals omitted: single verbatim source) - ESPN, NBC Sports",
+  "media_id": "18078474323774755",
+  "file": "posts/2026-12-12/city_chelsea_story.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "story",
+  "time": "2026-12-12T22:09+02:00",
+  "description": "Story-only stat card: Raphinha 22 LaLiga goals, league top scorer (penalty v Malaga), to 12.12.2026 - AFP (Yahoo), SportsDunia",
+  "media_id": "18120155552464201",
+  "file": "posts/2026-12-12/raphinha_22_story.jpg"
+ },
+ {
+  "date": "2026-12-12",
+  "type": "reel",
+  "time": "2026-12-12T22:15+02:00",
+  "description": "Match Reel FT: Malaga 0-6 Barcelona, LaLiga MD16, La Rosaleda, 12 Dec - Fermin Lopez 15', 33'; Raphinha pen 45+4'; sub Gabriel Jesus 2; Adeyemi; Barca 11 pts clear - Reuters (Arab News), AFP (Yahoo)",
+  "media_id": "18157981732540273",
+  "file": "posts/2026-12-12/reel_malaga_barca_ft.mp4"
  }
 ]
