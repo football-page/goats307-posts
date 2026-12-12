@@ -4342,5 +4342,13 @@
   "type": "story",
   "description": "Story-only result: PSG 2-0 Paris FC, Ligue 1 Paris derby, 12 Dec - Vitinha pen 10', Ndjantou 42'; PSG top - ESPN, AFP (SuperSport). (First publish attempt returned 'media not found' error; retry succeeded)",
   "media_id": "17951231625374597"
+ },
+ {
+  "date": "2026-12-12",
+  "time": "2026-12-13T01:09+02:00",
+  "type": "reel",
+  "description": "Nightly round-up reel Sat 12 Dec (made in 00:00 run, published silently by Claude in 01:00 fallback): Malaga 0-6 Barcelona, Al Nassr 2-1 Al Shabab, Man City 3-3 Chelsea, Dortmund 4-2 Augsburg, PSG 2-0 Paris FC",
+  "media_id": "18252391786313389",
+  "file": "posts/2026-12-13/reel_roundup_1212.mp4"
  }
 ]
