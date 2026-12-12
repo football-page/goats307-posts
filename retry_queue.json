@@ -3,21 +3,14 @@
   "date": "2026-12-12",
   "item": "Stat: Barcelona league run without a draw / record vs Aston Villa 1890s (World Today Journal says 51 matches, 52 would be record)",
   "kind": "news",
-  "reason": "single current source; All Football piece is from 2025-26; 17:00: not re-checked further, still single source - kept; 18:00 re-check: not re-checked further this run (Al Nassr live coverage first) - kept",
+  "reason": "single current source; All Football piece is from 2025-26; 17:00: not re-checked further, still single source - kept; 18:00 re-check: not re-checked further this run (Al Nassr live coverage first) - kept; 19:00 re-check: not re-checked further, still single source - kept",
   "added_at": "2026-12-12T12:35+02:00"
  },
  {
   "date": "2026-12-12",
   "item": "Qatar national team: Roberto Martinez appointment as head coach",
   "kind": "news",
-  "reason": "reported only (Peninsula, Qatar Tribune, Italpress, Romano); no official QFA announcement yet; 16:00 re-check: Flashscore/Qatar Tribune still 'set to be named', no official QFA announcement - kept; 17:00 re-check: still no official QFA announcement - kept; 18:00 re-check: not re-checked further this run (Al Nassr live coverage first) - kept",
+  "reason": "reported only (Peninsula, Qatar Tribune, Italpress, Romano); no official QFA announcement yet; 16:00 re-check: Flashscore/Qatar Tribune still 'set to be named', no official QFA announcement - kept; 17:00 re-check: still no official QFA announcement - kept; 18:00 re-check: not re-checked further this run (Al Nassr live coverage first) - kept; 19:00 re-check: still no official QFA announcement (Flashscore/Qatar Tribune 'set to be named') - kept",
   "added_at": "2026-12-12T15:30+02:00"
- },
- {
-  "date": "2026-12-12",
-  "item": "Live: Al Nassr v Al Shabab, SPL MD15 (KO 16:00 UTC / 19:00 Mecca, Al-Awwal Park, Thmanyah 1) - live/FT score",
-  "kind": "live",
-  "reason": "18:00 run: Sofascore and so3ody both showed 0-0 at 8' but stayed frozen at 8' ~20 min after kick-off with no update timestamp (cached); Akhbar El Yom headline 'Al Nassr lead in 1st half' unreadable (robots) and undated - score unclear, live Story card rendered (posts/2026-12-12/nassr_shabab_live_story.jpg) but NOT published",
-  "added_at": "2026-12-12T18:28+02:00"
  }
 ]
