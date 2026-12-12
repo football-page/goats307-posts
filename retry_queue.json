@@ -1,1 +1,23 @@
-[]
+[
+ {
+  "date": "2026-12-12",
+  "item": "Mourinho presser (12 Dec): 'Vinicius is going to play' v Osasuna; Camavinga 'not a holding six'",
+  "kind": "news",
+  "reason": "only Comuniate confirmed; OneFootball page failed",
+  "added_at": "2026-12-12T12:35+02:00"
+ },
+ {
+  "date": "2026-12-12",
+  "item": "Kick-off Story: Al Nassr v Al Shabab, SPL MD15, Sat 12 Dec, Al-Awwal Park, 17:30 GMT (20:30 Mecca)",
+  "kind": "news",
+  "reason": "only KhelNow is a reliable source for time; second source was a betting-stream page",
+  "added_at": "2026-12-12T12:35+02:00"
+ },
+ {
+  "date": "2026-12-12",
+  "item": "Stat: Barcelona league run without a draw / record vs Aston Villa 1890s (World Today Journal says 51 matches, 52 would be record)",
+  "kind": "news",
+  "reason": "single current source; All Football piece is from 2025-26",
+  "added_at": "2026-12-12T12:35+02:00"
+ }
+]
