@@ -1,1 +1,4 @@
-[]
+[
+ {"date": "2026-12-13", "item": "Arsenal v Bournemouth FT result (PL MD15, KO 17:00 Mecca)", "kind": "result", "reason": "17:00 run: only Al Jazeera had a live state (1-1 at 41', Havertz 9', Hill 32'); other sources stale/unavailable; match not finished", "added_at": "2026-12-13T17:30+02:00"},
+ {"date": "2026-12-13", "item": "Inter v Torino FT result (Serie A MD15, KO 17:00 Mecca)", "kind": "result", "reason": "17:00 run: only ESPN had HT 1-2 with contradictory scorer list; no second live source", "added_at": "2026-12-13T17:30+02:00"}
+]
