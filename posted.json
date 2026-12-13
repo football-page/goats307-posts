@@ -4475,5 +4475,21 @@
   "description": "Story-only result: LaLiga MD16 Deportivo 1-1 Athletic Club (FT) - Nsongo 19'; Villares OG 85'; Athletic 24 pts, Depor 19 - El Gol Digital, Sporkolik (beIN 1-1 at 92' earlier)",
   "media_id": "18184857103434229",
   "file": "posts/2026-12-13/story_depor_athletic_ft.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "story",
+  "time": "2026-12-13T21:20+02:00",
+  "description": "Story-only result: PL MD15 Coventry 0-6 Aston Villa (FT) - Jackson hat-trick 13' 49' 89', Manzambi 18', Alysson 78' 80'; Villa 11 league games unbeaten - Flashscore, football.com",
+  "media_id": "18118468244161594",
+  "file": "posts/2026-12-13/story_coventry_villa_ft.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "feed",
+  "time": "2026-12-13T21:21+02:00",
+  "description": "FT Bundesliga MD13: Hoffenheim 3-1 Bayern - Hlozek pen 19' & 65', N. Brown 29' (FCB), Asllani 85'; Bayern's first league defeat of the season - dpa/Yahoo, VAVEL",
+  "media_id": "18194098219413024",
+  "file": "posts/2026-12-13/feed_hoffenheim_bayern_ft.jpg"
  }
 ]
