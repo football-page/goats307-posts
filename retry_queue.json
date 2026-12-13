@@ -1,16 +1,1 @@
-[
- {
-  "date": "2026-12-13",
-  "item": "Hoffenheim v Bayern (Bundesliga MD13) - FT result (feed card if Bayern lose: first league defeat)",
-  "kind": "result",
-  "reason": "20:10 run: ESPN 79' and Fox 71' agree Hoffenheim 2-1 Bayern (Hlozek pen 19', N. Brown 29', Hlozek 65') but no source showed full time yet; ESPN shot map lists different scorers - recheck scorers",
-  "added_at": "2026-12-13T19:25+02:00"
- },
- {
-  "date": "2026-12-13",
-  "item": "Coventry v Aston Villa (PL MD15) - Story-only FT result",
-  "kind": "result",
-  "reason": "only ESPN (58', 0-3: Jackson 13' 49', Manzambi 18') was recent; Fox stale at 45+3' (0-2), Sky blog unavailable",
-  "added_at": "2026-12-13T20:12+02:00"
- }
-]
+[]
