@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-13",
+  "item": "Hoffenheim v Bayern (Bundesliga MD13) - result card/Story once finished",
+  "kind": "result",
+  "reason": "only t-online live ticker showed 1-1 at 30' (Hlozek pen 19', N. Brown 29'); no second live source updated",
+  "added_at": "2026-12-13T19:25+02:00"
+ },
+ {
+  "date": "2026-12-13",
+  "item": "Deportivo v Athletic Club FT (LaLiga MD16) - Story-only result",
+  "kind": "result",
+  "reason": "only beIN showed 1-1 at 92' (Nsongo 19', Villares OG 85'); not confirmed as FT by a second source",
+  "added_at": "2026-12-13T19:25+02:00"
+ }
+]
