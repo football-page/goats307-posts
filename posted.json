@@ -4350,5 +4350,21 @@
   "description": "Nightly round-up reel Sat 12 Dec (made in 00:00 run, published silently by Claude in 01:00 fallback): Malaga 0-6 Barcelona, Al Nassr 2-1 Al Shabab, Man City 3-3 Chelsea, Dortmund 4-2 Augsburg, PSG 2-0 Paris FC",
   "media_id": "18252391786313389",
   "file": "posts/2026-12-13/reel_roundup_1212.mp4"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "story",
+  "time": "2026-12-13T12:20+02:00",
+  "description": "Story-only fixtures: Premier League Sun 13 Dec (Mecca) - 17:00 Arsenal v Bournemouth, Brighton v Everton, Sunderland v Nottm Forest; 19:30 Coventry v Aston Villa; 22:00 Crystal Palace v Man Utd - Sport Flash (UK times), btolat (GMT+2)",
+  "media_id": "18154788265566535",
+  "file": "posts/2026-12-13/story_pl_fixtures.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "feed",
+  "time": "2026-12-13T12:21+02:00",
+  "description": "Today's match: Real Madrid v Osasuna, LaLiga MD16, Bernabeu, 23:00 Mecca (20:00 GMT); RM 2nd 37 pts, Osasuna 11th 19 pts; Mbappe 14 league goals, Budimir 10 - Flashscore, Khel Now, 101 Great Goals, Squawka",
+  "media_id": "17924841633262559",
+  "file": "posts/2026-12-13/feed_rm_osasuna.jpg"
  }
 ]
