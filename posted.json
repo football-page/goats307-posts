@@ -4442,5 +4442,21 @@
   "type": "feed",
   "description": "FT PL MD15: Arsenal 4-1 Bournemouth - Havertz pen 9', Hill 32' (BOU), Odegaard pen 52' & 75', Guimaraes 56'; Arsenal 34 pts, 6 clear of Man City; ends 6-game winless run - Independent, ESPN, DSN",
   "media_id": "18126965033020524"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "story",
+  "time": "2026-12-13T19:30+02:00",
+  "description": "Story-only result: PL MD15 Sunderland 2-2 Nottm Forest (FT) - Isidor 4', O'Nien 61' (SUN); Ndoye 45+2', Delap 52' (NFO) - ESPN, Sky Sports",
+  "media_id": "18112963084942626",
+  "file": "posts/2026-12-13/story_sunderland_forest_ft.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "feed",
+  "time": "2026-12-13T19:31+02:00",
+  "description": "FT PL MD15: Brighton 2-1 Everton - Kostoulas winner; Brighton 3rd 27 pts, Everton 18 - ESPN, Dongqiudi",
+  "media_id": "18441050194199708",
+  "file": "posts/2026-12-13/feed_brighton_everton_ft.jpg"
  }
 ]
