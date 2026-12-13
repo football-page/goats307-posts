@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-13",
+  "item": "Real Madrid v Osasuna (LaLiga MD16, KO 21:00 CET) live score / result",
+  "kind": "live",
+  "reason": "Live pages fetched at 22:10 Hebron were still pre-match copies; no two live sources with current score",
+  "added_at": "2026-12-13T22:20+02:00"
+ },
+ {
+  "date": "2026-12-13",
+  "item": "Crystal Palace v Manchester United (PL MD15) full-time result",
+  "kind": "result",
+  "reason": "Still in progress at 22:10 Hebron (ESPN half-time snapshot 1-0 Palace, Mateta 35'); no full-time confirmation from two sources",
+  "added_at": "2026-12-13T22:20+02:00"
+ }
+]
