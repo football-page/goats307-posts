@@ -4406,5 +4406,21 @@
   "description": "Story-only stat card: Arsenal (PL leaders) 6 games without a win in all competitions, host 8th-placed Bournemouth today 17:00 Mecca, Saka out injured - Dongqiudi, K24 Digital",
   "media_id": "18037996628860526",
   "file": "posts/2026-12-13/story_arsenal_winless.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "story",
+  "time": "2026-12-13T16:15+02:00",
+  "description": "Story-only news: Unai Emery extends Aston Villa contract to 2031 (announced 10 Dec); Villa at Coventry today 19:30 Mecca - ITV, Flashscore UK",
+  "media_id": "18133504585892135",
+  "file": "posts/2026-12-13/story_emery_2031.jpg"
+ },
+ {
+  "date": "2026-12-13",
+  "type": "feed",
+  "time": "2026-12-13T16:16+02:00",
+  "description": "FT Serie A MD15 derby: Lazio 2-1 Roma (13 Dec, Olimpico) - Noslin 4', Malen 31' (ROM), Zaccagni pen 73'; Gasperini sent off end of 1st half after Soule goal ruled out by VAR; Lazio 39 pts, 6 clear of Roma, unbeaten - AP (Yahoo), Football Italia (Yahoo), Cairo24",
+  "media_id": "18046021142658911",
+  "file": "posts/2026-12-13/feed_lazio_roma_ft.jpg"
  }
 ]
