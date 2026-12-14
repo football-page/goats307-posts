@@ -4659,5 +4659,21 @@
   "description": "FT Serie A MD15: Atalanta 3-0 Genoa (14 Dec) - Elmas 1st half, Krstovic early 2nd half, Scamacca stoppage time (minutes differ slightly between sources - omitted); Atalanta 9th on 22 pts, above Napoli - Goal, Flashscore (RPP agrees)",
   "media_id": "18138486448757235",
   "file": "posts/2026-12-14/feed_atalanta_genoa_ft.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "feed",
+  "time": "2026-12-15T00:30+02:00",
+  "description": "FT PL MD15: Hull City 2-0 Tottenham (14 Dec) - McBurnie pen + Kinsky OG, both early in 1st half (minutes not given); Hull 24 pts - SB Nation/Yahoo, Britbrief (TNT headline names McBurnie pen and Kinsky OG)",
+  "media_id": "18065647400646849",
+  "file": "posts/2026-12-15/feed_hull_spurs_ft.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "feed",
+  "time": "2026-12-15T00:31+02:00",
+  "description": "FT Serie A MD15: Juventus 1-2 Monza (14 Dec) - Woltemade 35', Toure 77', Gatti OG 87'; Juve miss chance to enter top six - Football Italia, beIN Sports",
+  "media_id": "17922639747496872",
+  "file": "posts/2026-12-15/feed_juve_monza_ft.jpg"
  }
 ]
