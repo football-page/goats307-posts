@@ -149,7 +149,8 @@
   "goal": "Riyad Mahrez stoppage-time (90+5 per ESPN/Reuters; 'six minutes into added time' per mancity.com) left-foot free kick from the edge of the box, curled into the far/top left-hand corner past keeper Daniel Akpeyi, Africa Cup of Nations 2019 semi-final, 14 July 2019, Cairo (Cairo International Stadium); Algeria 2-1 Nigeria (Troost-Ekong OG 40', Ighalo pen 72', Mahrez 90+5')",
   "answer": "رياض محرز",
   "answer_sources": "ESPN/Reuters match report (gameId 539318), mancity.com match report (David Clayton, 14 Jul 2019), Al Jazeera (News Agencies)",
-  "status": "published",
-  "media_id": "17916635118571859"
+  "status": "answered",
+  "media_id": "17916635118571859",
+  "answer_story_media_id": "17959768785319520"
  }
 ]

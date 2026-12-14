@@ -4525,5 +4525,29 @@
   "description": "Nightly round-up reel 'أبرز نتائج الليلة' (13 Dec): Real Madrid 5-0 Osasuna, Hoffenheim 3-1 Bayern, Arsenal 4-1 Bournemouth, Lazio 2-1 Roma, Napoli 1-1 Milan - published silently by Claude in 01:00 fallback (Razi had not posted it)",
   "media_id": "18047958038648454",
   "file": "posts/2026-12-14/reel_roundup_1312.mp4"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "story",
+  "time": "2026-12-14T12:15+02:00",
+  "description": "Answer Story for goal quiz #14: Riyad Mahrez stoppage-time free kick, Algeria 2-1 Nigeria, AFCON 2019 semi-final, 14 Jul 2019, Cairo - ESPN/Reuters, mancity.com",
+  "media_id": "17959768785319520",
+  "file": "posts/2026-12-14/quiz14_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "story",
+  "time": "2026-12-14T12:30+02:00",
+  "description": "Story-only kick-off card: Espanyol v Celta Vigo, LaLiga MD16, RCDE Stadium, tonight 23:00 Mecca (20:00 UK); Espanyol 14th 17 pts, Celta 16th 13 pts - Squawka, FootballDream (sport-flash 20:00 GMT agrees)",
+  "media_id": "18124767971105755",
+  "file": "posts/2026-12-14/story_espanyol_celta.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "feed",
+  "time": "2026-12-14T12:31+02:00",
+  "description": "Today's match: Hull City v Tottenham, PL MD15, 23:00 Mecca (20:00 UK); Hull 21 pts, Spurs 20 pts after 14 games (positions differ between sources - omitted) - Squawka, Football Web Pages (sport-flash agrees on time)",
+  "media_id": "18040666853912582",
+  "file": "posts/2026-12-14/feed_hull_spurs.jpg"
  }
 ]
