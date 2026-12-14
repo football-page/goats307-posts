@@ -4635,5 +4635,21 @@
   "description": "Creative Reel (player stats): Toney vs Ronaldo SPL 2026-27 scorers race to 14.12.2026 - goals 19 v 10, apps 13 v 14 (1.46 v 0.71 per game), gap 5 on 22 Nov -> 9 now, Toney 4 assists; 2nd on 10: Ronaldo, Watkins, En-Nesyri, Domingues - ESPN, VAVEL",
   "media_id": "18129727003899047",
   "file": "posts/2026-12-14/reel_stats_toney_ronaldo.mp4"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "story",
+  "time": "2026-12-14T21:20+02:00",
+  "description": "Story-only Bundesliga table after MD13: 1 Dortmund 30, 2 Leverkusen 28, 3 Freiburg 27, 4 Bayern 26 after 3-1 loss at Hoffenheim - HeyNatively, Citizen Digital (ESPN snapshot predates Leverkusen win)",
+  "media_id": "18124524098080820",
+  "file": "posts/2026-12-14/story_bundesliga_table.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "story",
+  "time": "2026-12-14T21:21+02:00",
+  "description": "Story-only Premier League table after MD15 (before Hull v Spurs): 1 Arsenal 34, 2 Man City 28, 3 Brighton 27 - The Saudi Times, Dongqiudi (citing BBC)",
+  "media_id": "18130065613906950",
+  "file": "posts/2026-12-14/story_pl_table.jpg"
  }
 ]
