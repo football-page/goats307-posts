@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-14",
+  "item": "Juventus v Monza, Serie A MD15 (KO 22:45 Mecca) - live/FT score",
+  "kind": "result",
+  "reason": "23:00 run: only search-snippet headlines (Goal 'Juve-Monza 1-0 LIVE'); no live page with a fresh timestamp readable (TNT geo-blocked, Sky/VAVEL cached pre-match)",
+  "added_at": "2026-12-14T23:20+02:00"
+ },
+ {
+  "date": "2026-12-14",
+  "item": "Hull City v Tottenham, PL MD15 (KO 23:00 Mecca) - live/FT score",
+  "kind": "result",
+  "reason": "23:00 run: headlines only (TNT 'McBurnie pen and Kinsky OG earn Tigers early lead', VAVEL '(2-0)'); minute/score not confirmable from a page updated in last 10 min; feed cap 10/10 reached",
+  "added_at": "2026-12-14T23:20+02:00"
+ }
+]
