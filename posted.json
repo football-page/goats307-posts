@@ -4651,5 +4651,13 @@
   "description": "Story-only Premier League table after MD15 (before Hull v Spurs): 1 Arsenal 34, 2 Man City 28, 3 Brighton 27 - The Saudi Times, Dongqiudi (citing BBC)",
   "media_id": "18130065613906950",
   "file": "posts/2026-12-14/story_pl_table.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "feed",
+  "time": "2026-12-14T22:20+02:00",
+  "description": "FT Serie A MD15: Atalanta 3-0 Genoa (14 Dec) - Elmas 1st half, Krstovic early 2nd half, Scamacca stoppage time (minutes differ slightly between sources - omitted); Atalanta 9th on 22 pts, above Napoli - Goal, Flashscore (RPP agrees)",
+  "media_id": "18138486448757235",
+  "file": "posts/2026-12-14/feed_atalanta_genoa_ft.jpg"
  }
 ]
