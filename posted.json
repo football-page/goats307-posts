@@ -4549,5 +4549,21 @@
   "description": "Today's match: Hull City v Tottenham, PL MD15, 23:00 Mecca (20:00 UK); Hull 21 pts, Spurs 20 pts after 14 games (positions differ between sources - omitted) - Squawka, Football Web Pages (sport-flash agrees on time)",
   "media_id": "18040666853912582",
   "file": "posts/2026-12-14/feed_hull_spurs.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "story",
+  "time": "2026-12-14T13:25+02:00",
+  "description": "Story-only fixtures: Serie A MD15 closes Mon 14 Dec - Atalanta v Genoa 20:30 Mecca (18:30 CET), Juventus v Monza 22:45 Mecca (20:45 CET); Lazio top on 39 after derby - juventus.com, Calciodangolo, Sky Sport calendar",
+  "media_id": "18048887477827327",
+  "file": "posts/2026-12-14/story_seriea_monday.jpg"
+ },
+ {
+  "date": "2026-12-14",
+  "type": "feed",
+  "time": "2026-12-14T13:26+02:00",
+  "description": "FIFA Intercontinental Cup 2026: Mamelodi Sundowns beat Palmeiras 5-4 on pens after 0-0 (Challenger Cup, 12 Dec, Doha), Ronwen Williams saved 2 pens (Gomez, Felipe Anderson); final v PSG Wed 16 Dec 19:00 Mecca, Ahmad Bin Ali Stadium - FIFA, ESPN, Al Jazeera",
+  "media_id": "17981971326169079",
+  "file": "posts/2026-12-14/feed_sundowns_psg_final.jpg"
  }
 ]
