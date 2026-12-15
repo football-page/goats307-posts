@@ -4761,5 +4761,12 @@
   "type": "story",
   "description": "Story-only kick-off card: Real Avila v Real Madrid, Copa del Rey R32, Thu 17 Dec 23:00 Mecca (20:00 UTC), Estadio Adolfo Suarez, Avila; TV MBC Shahid - AfricaSoccer, YSScores (date/time also ESPN+ listing on The Sports Cast)",
   "media_id": "17898942288619089"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "feed",
+  "description": "FT SPL MD16: Al Hazem 1-6 Al Qadsiah (15 Dec) - Quinones hat-trick 4' 38' 64', Retegui 6', Nacho 73', Al-Salem 76'; Diakite 30' for Hazem; HT 1-3 - ESPN, La Nacion (also Football.com, Dongqiudi)",
+  "media_id": "18073493633523810",
+  "file": "posts/2026-12-15/feed_hazem_qadsiah_ft.jpg"
  }
 ]
