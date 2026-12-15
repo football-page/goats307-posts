@@ -4699,5 +4699,21 @@
   "description": "Story-only fixtures: SPL MD16 Tue 15 Dec - Al Hazm v Al Qadsiah 17:50 Mecca; Al Ahli v Al Ettifaq tonight in Jeddah (time conflict 20:00 vs 20:30 - omitted); Thmanyah - Alweeam, Goal Arabic (Asharq agrees)",
   "media_id": "18102909446387671",
   "file": "posts/2026-12-15/story_spl_tonight.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "story",
+  "time": "2026-12-15T13:20+02:00",
+  "description": "Story-only prediction card 'who will win?': Man City v Bradford City, League Cup QF, tonight 23:00 Mecca, Etihad (no odds) - mancity.com, Paramount+",
+  "media_id": "18002921631104524",
+  "file": "posts/2026-12-15/story_city_bradford_predict.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "feed",
+  "time": "2026-12-15T13:21+02:00",
+  "description": "Barcelona 22-man squad for Copa del Rey R32 at Real Zaragoza (tonight 23:00 Mecca, Ibercaja): out Lamine Yamal, Pedri, De Jong, Christensen, Espart, Roony; in Gavi, Olmo, Raphinha, Gabriel Jesus, Gordon; GKs Joan Garcia, Szczesny, Livakovic (absence reasons omitted: single source) - VAVEL, Madrid-Barcelona",
+  "media_id": "18029146325936457",
+  "file": "posts/2026-12-15/feed_barca_squad_zaragoza.jpg"
  }
 ]
