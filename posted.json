@@ -4793,5 +4793,21 @@
   "description": "Story-only injury news: Iraola confirms Van Dijk (knee) and Gravenberch out of Liverpool v Bournemouth, League Cup QF Wed 16 Dec; no return date for Van Dijk - The Independent (via Yahoo), Dave Sport (citing James Pearce)",
   "media_id": "18039086891889136",
   "file": "posts/2026-12-15/story_vandijk_bournemouth.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "story",
+  "time": "2026-12-15T22:18+02:00",
+  "description": "Story-only FT: Copa del Rey R32 Zamora 0-3 Real Betis (15 Dec) - Fidalgo 33', Ruibal and Losada 2nd half (minutes differ slightly - omitted); played in fog - La Tercera, El Pespunte (VivaSevilla agrees 0-3)",
+  "media_id": "18123347417020538",
+  "file": "posts/2026-12-15/story_betis_zamora_ft.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "feed",
+  "time": "2026-12-15T22:19+02:00",
+  "description": "FT SPL MD16: Al Ahli 3-1 Al Ettifaq (15 Dec) - Matheus Goncalves 19', Galeno (41/42 - minute omitted), Toney pen late; Hendry 45+1' for Ettifaq; Ettifaq goal ruled out by VAR; Ahli 34 pts - YSScores, Football.com (Flashscore score agrees)",
+  "media_id": "17937898599222877",
+  "file": "posts/2026-12-15/feed_ahli_ettifaq_ft.jpg"
  }
 ]

@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "date": "2026-12-15",
+  "item": "Copa del Rey R32: Real Zaragoza v Barcelona (kick-off 22:00 Hebron) - live score / full-time result",
+  "kind": "live",
+  "reason": "live score not confirmable at 22:20 Hebron: ESPN, VAVEL, Flashscore pages showed only pre-match data, football.com failed",
+  "added_at": "2026-12-15T22:20+02:00"
+ }
+]
