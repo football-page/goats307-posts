@@ -4683,5 +4683,21 @@
   "description": "Nightly round-up reel 'أبرز نتائج الليلة' (14 Dec): Juventus 1-2 Monza, Hull 2-0 Tottenham, Atalanta 3-0 Genoa - published silently by Claude in 01:00 fallback (Razi had not posted it)",
   "media_id": "18063838088556151",
   "file": "posts/2026-12-15/reel_roundup_1412.mp4"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "story",
+  "time": "2026-12-15T12:20+02:00",
+  "description": "Story-only fixtures: Copa del Rey R32 Tue 15 Dec (Mecca) - 21:00 Zamora v Betis, Europa v Malaga; 23:00 Cartagena v Sevilla, Antequera v Villarreal; MBC Shahid - Alweeam, Goal Arabic (Asharq agrees on times)",
+  "media_id": "18139494940677460",
+  "file": "posts/2026-12-15/story_copa_tonight.jpg"
+ },
+ {
+  "date": "2026-12-15",
+  "type": "story",
+  "time": "2026-12-15T12:20+02:00",
+  "description": "Story-only fixtures: SPL MD16 Tue 15 Dec - Al Hazm v Al Qadsiah 17:50 Mecca; Al Ahli v Al Ettifaq tonight in Jeddah (time conflict 20:00 vs 20:30 - omitted); Thmanyah - Alweeam, Goal Arabic (Asharq agrees)",
+  "media_id": "18102909446387671",
+  "file": "posts/2026-12-15/story_spl_tonight.jpg"
  }
 ]
