@@ -4992,5 +4992,37 @@
   "description": "Live Story: UWCL MD6 Bayern Women 3-0 Barcelona Women at half-time - Tanikawa 4', Buhl 6' (3rd goal scorer omitted: single source) - Mia San Rot (updated 22:03 CET), kicker; 3-0 also sport.de",
   "media_id": "18151746160576090",
   "file": "posts/2026-12-16/story_bayern_barca_women_ht.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "story",
+  "time": "2026-12-17T00:35+02:00",
+  "description": "Story-only FT: UWCL MD6 Bayern Women 4-2 Barcelona Women (16 Dec), HT 3-0 - Tanikawa 4', Buhl 6' (resolves retry item) - ZDF, Flashscore",
+  "media_id": "17985021774128103",
+  "file": "posts/2026-12-17/story_bayern_barca_women_ft.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "story",
+  "time": "2026-12-17T00:35+02:00",
+  "description": "Story-only FT: Carabao Cup QF Crystal Palace 1-0 Sunderland (16 Dec) - Quinten Timber 42', his first Palace goal; Palace into semis (resolves retry item) - cpfc.co.uk, Irish Examiner (PA)",
+  "media_id": "17996649702072762",
+  "file": "posts/2026-12-17/story_palace_sunderland_ft.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "feed",
+  "time": "2026-12-17T00:36+02:00",
+  "description": "FT Copa del Rey R32: Arosa 0-5 Atletico Madrid (16 Dec) - Cuti Romero 1st half, Arnau Ortiz 4 goals 2nd half (minutes differ slightly - omitted); Atletico into R16 - Europa Press (Teleprensa), El Espanol",
+  "media_id": "17987024034174892",
+  "file": "posts/2026-12-17/feed_arosa_atleti_ft.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "feed",
+  "time": "2026-12-17T00:37+02:00",
+  "description": "FT Carabao Cup QF: Liverpool 4-2 Bournemouth (16 Dec) - McConnell 36', Munoz 40' + 2nd, Nyoni; Diakite, Adli for Bournemouth (2nd-half minutes omitted: single source); Liverpool into semis (resolves retry item) - Yahoo Sports (SB Nation), PA via Express & Star (ESPN HT agrees)",
+  "media_id": "18151198234795664",
+  "file": "posts/2026-12-17/feed_liv_bou_ft.jpg"
  }
 ]
