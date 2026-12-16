@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-16",
+  "item": "FT Copa del Rey R32: Reus FC Reddis v Real Sociedad (Story-only result)",
+  "kind": "result",
+  "reason": "22:00 run: sources stale/conflicting (ESPN 1-1 at 53' with inconsistent scorer list; VAVEL/Diari Mes cached pre-match); no two sources agree on final score",
+  "added_at": "2026-12-16T22:10+02:00"
+ },
+ {
+  "date": "2026-12-16",
+  "item": "Carabao Cup QF: Crystal Palace v Sunderland and Liverpool v Bournemouth results (Story-only results)",
+  "kind": "result",
+  "reason": "22:00 run: matches in progress; Sky blog unavailable, TNT region-blocked, ESPN cached pre-match",
+  "added_at": "2026-12-16T22:10+02:00"
+ }
+]
