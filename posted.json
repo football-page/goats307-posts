@@ -4865,5 +4865,21 @@
   "description": "FT Carabao Cup QF: Man City 5-0 Bradford City (15 Dec) - O'Reilly 3', Lewis 33', Ait-Nouri 47', Cherki 51', 5th 53' (OG/Semenyo credit unclear - scorer omitted); Pennington red 7'; City into semi-finals - Sky Sports, mancity.com (ESPN agrees on HT goals and 7' Pennington)",
   "media_id": "18134427220842443",
   "file": "posts/2026-12-16/feed_city_bradford_ft.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "story",
+  "time": "2026-12-16T13:20+02:00",
+  "description": "Story-only fixtures: Copa del Rey R32 Wed 16 Dec (Mecca) - 21:00 Reus v Real Sociedad; 23:00 Arosa v Atletico Madrid, Sant Andreu v Valencia - Futeros, Futbol por la Tele",
+  "media_id": "18142611115634281",
+  "file": "posts/2026-12-16/story_copa_wed_tonight.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "feed",
+  "time": "2026-12-16T13:20+02:00",
+  "description": "FT Copa del Rey R32: Cartagena 1-1 Sevilla (15 Dec), Sevilla win 2-0 on penalties - Manu Bueno 42', Ibán Ribeiro 85'; no ET goals; Fran Gonzalez saved 2, Cartagena missed all 4 (from retry queue) - VAVEL, El MIRA (101TV Sevilla, Sevilla FC title agree)",
+  "media_id": "17962074729281156",
+  "file": "posts/2026-12-16/feed_cartagena_sevilla_ft.jpg"
  }
 ]
