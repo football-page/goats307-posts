@@ -4935,5 +4935,30 @@
   "description": "Story-only prediction card 'who reaches the semis?': Liverpool v Bournemouth, Carabao Cup QF, tonight 23:00 Mecca at Anfield (no odds) - SI, GSM (citing EFL)",
   "media_id": "17893933890476675",
   "file": "posts/2026-12-16/story_liv_bou_predict.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "feed",
+  "time": "2026-12-16T20:30+02:00",
+  "description": "FT FIFA Intercontinental Cup final: PSG 2-0 Mamelodi Sundowns (16 Dec, Ahmad bin Ali Stadium) - Ferran Torres 44', Ndjantou (minute omitted: single source); PSG retain title (2nd straight after Flamengo 2025) - Reuters (Devdiscourse), Al Jazeera (HT), Akhbrna, Kooraplus (resolves retry item)",
+  "media_id": "18350099473260077",
+  "file": "posts/2026-12-16/feed_psg_sundowns_ft.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "reel",
+  "creative": "player_stats",
+  "time": "2026-12-16T20:31+02:00",
+  "description": "Creative Reel (player stats): Ronaldo road to 1000 - 991 career goals after brace v Al Fayha (66' header from Boushal cross, 82' rebound after corner), 9 short of 1000, to 16.12.2026 - World Soccer Talk, Bolavip, 365Scores",
+  "media_id": "18114463609912990",
+  "file": "posts/2026-12-16/reel_stats_ronaldo_1000.mp4"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "feed",
+  "time": "2026-12-16T20:32+02:00",
+  "description": "FT SPL MD16: Al Fayha 2-4 Al Nassr (16 Dec, Majmaah) - Simakan 8', Samu Costa 35', Ronaldo 66' 82'; Lazaro 45+2', Alfa Semedo 73'; Nassr 40 pts - La Nacion, World Soccer Talk (Flashscore, Sporty, Vetogate agree) (resolves retry item)",
+  "media_id": "18120764513116280",
+  "file": "posts/2026-12-16/feed_fayha_nassr_ft.jpg"
  }
 ]

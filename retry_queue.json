@@ -1,16 +1,1 @@
-[
- {
-  "date": "2026-12-16",
-  "item": "Al Fayha v Al Nassr (SPL MD16, KO 19:00 Mecca) - live/FT; HT Nassr 2-1 (Simakan 8', Samu Costa 35'; Lazaro 45+2') per Vetogate + So3ody",
-  "kind": "live",
-  "reason": "19:00 run: second half in progress but no source updated in last ~10 min (all pages cached at HT/38'); post FT result in 20:00 run once 2 sources confirm",
-  "added_at": "2026-12-16T19:20+02:00"
- },
- {
-  "date": "2026-12-16",
-  "item": "PSG v Mamelodi Sundowns, FIFA Intercontinental Cup final (KO 19:00 Mecca) - live/FT; HT PSG 1-0 (Ferran Torres 44') per ESPN + akhbrna",
-  "kind": "live",
-  "reason": "19:00 run: second half in progress but no fresh live source (pages cached at HT); post FT result in 20:00 run once 2 sources confirm",
-  "added_at": "2026-12-16T19:20+02:00"
- }
-]
+[]
