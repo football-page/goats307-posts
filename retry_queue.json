@@ -1,16 +1,16 @@
 [
  {
-  "date": "2026-12-16",
-  "item": "Carabao Cup QF: Crystal Palace v Sunderland and Liverpool v Bournemouth results (Story-only results)",
+  "date": "2026-12-17",
+  "item": "FT Coppa Italia R16: Napoli 1-1 Fiorentina (16 Dec) - penalty shoot-out winner/score (Njie 24', Favasuli 72'; McTominay and Viery sent off 90+6')",
   "kind": "result",
-  "reason": "23:00 run: still in progress (Palace 1-0 HT via ESPN only; Liverpool 2-0 HT, scorers single-source/conflicting on ESPN); Sky blog unavailable, TNT region-blocked",
-  "added_at": "2026-12-16T22:10+02:00"
+  "reason": "00:00 run: shoot-out result not found in any source yet (Football Italia, Sky Sports stopped at 'going to penalties')",
+  "added_at": "2026-12-17T00:25+02:00"
  },
  {
-  "date": "2026-12-16",
-  "item": "FT UWCL MD6: Bayern Women v Barcelona Women (Story-only result; was 3-0 at HT)",
+  "date": "2026-12-17",
+  "item": "Copa del Rey R32: Rayo Majadahonda 2-1 Osasuna (16 Dec) - Osasuna eliminated (Story-only)",
   "kind": "result",
-  "reason": "23:00 run: match in 2nd half at run time",
-  "added_at": "2026-12-16T23:12+02:00"
+  "reason": "00:00 run: only one source (El Espanol)",
+  "added_at": "2026-12-17T00:25+02:00"
  }
 ]
