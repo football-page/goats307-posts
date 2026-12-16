@@ -4841,5 +4841,29 @@
   "description": "Nightly round-up reel 'أبرز نتائج الليلة' (15 Dec): Zaragoza 0-3 Barca, Al Hazem 1-6 Al Qadsiah, Al Ahli 3-1 Al Ettifaq, Europa 1-0 Malaga, Zamora 0-3 Betis - published silently by Claude in 01:00 fallback (Razi had not posted it)",
   "media_id": "17892279750622182",
   "file": "posts/2026-12-16/reel_roundup_1512.mp4"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "story",
+  "time": "2026-12-16T12:12+02:00",
+  "description": "Answer Story for goal quiz #15: Roberto Carlos free kick (~35 m), France 1-1 Brazil, Tournoi de France opener, 3 Jun 1997, Stade de Gerland Lyon - ESPN, SI",
+  "media_id": "18065936702539940",
+  "file": "posts/2026-12-16/quiz15_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "story",
+  "time": "2026-12-16T12:12+02:00",
+  "description": "Story-only fixtures: Carabao Cup QF tonight - Crystal Palace v Sunderland 22:30 Mecca (19:30 GMT), Liverpool v Bournemouth 23:00 Mecca (20:00 GMT) at Anfield - SI, GSM (citing EFL)",
+  "media_id": "17898301692435475",
+  "file": "posts/2026-12-16/story_efl_cup_tonight.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "feed",
+  "time": "2026-12-16T12:13+02:00",
+  "description": "FT Carabao Cup QF: Man City 5-0 Bradford City (15 Dec) - O'Reilly 3', Lewis 33', Ait-Nouri 47', Cherki 51', 5th 53' (OG/Semenyo credit unclear - scorer omitted); Pennington red 7'; City into semi-finals - Sky Sports, mancity.com (ESPN agrees on HT goals and 7' Pennington)",
+  "media_id": "18134427220842443",
+  "file": "posts/2026-12-16/feed_city_bradford_ft.jpg"
  }
 ]
