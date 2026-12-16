@@ -4968,5 +4968,21 @@
   "description": "Story-only kick-off card (tomorrow): Real Avila v Real Madrid, Copa del Rey R32, Thu 17 Dec 23:00 Mecca (21:00 CET), Estadio Adolfo Suarez Avila, single match/ET+pens - El Debate, The Real Champs (ClaroSports agrees)",
   "media_id": "18118573618844751",
   "file": "posts/2026-12-16/story_avila_madrid_tomorrow.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "story",
+  "time": "2026-12-16T23:20+02:00",
+  "description": "Story-only FT: Copa del Rey R32 Reus FC Reddis 1-2 Real Sociedad (16 Dec) - Pol Fernandez (1st half) for Reus; Oskarsson, Aramburu (2nd half) for Real Sociedad; holders into R16 (minutes omitted: approximate in one source) (resolves retry item) - ESPN, Flashscore, El Gol Digital",
+  "media_id": "18178062460459650",
+  "file": "posts/2026-12-16/story_reus_sociedad_ft.jpg"
+ },
+ {
+  "date": "2026-12-16",
+  "type": "story",
+  "time": "2026-12-16T23:20+02:00",
+  "description": "Story-only SPL table after Al Fayha 2-4 Al Nassr (MD16): 1 Al Nassr 40 (16 games), 2 Al Hilal 37 (14), 3 Al Qadsiah 37, 4 Al Ahli 34, 5 Al Ittihad 29 (14) - Btolat, Alweeam",
+  "media_id": "18240069091324170",
+  "file": "posts/2026-12-16/story_spl_table_md16.jpg"
  }
 ]
