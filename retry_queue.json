@@ -3,7 +3,14 @@
   "date": "2026-12-16",
   "item": "Carabao Cup QF: Crystal Palace v Sunderland and Liverpool v Bournemouth results (Story-only results)",
   "kind": "result",
-  "reason": "22:00 run: matches in progress; Sky blog unavailable, TNT region-blocked, ESPN cached pre-match",
+  "reason": "23:00 run: still in progress (Palace 1-0 HT via ESPN only; Liverpool 2-0 HT, scorers single-source/conflicting on ESPN); Sky blog unavailable, TNT region-blocked",
   "added_at": "2026-12-16T22:10+02:00"
+ },
+ {
+  "date": "2026-12-16",
+  "item": "FT UWCL MD6: Bayern Women v Barcelona Women (Story-only result; was 3-0 at HT)",
+  "kind": "result",
+  "reason": "23:00 run: match in 2nd half at run time",
+  "added_at": "2026-12-16T23:12+02:00"
  }
 ]
