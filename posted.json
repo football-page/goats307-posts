@@ -5180,5 +5180,13 @@
   "time": "2026-12-18T00:41+02:00",
   "description": "FT Copa del Rey R32: Real Avila 1-3 Real Madrid (17 Dec) - Dumfries 5' (Brahim), Espi 63' (Endrick), Vinicius 74' (Carreras); Avila goal 90+1' (scorer disputed: Lunin OG vs Darius penalty - omitted); Madrid into R16 (resolves retry item) - OKDIARIO, Record",
   "media_id": "18110273468641928"
+ },
+ {
+  "date": "2026-12-18",
+  "type": "reel",
+  "time": "2026-12-18T01:05+02:00",
+  "description": "Nightly round-up reel (published silently by Claude in 01:00 fallback; Razi did not post it): Avila 1-3 Real Madrid, Al Hilal 1-0 Abha, Fleetwood 0-4 Everton, Granada 0-6 Athletic, Al Riyadh 0-2 Al Ittihad",
+  "media_id": "18138584519489135",
+  "file": "posts/2026-12-18/reel_roundup_1712.mp4"
  }
 ]
