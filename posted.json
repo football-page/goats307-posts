@@ -5111,5 +5111,19 @@
   "description": "Story-only prediction card 'who completes the semis?': Fleetwood Town v Everton, Carabao Cup QF (last QF), tonight 23:00 Mecca (8pm GMT), Highbury Stadium; Fleetwood beat Arsenal on pens after 1-1, Everton beat Newcastle 3-1 (no odds) - Read Everton, KhelNow (Sports Mole agrees)",
   "media_id": "18206906209378238",
   "file": "posts/2026-12-17/story_fleetwood_everton_predict.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "story",
+  "description": "Story-only SPL MD16 Wed results (16 Dec): Al Kholood 2-1 Al Fateh (Haraslin 35' FAT; Guga 71', Da Costa 89'), Al Shabab 4-2 NEOM (scorers omitted - single source) - Alwatan, SportyTrader, winwin, alsaudi.news",
+  "file": "posts/2026-12-17/story_spl_wed_results.jpg",
+  "media_id": "18095888348240769"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "feed",
+  "description": "FT SPL MD16: Al Riyadh 0-2 Al Ittihad (17 Dec) - En-Nesyri 11', 23'; Trezeguet (Riyadh) sent off 1st half (minute 14/15 differs - omitted); Ittihad 5th 32 pts - Asharq Sports, Elbalad (+Akhbaar24, So3ody)",
+  "file": "posts/2026-12-17/feed_riyadh_ittihad_ft.jpg",
+  "media_id": "18139090355499703"
  }
 ]
