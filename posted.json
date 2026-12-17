@@ -5134,5 +5134,21 @@
   "file": "posts/2026-12-17/quiz_16.mp4",
   "media_id": "18049805351688764",
   "time": "2026-12-17T20:25+02:00"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "story",
+  "time": "2026-12-17T21:12+02:00",
+  "description": "Story-only SPL title race after Al Hilal 1-0 Abha (MD16): 1 Al Hilal 40 (15 games, ahead on goal difference), 2 Al Nassr 40 (16 games); Hilal one game fewer - Asharq Sports, Goal, Sabq (games played from Btolat/Alweeam table + today's match)",
+  "media_id": "18035900753683737",
+  "file": "posts/2026-12-17/story_spl_title_race.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "feed",
+  "time": "2026-12-17T21:13+02:00",
+  "description": "FT SPL MD16: Al Hilal 1-0 Abha (17 Dec, Kingdom Arena) - Milinkovic-Savic header 88' from sub Sultan Mandash cross; Watkins missed 1st-half penalty (minute 14/16 differs - omitted); Hilal top on 40 pts on GD over Nassr (resolves retry item) - Asharq Sports, Sabq, Goal (Almashhad agrees)",
+  "media_id": "17962677300321312",
+  "file": "posts/2026-12-17/feed_hilal_abha_ft.jpg"
  }
 ]
