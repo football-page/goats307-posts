@@ -1,1 +1,37 @@
-[]
+[
+ {
+  "date": "2026-12-17",
+  "item": "Real Avila v Real Madrid, Copa del Rey R32 (KO 20:00 UTC) - live score / FT result",
+  "kind": "live",
+  "reason": "Kicked off at run time; no live source updated in the last 10 min (ESPN/VAVEL/Sofascore copies pre-match)",
+  "added_at": "2026-12-17T22:15+02:00"
+ },
+ {
+  "date": "2026-12-17",
+  "item": "Cadiz v Sporting Gijon, Copa del Rey R32 - FT result (HT 1-0, Alvaro Garcia Pascual 10')",
+  "kind": "result",
+  "reason": "Final score not yet confirmed; only Democrata HT update + stale ESPN 36' copy",
+  "added_at": "2026-12-17T22:15+02:00"
+ },
+ {
+  "date": "2026-12-17",
+  "item": "FC Andorra v Tenerife, Copa del Rey R32 - FT result (1-1 at 84': Rijkhoff ~10', Gomis ~50')",
+  "kind": "result",
+  "reason": "Only one live source (Canarias7); final not confirmed",
+  "added_at": "2026-12-17T22:15+02:00"
+ },
+ {
+  "date": "2026-12-17",
+  "item": "Fleetwood Town v Everton, Carabao Cup QF (KO 20:00 UTC) - live / FT result",
+  "kind": "live",
+  "reason": "Kicked off at run time; no fresh live source",
+  "added_at": "2026-12-17T22:15+02:00"
+ },
+ {
+  "date": "2026-12-17",
+  "item": "Granada v Athletic Club, Copa del Rey R32 (KO 20:00 UTC) - FT result",
+  "kind": "result",
+  "reason": "Kicked off at run time; no fresh live source",
+  "added_at": "2026-12-17T22:15+02:00"
+ }
+]
