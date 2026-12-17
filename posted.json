@@ -5087,5 +5087,21 @@
   "description": "Story-only fixtures: UEFA Conference League MD6 (final league-phase matchday) tonight 23:00 Mecca (21:00 CET) - Ajax v Getafe, Panathinaikos v Brighton, Crvena Zvezda v Trabzonspor - uefa.com MD6 briefing, ESPN schedule",
   "media_id": "18121359506116676",
   "time": "2026-12-17T15:10+02:00"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "story",
+  "time": "2026-12-17T16:12+02:00",
+  "description": "Story-only Barca injury news before Barcelona v Real Sociedad (Sat 19 Dec, La Liga): Lamine Yamal out until January (hamstring); Pedri not ruled out, availability depends on recovery (tests 17 Dec) - ESPN, Sports Mole (17 Dec), fcbarcelona.com, Yahoo/Barca Universal",
+  "media_id": "18045966728641984",
+  "file": "posts/2026-12-17/story_barca_injuries_sociedad.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "type": "feed",
+  "time": "2026-12-17T16:13+02:00",
+  "description": "FT Copa del Rey R32: Sant Andreu 1-2 Valencia (16 Dec, Narcis Sala) - Alexis Garcia 1st half (31'/32'); Hugo Duro rebound of Pepelu penalty off bar (57'/58'), Duro penalty 88'; Valencia (Aguirre) into R16 - valenciacf.com, VAVEL (Excelsior agrees)",
+  "media_id": "18122820824013307",
+  "file": "posts/2026-12-17/feed_santandreu_valencia_ft.jpg"
  }
 ]
