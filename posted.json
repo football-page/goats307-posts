@@ -5196,5 +5196,21 @@
   "description": "Answer Story for quiz #16: Wayne Rooney overhead kick, Man Utd 2-1 Man City, Premier League, 12 Feb 2011, Old Trafford, from Nani cross - Al Jazeera, Fox Sports/AP, UEFA",
   "media_id": "18094173026700906",
   "file": "posts/2026-12-18/quiz16_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "type": "story",
+  "time": "2026-12-18T12:25+02:00",
+  "description": "Story-only fixtures Fri 18 Dec (Mecca): SPL 16:00 Khaleej v Diriyah, 17:45 Taawoun v Faisaly; CAF CL 19:00 Pyramids v Al Hilal Omdurman; 20:30 Frosinone v Lazio, 22:30 Bayern v Bremen, 22:45 Lecce v Inter - Goal AR, Alweeam (Masrawy agrees)",
+  "media_id": "18056578814621789",
+  "file": "posts/2026-12-18/story_fri_fixtures.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "type": "feed",
+  "time": "2026-12-18T12:26+02:00",
+  "description": "UECL MD6 (17 Dec) league phase complete: top 8 Monaco, Freiburg, Atalanta, Lugano, Sint-Truiden, Brighton, Trabzonspor, Twente; Monaco 6-0 Lincoln, Panathinaikos 1-1 Brighton, Ajax 1-2 Getafe (Romero late winner) - UEFA, Guardian live blog (ParisFans scores agree)",
+  "media_id": "18111428672576094",
+  "file": "posts/2026-12-18/feed_uecl_md6_top8.jpg"
  }
 ]
