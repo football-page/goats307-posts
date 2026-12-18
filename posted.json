@@ -5339,5 +5339,13 @@
   "description": "Story-only fixtures Sat 19 Dec (Mecca): 18:00 Man City v Hull, 20:30 Liverpool v Tottenham (PL), 23:00 Barcelona v Real Sociedad (LaLiga) - Sky Sports, Sport News Africa",
   "media_id": "18034446827867298",
   "file": "posts/2026-12-18/story_sat_fixtures.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "type": "story",
+  "time": "2026-12-18T23:36+02:00",
+  "description": "Story-only FT: Bundesliga MD14 Bayern 2-0 Werder Bremen (18 Dec) - Luis Diaz 13', Upamecano 66' header from corner; Bayern provisionally 2nd after two straight defeats - Sportschau, FCBinside (pluralidadz agrees)",
+  "media_id": "18087168560718160",
+  "file": "posts/2026-12-18/story_bayern_bremen_ft.jpg"
  }
 ]
