@@ -5355,5 +5355,13 @@
   "description": "Story-only FT: Serie A MD16 Lecce 1-5 Inter (18 Dec) - Pio Esposito 15', Barella 17', 43', Thuram 64', Bonny 83'; Geubbels for Lecce 2nd half (55'/56' differs - omitted) - Football Italia, Goalnews24",
   "media_id": "18133500433924270",
   "file": "posts/2026-12-18/story_lecce_inter_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "reel",
+  "time": "2026-12-19T01:05+02:00",
+  "description": "Nightly round-up reel 18 Dec results (published silently by Claude in 01:00 fallback; Razi did not post it - connector data cached): Frosinone 2-6 Lazio, Lecce 1-5 Inter, Bayern 2-0 Bremen, Al Khaleej 1-5 Al Diriyah, Pyramids 1-1 Al Hilal Omdurman",
+  "media_id": "18079082858773931",
+  "file": "posts/2026-12-19/reel_roundup_1812.mp4"
  }
 ]
