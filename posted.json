@@ -5511,5 +5511,21 @@
   "description": "FT PL: Liverpool 2-1 Tottenham (19 Dec, Anfield) - Gakpo 37' (Wirtz assist), Maddison 55', Gakpo 83' (resolves retry item) - VAVEL, MySportsTab (TVC News agrees on 2-1 Gakpo brace)",
   "media_id": "18111988592350804",
   "file": "posts/2026-12-19/feed_liverpool_spurs_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T23:20+02:00",
+  "description": "Story-only HT live: LaLiga MD17 Barcelona 2-0 Real Sociedad (HT, 19 Dec) - Raphinha 1' (Rodri assist) and 5' (direct free kick); Gerard Martin (Barca) sent off 1st half (38' single source - omitted) - Al Jazeera liveblog (23:55 Mecca), Almashhad (btolat, VAVEL agree on goals)",
+  "media_id": "18004044510105520",
+  "file": "posts/2026-12-19/story_barca_rsociedad_ht.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T23:20+02:00",
+  "description": "Story-only HT live: Serie A MD16 Roma 0-2 Juventus (HT, 19 Dec) - Kolo Muani 18' (Lucumi assist), Woltemade 42' pen; yellows Soule, De Roon - Sofascore, Youm7 (VAVEL, sports-leb, FotMob agree; VAVEL pen minute 40')",
+  "media_id": "18145375411626578",
+  "file": "posts/2026-12-19/story_roma_juve_ht.jpg"
  }
 ]
