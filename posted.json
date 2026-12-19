@@ -5541,5 +5541,13 @@
   "time": "2026-12-20T00:23+02:00",
   "description": "FT LaLiga: Barcelona 3-0 Real Sociedad (19 Dec) - Raphinha 1' (Rodri) and ~5' free kick, Cancelo early 2nd half (50'/51' differs - omitted), Gerard Martin red 1st half (38'/39' differs - omitted); Barca 51 pts, 11 ahead of Real Madrid provisionally (resolves retry item) - Voetbal International, Bola na Rede (okdiario, Vermouth Deportivo agree)",
   "media_id": "18141053257747460"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "reel",
+  "time": "2026-12-20T01:04+02:00",
+  "description": "Nightly round-up reel 19 Dec results (published silently by Claude in 01:00 fallback; Razi did not post it - connector data cached): Barcelona 3-0 Real Sociedad, Roma 0-3 Juventus, Liverpool 2-1 Tottenham, Leipzig 2-0 Dortmund, Al Qadsiah 0-2 Al Ahli",
+  "media_id": "17987099031135068",
+  "file": "posts/2026-12-20/reel_roundup_1912.mp4"
  }
 ]
