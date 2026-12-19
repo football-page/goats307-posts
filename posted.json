@@ -5363,5 +5363,21 @@
   "description": "Nightly round-up reel 18 Dec results (published silently by Claude in 01:00 fallback; Razi did not post it - connector data cached): Frosinone 2-6 Lazio, Lecce 1-5 Inter, Bayern 2-0 Bremen, Al Khaleej 1-5 Al Diriyah, Pyramids 1-1 Al Hilal Omdurman",
   "media_id": "18079082858773931",
   "file": "posts/2026-12-19/reel_roundup_1812.mp4"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T12:20+02:00",
+  "description": "Story-only fixtures: Saturday big European matches (Mecca time) - 20:30 RB Leipzig v Dortmund (Bundesliga MD14), 22:45 Roma v Juventus (Serie A MD16); Roma 4th, Juventus outside top six - Khel Now, Sports Mole, BVB",
+  "media_id": "17878197426661590",
+  "file": "posts/2026-12-19/story_sat_big_matches.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "feed",
+  "time": "2026-12-19T12:21+02:00",
+  "description": "Today's match card: Barcelona v Real Sociedad, LaLiga MD17, 23:00 Mecca, Spotify Camp Nou; Barca 11 straight wins all comps; out Lamine Yamal, De Jong, Bardghji; Pedri back in training; Sociedad (Matarazzo) without Barrenetxea, Odriozola - Sports Mole, Khel Now",
+  "media_id": "18048518663841643",
+  "file": "posts/2026-12-19/feed_barca_rsociedad_today.jpg"
  }
 ]
