@@ -3,14 +3,14 @@
   "date": "2026-12-19",
   "item": "Story-only results: Bundesliga MD14 Augsburg v Paderborn, Mainz v Koln, Elversberg v Hamburg (LiveSoccerTV only: 3-2, 2-2, 1-1)",
   "kind": "result",
-  "reason": "19:00 run: only one source (LiveSoccerTV); bundesliga.com/365scores copies stale",
+  "reason": "19:00 run: only one source (LiveSoccerTV); 20:00 run: not re-checked (quiz Reel + Super Cup took priority)",
   "added_at": "2026-12-19T19:20+02:00"
  },
  {
   "date": "2026-12-19",
-  "item": "Story-only results: PL Bournemouth v Coventry (LiveSoccerTV 1-1) and Leeds v Fulham (LiveSoccerTV 2-0 at 90', ESPN 0-0 at 57', Robinson sent off)",
+  "item": "Story-only result: PL Bournemouth v Coventry (LiveSoccerTV 1-1; Flashscore headline 'Sakamoto late equaliser' vs OneFootball headline 'Coventry stun Bournemouth')",
   "kind": "result",
-  "reason": "19:00 run: no second full-time source yet",
+  "reason": "20:00 run: Leeds 3-0 Fulham posted; Bournemouth-Coventry still no readable full-time report (Flashscore report blocked, OneFootball fetch failed)",
   "added_at": "2026-12-19T19:20+02:00"
  }
 ]
