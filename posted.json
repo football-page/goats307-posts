@@ -5527,5 +5527,19 @@
   "description": "Story-only HT live: Serie A MD16 Roma 0-2 Juventus (HT, 19 Dec) - Kolo Muani 18' (Lucumi assist), Woltemade 42' pen; yellows Soule, De Roon - Sofascore, Youm7 (VAVEL, sports-leb, FotMob agree; VAVEL pen minute 40')",
   "media_id": "18145375411626578",
   "file": "posts/2026-12-19/story_roma_juve_ht.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "feed",
+  "time": "2026-12-20T00:22+02:00",
+  "description": "FT Serie A MD16: Roma 0-3 Juventus (19 Dec) - Kolo Muani 18' (Lucumi), Woltemade 42' pen, Conceicao 79'; Juve 6 pts behind 4th-placed Roma (resolves retry item) - Goal.it, 365Scores (football.com agrees)",
+  "media_id": "18131216584675265"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "feed",
+  "time": "2026-12-20T00:23+02:00",
+  "description": "FT LaLiga: Barcelona 3-0 Real Sociedad (19 Dec) - Raphinha 1' (Rodri) and ~5' free kick, Cancelo early 2nd half (50'/51' differs - omitted), Gerard Martin red 1st half (38'/39' differs - omitted); Barca 51 pts, 11 ahead of Real Madrid provisionally (resolves retry item) - Voetbal International, Bola na Rede (okdiario, Vermouth Deportivo agree)",
+  "media_id": "18141053257747460"
  }
 ]

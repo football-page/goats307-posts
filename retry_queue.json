@@ -1,16 +1,1 @@
-[
- {
-  "date": "2026-12-19",
-  "item": "FT: LaLiga Barcelona v Real Sociedad (HT 2-0 Story published; 2nd half in progress)",
-  "kind": "result",
-  "reason": "23:00 run: match still in progress; FT result needs two sources (feed cap 10/10 reached for 19 Dec)",
-  "added_at": "2026-12-19T23:20+02:00"
- },
- {
-  "date": "2026-12-19",
-  "item": "FT: Serie A Roma v Juventus (HT 0-2 Story published; 2nd half in progress)",
-  "kind": "result",
-  "reason": "23:00 run: no live source with a fresh timestamp for the 2nd half (FotMob clock cached at 58:48); FT needs two sources",
-  "added_at": "2026-12-19T23:20+02:00"
- }
-]
+[]
