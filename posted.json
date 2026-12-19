@@ -5423,5 +5423,21 @@
   "type": "feed",
   "description": "Copa del Rey 2026-27 last-16 draw (held Fri 18 Dec): Sporting Gijon (2nd tier) v Barcelona, Europa v Real Madrid (Europa knocked out Rayo Vallecano & Malaga), Rayo Majadahonda v Atletico, Athletic v Deportivo; one-off ties 5/6/7 Jan 2027 - ESPN, Goal (venue omitted: fcbarcelona blurb said home, ESPN/Goal say El Molinon)",
   "media_id": "17886971100534988"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T17:15+02:00",
+  "description": "Story-only FT: PL Brentford 1-4 Newcastle (19 Dec) - Brentford led 4' (scorer omitted: sources unclear), Kelleher sent off 31', Barnes 34' 51', Joelinton 47', Fernandez-Pardo 57' (resolves retry item) - Sky Sports (scores page FT + match blog), Football365 (theScore agrees on minutes)",
+  "media_id": "18113708150346931",
+  "file": "posts/2026-12-19/story_brentford_newcastle_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "feed",
+  "time": "2026-12-19T17:16+02:00",
+  "description": "FT LaLiga MD17: Sevilla 4-0 Racing Santander (19 Dec, Sanchez-Pizjuan) - Ure 14', Vargas 34', Kochorashvili 83', Scuri 89' (table position omitted: single source) - Sky Sports scores, La Tercera, El Pespunte (Vermouth Deportivo agrees)",
+  "media_id": "18108167432550349",
+  "file": "posts/2026-12-19/feed_sevilla_racing_ft.jpg"
  }
 ]
