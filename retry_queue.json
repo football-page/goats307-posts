@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-19",
+  "item": "Story-only results card: Bundesliga MD14 Saturday 14:30 GMT matches (Leverkusen v Frankfurt, Augsburg v Paderborn, Mainz v Koln, Elversberg v Hamburg)",
+  "kind": "result",
+  "reason": "18:00 run: matches still live/unclear; ESPN goal lists conflict with its own shot maps, footballwebpages copy stale - no second source",
+  "added_at": "2026-12-19T18:25+02:00"
+ },
+ {
+  "date": "2026-12-19",
+  "item": "Story-only results card: Premier League Saturday 15:00 GMT results",
+  "kind": "result",
+  "reason": "18:00 run: matches not finished; Sky Sports, BBC and ESPN PL pages failed (permission not answered)",
+  "added_at": "2026-12-19T18:25+02:00"
+ }
+]
