@@ -1,9 +1,16 @@
 [
  {
   "date": "2026-12-19",
-  "item": "FT result: PL Liverpool v Tottenham (live 1-1 at 55': Gakpo 37', Maddison 55' per VAVEL)",
-  "kind": "result",
-  "reason": "21:00 run: match not finished yet when checked (VAVEL 55', Sky/NBC pages stale)",
-  "added_at": "2026-12-19T21:20+02:00"
+  "item": "Live/FT: LaLiga Barcelona v Real Sociedad (kick-off 22:00 Hebron)",
+  "kind": "live",
+  "reason": "22:00 run: just kicked off; readable live pages (El Nacional, El Diez) still pre-match, beIN live blog failed - no two live sources",
+  "added_at": "2026-12-19T22:25+02:00"
+ },
+ {
+  "date": "2026-12-19",
+  "item": "Live/FT: Serie A Roma v Juventus (0-0 at 12' per VAVEL only)",
+  "kind": "live",
+  "reason": "22:00 run: only one live source (VAVEL); Eurosport region-blocked, Virgilio/Calciomagazine stale",
+  "added_at": "2026-12-19T22:25+02:00"
  }
 ]

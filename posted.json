@@ -5495,5 +5495,21 @@
   "description": "Story-only FT: CAF CL group MD3 Zamalek 3-1 Young Africans (19 Dec, Cairo International Stadium) - Ahmed Sherif 6' 42', Shiko Banza 31'; Aziz Ki 38'; Zamalek 9 pts top of group - Youm7, Ahl Masr, Btolat",
   "media_id": "18128942776820066",
   "file": "posts/2026-12-19/story_zamalek_yanga_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T22:22+02:00",
+  "description": "Story-only FT: Bundesliga MD14 RB Leipzig 2-0 Dortmund (19 Dec) - Nkunku 10' 81'; Anton red (36'/37' differs - omitted), Ryerson 2nd yellow 79', BVB nine men; BVB 2nd 30 pts, Leipzig 5th 25 - news.de, fussballnationalmannschaft.net",
+  "media_id": "18187694575430871",
+  "file": "posts/2026-12-19/story_leipzig_bvb_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "feed",
+  "time": "2026-12-19T22:23+02:00",
+  "description": "FT PL: Liverpool 2-1 Tottenham (19 Dec, Anfield) - Gakpo 37' (Wirtz assist), Maddison 55', Gakpo 83' (resolves retry item) - VAVEL, MySportsTab (TVC News agrees on 2-1 Gakpo brace)",
+  "media_id": "18111988592350804",
+  "file": "posts/2026-12-19/feed_liverpool_spurs_ft.jpg"
  }
 ]
