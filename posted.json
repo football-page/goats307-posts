@@ -5471,5 +5471,29 @@
   "description": "FT Saudi Super Cup semi 1: Al Qadsiah 0-2 Al Ahli (19 Dec, Jaber Al-Ahmad Stadium Kuwait) - Abubakar Sidi Kinteh 1st half (33'/34' differs - omitted), Ivan Toney 78'; Ahli meet Al Nassr/Al Kholood winner (red card omitted: single source) - Sabq, Shorouk (Almashhad agrees)",
   "media_id": "17951122020370275",
   "file": "posts/2026-12-19/feed_ahli_qadsiah_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T21:20+02:00",
+  "description": "Story-only FT: Bundesliga MD14 (19 Dec) Augsburg 3-2 Paderborn (Paderborn led at HT), Mainz 2-2 Koln (Koln came back from 0-2), Elversberg 1-1 Hamburg (resolves retry item) - Sportschau, LiveSoccerTV (fussballnationalmannschaft.net ticker agrees)",
+  "media_id": "18125128622077869",
+  "file": "posts/2026-12-19/story_bundesliga_md14_results.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T21:21+02:00",
+  "description": "Story-only FT: PL Bournemouth 1-1 Coventry (19 Dec) - Antonio Silva just before HT (45+1'/46' differs - omitted), sub Sakamoto 89' header (winless-run length omitted: single source) (resolves retry item) - Sky Sports, The Guardian (via AOL)",
+  "media_id": "18192642127418808",
+  "file": "posts/2026-12-19/story_bournemouth_coventry_ft.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "type": "story",
+  "time": "2026-12-19T21:22+02:00",
+  "description": "Story-only FT: CAF CL group MD3 Zamalek 3-1 Young Africans (19 Dec, Cairo International Stadium) - Ahmed Sherif 6' 42', Shiko Banza 31'; Aziz Ki 38'; Zamalek 9 pts top of group - Youm7, Ahl Masr, Btolat",
+  "media_id": "18128942776820066",
+  "file": "posts/2026-12-19/story_zamalek_yanga_ft.jpg"
  }
 ]
