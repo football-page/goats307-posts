@@ -5717,5 +5717,14 @@
   "time": "2026-12-21T00:17+02:00",
   "description": "Match reel FT LaLiga MD17: Deportivo 0-3 Real Madrid (20 Dec, Riazor) - Mbappe 20' pen, 65' (Guler), Bellingham 78' (Mbappe); Madrid 2nd 43 pts, 8 behind Barcelona - Asharq Sports, btolat, akhbrna, aldawlanews",
   "media_id": "17957961174313803"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "reel",
+  "kind": "roundup",
+  "time": "2026-12-21T01:04+02:00",
+  "description": "Nightly round-up reel 'أبرز نتائج الليلة' 20 Dec (made 00:20 run, Razi did not post it): Deportivo 0-3 Real Madrid, Arsenal 3-2 Man Utd, Al Nassr 2-0 Al Kholood, Al Ahly 3-1 Raja, Atalanta 2-2 Napoli - published silently by Claude in 01:00 fallback",
+  "media_id": "18136397890694079",
+  "file": "posts/2026-12-21/reel_roundup_2012.mp4"
  }
 ]
