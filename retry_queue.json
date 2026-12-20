@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-20",
+  "item": "Al Nassr v Al Kholood, Saudi Super Cup semi 2 - live/FT (Al Rai: HT 2-0, Joao Felix & Mane; VAVEL title 2-0)",
+  "kind": "live",
+  "reason": "19:00 run: scorers only in one fresh source (Al Rai); other live pages served pre-match cached copies; becomes FT result card when two sources agree",
+  "added_at": "2026-12-20T19:20+02:00"
+ },
+ {
+  "date": "2026-12-20",
+  "item": "Arsenal v Man Utd, Premier League - live/FT (search titles: 1-0 Tzolis ~7')",
+  "kind": "live",
+  "reason": "19:00 run: all fetched live pages were pre-match cached copies or region-blocked; score not confirmed by two fetched sources",
+  "added_at": "2026-12-20T19:20+02:00"
+ }
+]
