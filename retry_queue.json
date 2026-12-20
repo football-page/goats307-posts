@@ -1,16 +1,1 @@
-[
- {
-  "date": "2026-12-20",
-  "item": "Arsenal v Man Utd, Premier League - FT result (latest fetched: 3-2 at 69' per Independent/Newswav; Tzolis 7', Hincapie 32', B. Fernandes 45+4' pen, Havertz 49', Fernandes 53')",
-  "kind": "result",
-  "reason": "20:00 run: no fetched source confirmed full time yet (ESPN 52', Newswav 69'); post FT card once two sources agree",
-  "added_at": "2026-12-20T19:20+02:00"
- },
- {
-  "date": "2026-12-20",
-  "item": "Al Ahly v Raja Casablanca, CAF Confederation Cup Group A MD3 - FT result (Kouka 64', Dahmani 67'; sidebar headline 2-1 Ben Sharqi 89', Dongqiudi 3-1 at 90')",
-  "kind": "result",
-  "reason": "20:00 run: sources conflict on final score (2-1 headline vs 3-1) and no FT report fetched",
-  "added_at": "2026-12-20T20:20+02:00"
- }
-]
+[]
