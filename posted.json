@@ -5601,5 +5601,12 @@
   "type": "story",
   "description": "Story-only prediction card 'who wins tonight?': Arsenal v Man Utd, Premier League, Sun 20 Dec 19:30 Mecca (16:30 UK) (no odds) - Sports Mole, Football Web Pages",
   "media_id": "18126414278080592"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "description": "Story-only result: Serie A MD16 Milan 1-1 Como (19 Dec, San Siro) - Pulisic 40', Nico Paz 62'; Milan 3rd 35 pts, Como 5th 33 - ESPN, acmilan.com, AFP/FMT",
+  "media_id": "18145374190624324",
+  "time": "2026-12-20T15:12+02:00"
  }
 ]
