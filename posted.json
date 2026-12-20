@@ -5608,5 +5608,21 @@
   "description": "Story-only result: Serie A MD16 Milan 1-1 Como (19 Dec, San Siro) - Pulisic 40', Nico Paz 62'; Milan 3rd 35 pts, Como 5th 33 - ESPN, acmilan.com, AFP/FMT",
   "media_id": "18145374190624324",
   "time": "2026-12-20T15:12+02:00"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "time": "2026-12-20T16:12+02:00",
+  "description": "Story-only kick-off card: Atalanta v Napoli, Serie A MD16, Sun 20 Dec 22:45 Mecca (19:45 UK), Bergamo; Atalanta unbeaten in last 5, Meret out for Napoli - Sports Mole, Khel Now",
+  "media_id": "18157082884554825",
+  "file": "posts/2026-12-20/story_atalanta_napoli_today.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "time": "2026-12-20T16:12+02:00",
+  "description": "Story-only FT: Serie A MD16 Fiorentina 1-3 Bologna (20 Dec) - Pellegrino 12'; Darmian 51', Piccoli 66' pen, Odgaard 87' (Mbangula); Oulai red 54' (2nd yellow); Bologna 25 pts, Fiorentina 12 - Goal, Stadiosport",
+  "media_id": "18362728795218976",
+  "file": "posts/2026-12-20/story_fiorentina_bologna_ft.jpg"
  }
 ]
