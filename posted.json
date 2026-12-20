@@ -5679,5 +5679,21 @@
   "description": "FT Premier League: Arsenal 3-2 Man Utd (20 Dec, Emirates) - Tzolis 7', Hincapie 32', Havertz 49'; Fernandes 45+4' pen and 2nd-half header (minute omitted); Arsenal 6 clear of Man City, United bottom at Christmas - Sky Sports, AFP/Yahoo (ESPN, Dave agree on minutes). Resolves retry item.",
   "media_id": "17943430221407898",
   "file": "posts/2026-12-20/feed_arsenal_united_ft.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "time": "2026-12-20T22:12+02:00",
+  "description": "Story-only results: PL Sunday 20 Dec - Brighton 4-0 Ipswich (Diego Gomez brace, Gross), Nottingham Forest 2-1 Everton (Ndoye, Delap), Sunderland 2-2 Crystal Palace (Osorio brace, Danso late header equaliser) (minutes/table omitted: single source or conflicting) - Dave Sport, Zamin",
+  "media_id": "18649689142006648",
+  "file": "posts/2026-12-20/story_pl_sunday_results.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "feed",
+  "time": "2026-12-20T22:13+02:00",
+  "description": "Official XI: Real Madrid v Deportivo (LaLiga, 20 Dec, Riazor) - Courtois; Valverde, Rudiger, Konate, Cucurella; Tchouameni, Camavinga; Guler, Bellingham, Diomande; Mbappe; Vinicius not in XI - VAVEL (Confirmed XI), The Sportscast",
+  "media_id": "18187616131449433",
+  "file": "posts/2026-12-20/feed_rmadrid_xi_depor.jpg"
  }
 ]
