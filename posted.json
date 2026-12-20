@@ -5549,5 +5549,29 @@
   "description": "Nightly round-up reel 19 Dec results (published silently by Claude in 01:00 fallback; Razi did not post it - connector data cached): Barcelona 3-0 Real Sociedad, Roma 0-3 Juventus, Liverpool 2-1 Tottenham, Leipzig 2-0 Dortmund, Al Qadsiah 0-2 Al Ahli",
   "media_id": "17987099031135068",
   "file": "posts/2026-12-20/reel_roundup_1912.mp4"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "time": "2026-12-20T12:15+02:00",
+  "description": "Answer Story for quiz #17: Younis Mahmoud - Asian Cup 2007 final, 29 Jul 2007, Jakarta, 71' header from Hawar Mulla Mohammed corner, Iraq 1-0 Saudi Arabia - Al Jazeera, AFP (Dawn), AP (NBC)",
+  "media_id": "18147682615611419",
+  "file": "posts/2026-12-20/quiz17_answer_story.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "time": "2026-12-20T12:16+02:00",
+  "description": "Story-only fixtures Sun 20 Dec (Mecca): 19:30 Arsenal (leaders) v Man Utd (relegation-threatened), Emirates; 23:00 Deportivo v Real Madrid - Sports Mole, Khel Now, btolat (People's Person agrees)",
+  "media_id": "18104356943432685",
+  "file": "posts/2026-12-20/story_sun_big_matches.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "feed",
+  "time": "2026-12-20T12:17+02:00",
+  "description": "Today's match card: Saudi Super Cup semi 2 Al Nassr v Al Kholood, 19:00 Mecca, Jaber Al-Ahmad International Stadium Kuwait, Thmanyah; winner meets holders Al Ahli in final Wed 23 Dec - 365Scores, Kuwait Times, so3ody (btolat agrees)",
+  "media_id": "18000658626114852",
+  "file": "posts/2026-12-20/feed_nassr_kholood_today.jpg"
  }
 ]
