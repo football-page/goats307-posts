@@ -5645,5 +5645,23 @@
   "type": "story",
   "description": "Story-only FT: LaLiga MD17 Rayo Vallecano 3-2 Malaga (20 Dec, Vallecas) - Nino 3' (MAL), Pedrosa 50', De Frutos (RAY) - La Nacion, El Espanol",
   "media_id": "17916990429664444"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "story",
+  "description": "Story-only FT: LaLiga MD17 Celta Vigo 0-2 Atletico Madrid (20 Dec, Balaidos) - Llorente before HT, Hancko late; Atletico 3rd, Celta 8 without a win - Flashscore, Asharq Al-Awsat",
+  "media_id": "18184657792447067"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "reel",
+  "description": "Creative Reel (player stats, top-5 list): big-5 leagues top scorers to 20.12.2026 - Raphinha 24 (48 Golden Shoe pts), Haaland 15, Mbappe 15, Schick 14, Malen 14 - europeangoldenshoe.com, top-scorers.com",
+  "media_id": "18108015338033961"
+ },
+ {
+  "date": "2026-12-20",
+  "type": "feed",
+  "description": "FT Saudi Super Cup semi 2: Al Nassr 2-0 Al Kholood (20 Dec, Kuwait) - Joao Felix 35' (Mane), Mane 38' (Ronaldo); Nassr v Al Ahli in final - Shorouk, Al Ain, Akhbaar24, Sportsdunia. Resolves retry item.",
+  "media_id": "18122402774018849"
  }
 ]
