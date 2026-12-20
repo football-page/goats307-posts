@@ -1,16 +1,16 @@
 [
  {
   "date": "2026-12-20",
-  "item": "Al Nassr v Al Kholood, Saudi Super Cup semi 2 - live/FT (Al Rai: HT 2-0, Joao Felix & Mane; VAVEL title 2-0)",
-  "kind": "live",
-  "reason": "19:00 run: scorers only in one fresh source (Al Rai); other live pages served pre-match cached copies; becomes FT result card when two sources agree",
+  "item": "Arsenal v Man Utd, Premier League - FT result (latest fetched: 3-2 at 69' per Independent/Newswav; Tzolis 7', Hincapie 32', B. Fernandes 45+4' pen, Havertz 49', Fernandes 53')",
+  "kind": "result",
+  "reason": "20:00 run: no fetched source confirmed full time yet (ESPN 52', Newswav 69'); post FT card once two sources agree",
   "added_at": "2026-12-20T19:20+02:00"
  },
  {
   "date": "2026-12-20",
-  "item": "Arsenal v Man Utd, Premier League - live/FT (search titles: 1-0 Tzolis ~7')",
-  "kind": "live",
-  "reason": "19:00 run: all fetched live pages were pre-match cached copies or region-blocked; score not confirmed by two fetched sources",
-  "added_at": "2026-12-20T19:20+02:00"
+  "item": "Al Ahly v Raja Casablanca, CAF Confederation Cup Group A MD3 - FT result (Kouka 64', Dahmani 67'; sidebar headline 2-1 Ben Sharqi 89', Dongqiudi 3-1 at 90')",
+  "kind": "result",
+  "reason": "20:00 run: sources conflict on final score (2-1 headline vs 3-1) and no FT report fetched",
+  "added_at": "2026-12-20T20:20+02:00"
  }
 ]
