@@ -5726,5 +5726,21 @@
   "description": "Nightly round-up reel 'أبرز نتائج الليلة' 20 Dec (made 00:20 run, Razi did not post it): Deportivo 0-3 Real Madrid, Arsenal 3-2 Man Utd, Al Nassr 2-0 Al Kholood, Al Ahly 3-1 Raja, Atalanta 2-2 Napoli - published silently by Claude in 01:00 fallback",
   "media_id": "18136397890694079",
   "file": "posts/2026-12-21/reel_roundup_2012.mp4"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "story",
+  "time": "2026-12-21T12:12+02:00",
+  "description": "Story-only fixtures Mon 21 Dec (Mecca): 17:45 Al Riyadh v Al Hilal, 20:00 Al Ittihad v Al Shabab (SPL postponed MD9), 23:00 Chelsea v Aston Villa, 23:00 Athletic v Betis - Okaz, btolat, chelseafc.com (Daily Star/Livescore agree)",
+  "media_id": "18347138413273955",
+  "file": "posts/2026-12-21/story_mon_fixtures.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "feed",
+  "time": "2026-12-21T12:12+02:00",
+  "description": "Today's match card: SPL postponed MD9 Al Riyadh v Al Hilal, 17:45 Mecca, Prince Faisal bin Fahd Stadium; Hilal top 40 pts, Riyadh 15th 13 pts (channel omitted: single source) - Okaz, Ajel, so3ody",
+  "media_id": "18131442145925155",
+  "file": "posts/2026-12-21/feed_riyadh_hilal_today.jpg"
  }
 ]
