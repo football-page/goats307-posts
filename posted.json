@@ -5795,5 +5795,21 @@
   "type": "story",
   "description": "Story-only Serie A table after MD16 (21 Dec): 1 Lazio 42 (13W 3D, unbeaten), 2 Inter 37, 3 Milan 35, 4 Roma 33, 5 Como 33, 6 Juventus 27 - Goal, NinetyMinutesPlus, SportPremi",
   "media_id": "17931151719197274"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "story",
+  "time": "2026-12-21T18:20+02:00",
+  "description": "Story-only prediction card 'who wins tonight?': Al Ittihad v Al Shabab, SPL postponed MD9, 20:00 Mecca; Ittihad 5th 32 pts, Shabab 6th 23 (no odds) - Goal, Sports Mole, Okaz",
+  "media_id": "18591927478072310",
+  "file": "posts/2026-12-21/story_ittihad_shabab_predict.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "feed",
+  "time": "2026-12-21T18:21+02:00",
+  "description": "Official: Roberto Martinez named USMNT head coach (US Soccer, Mon 21 Dec), through 2030 World Cup; replaces Pochettino (left Nov for Man Utd); Portugal R16 exit v Spain at WC 2026; debut v Mexico 25 Mar CNL semi - Al Jazeera (AFP), MLSsoccer.com, CBS Sports",
+  "media_id": "18113957369260452",
+  "file": "posts/2026-12-21/feed_martinez_usmnt.jpg"
  }
 ]
