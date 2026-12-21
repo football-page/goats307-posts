@@ -5742,5 +5742,21 @@
   "description": "Today's match card: SPL postponed MD9 Al Riyadh v Al Hilal, 17:45 Mecca, Prince Faisal bin Fahd Stadium; Hilal top 40 pts, Riyadh 15th 13 pts (channel omitted: single source) - Okaz, Ajel, so3ody",
   "media_id": "18131442145925155",
   "file": "posts/2026-12-21/feed_riyadh_hilal_today.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "story",
+  "time": "2026-12-21T13:12+02:00",
+  "description": "Story-only prediction card 'who wins tonight?': Chelsea v Aston Villa, Premier League, Mon 21 Dec 23:00 Mecca (no odds) - chelseafc.com, The Daily Star (2am Tue BST)",
+  "media_id": "17894956977689856",
+  "file": "posts/2026-12-21/story_chelsea_villa_predict.jpg"
+ },
+ {
+  "date": "2026-12-21",
+  "type": "feed",
+  "time": "2026-12-21T13:12+02:00",
+  "description": "Stat card: Raphinha 24 LaLiga goals, ahead of Messi's 2011-12 pace (Messi record 50 league goals); 29 goals in 22 games all comps (games played and margin ahead omitted: Goal 18/+5 vs Flashscore 17/+7 differ) - Goal, Flashscore (Saudi Sport agrees)",
+  "media_id": "17999699592026765",
+  "file": "posts/2026-12-21/feed_raphinha_messi_pace.jpg"
  }
 ]
