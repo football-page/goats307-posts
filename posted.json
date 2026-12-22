@@ -5955,5 +5955,13 @@
   "time": "2026-12-22T16:41+02:00",
   "description": "Story-only: Inzaghi gives Al Hilal players a break after 4-0 win at Al Riyadh, before Nassr derby Fri 1 Jan 2027, Al-Awwal Park, SPL MD17; Hilal lead by 3 pts (5-day length omitted: single source) - Sada (slaati), Saudi Sport (so3ody)",
   "media_id": "18024175775956077"
+ },
+ {
+  "date": "2026-12-22",
+  "type": "feed",
+  "time": "2026-12-22T17:25+02:00",
+  "description": "FT Tunisian Ligue 1 R11: Esperance 3-0 ES Zarzis (22 Dec) - Belaili 8' pen (FotMob, SofaScore, Afreeque); other scorers omitted (single source); from retry queue - Flashscore, Goal",
+  "media_id": "18174249412435948",
+  "file": "posts/2026-12-22/feed_esperance_zarzis_ft.jpg"
  }
 ]
