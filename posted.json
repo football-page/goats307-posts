@@ -5889,5 +5889,21 @@
   "time": "2026-12-22T12:22+02:00",
   "description": "FT Premier League: Chelsea 0-2 Aston Villa (21 Dec, Stamford Bridge) - Alysson 9', 37'; Joao Gomes 2nd yellow 55'; Alysson red overturned by VAR; Villa 7th, 12 unbeaten - ESPN, Sky Sports. Resolves retry item. Caption typo (minutes shown as '9 و7 37') corrected in comment 17996939838108889.",
   "media_id": "18134033531482942"
+ },
+ {
+  "date": "2026-12-22",
+  "type": "story",
+  "time": "2026-12-22T13:12+02:00",
+  "description": "Story-only fixtures: Egyptian Premier League round 12 tonight (Mecca): 18:00 Abu Qir Fertilizers v Wadi Degla, Petrol Asyut v ENPPI; 21:00 Ghazl El Mahalla v Arab Contractors, National Bank v Canal - btolat, Al Dostor (via News Minimalist)",
+  "media_id": "18382005274245232",
+  "file": "posts/2026-12-22/story_egypt_r12_tonight.jpg"
+ },
+ {
+  "date": "2026-12-22",
+  "type": "feed",
+  "time": "2026-12-22T13:13+02:00",
+  "description": "Man City appeal hearing concluded (21 Dec) vs independent commission verdict (Sept: guilty of 114 of 115 charges); 3-member appeal board, decision expected January; sanctions not yet set - Sky Sports, BBC Sport (Yahoo); Gulf News agrees",
+  "media_id": "17961329754331297",
+  "file": "posts/2026-12-22/feed_mancity_appeal.jpg"
  }
 ]
