@@ -5,5 +5,12 @@
   "kind": "result",
   "reason": "only 365Scores confirms; Akhbarelyom refused fetch, Winwin page was an older match",
   "added_at": "2026-12-23T13:36+02:00"
+ },
+ {
+  "date": "2026-12-23",
+  "item": "Al Nassr: Nawaf Boushal injury worry before Super Cup final (Kooora headline)",
+  "kind": "news",
+  "reason": "Kooora fetch needed permission (unanswered); no second source found",
+  "added_at": "2026-12-23T14:20+02:00"
  }
 ]
