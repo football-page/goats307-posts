@@ -196,5 +196,15 @@
   "status": "answered",
   "media_id": "18118851205863159",
   "answer_story_media_id": "18040504091666693"
+ },
+ {
+  "date": "2026-12-23",
+  "spec": "quizzes/quiz_19_ronaldinho_chelsea_2005.json",
+  "video": "posts/2026-12-23/quiz_19.mp4",
+  "goal": "Ronaldinho toe-poke from the edge of the box with three Chelsea defenders closing in, Cech did not move; first half (38' 11v11 / 39' ESPN, 90min - minute omitted), UCL R16 2nd leg, 8 March 2005, Stamford Bridge; Chelsea 4-2 Barcelona (agg 5-4); he also scored a 27' penalty",
+  "answer": "رونالدينيو",
+  "answer_sources": "UEFA.com (8 Mar 2005, Stamford Bridge, Chelsea 4-2 Barcelona agg 5-4, shot 'foxed' Cech who did not move), ESPN match 169927 (R16 2nd leg, Ronaldinho 27', 39'), 11v11 (Stamford Bridge, 4-2, Ronaldinho pen 27 and 38), 90min anatomy (edge of area, wall of three defenders, toe punt)",
+  "status": "published",
+  "media_id": "18139293457852166"
  }
 ]
