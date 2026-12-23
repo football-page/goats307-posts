@@ -6158,5 +6158,21 @@
   "time": "2026-12-23T21:09+02:00",
   "description": "Story-only stat: Ronaldo 992 career goals after 72' pen in Saudi Super Cup final, 8 short of 1,000; left injured ~5 min later, Coman on (Sky News Arabia, Asharq Al-Awsat, Sabq)",
   "media_id": "17913452901606834"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "story",
+  "time": "2026-12-23T22:24+02:00",
+  "file": "posts/2026-12-23/story_pyramids_smouha_draw.jpg",
+  "description": "Story-only FT: Egyptian PL Smouha 0-0 Pyramids (23 Dec) - Pyramids' run of consecutive wins ended, still top on 34 pts, Smouha 16 pts (Shorouk, Cairo Mubasher)",
+  "media_id": "18132741424896511"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "feed",
+  "time": "2026-12-23T22:25+02:00",
+  "file": "posts/2026-12-23/feed_zamalek_talaea_ft.jpg",
+  "description": "FT Egyptian PL: Zamalek 1-0 Tala'ea El Gaish (23 Dec) - Adi El Dabbagh pen 37'; Ahmed Sherif sent off (2nd yellow, 1st half); coach Moataz Gamal sent off 2nd half (Asharq Sports, Ngm Algmahir, Youm7)",
+  "media_id": "18136391641964984"
  }
 ]
