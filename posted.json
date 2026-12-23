@@ -6031,5 +6031,21 @@
   "description": "Nightly round-up reel 'أبرز نتائج الليلة' (made in 00:00 run 23 Dec): Inter 1-2 Lazio, Chelsea 0-2 Aston Villa, Athletic 2-1 Betis, Esperance 3-0 Jarjis, Trabzonspor 0-1 Kocaelispor - Razi did not post it by 01:00, published silently by Claude (Part D fallback)",
   "media_id": "18025336886731384",
   "file": "posts/2026-12-23/reel_roundup_2212.mp4"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "story",
+  "time": "2026-12-23T12:10+02:00",
+  "description": "Story-only prediction card 'who lifts the Saudi Super Cup tonight?': Al Ahli (holders) v Al Nassr, final in Kuwait, 23 Dec",
+  "media_id": "18395570983236258",
+  "file": "posts/2026-12-23/story_ahli_nassr_predict.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "feed",
+  "time": "2026-12-23T12:10+02:00",
+  "description": "Today's match card: Saudi Super Cup final Al Ahli v Al Nassr, 19:00 Mecca, Jaber Al-Ahmad International Stadium, Kuwait; Ahli beat Al Qadsiah 2-0, Nassr beat Al Kholood 2-0 (Joao Felix, Mane) in semis (Kooora, Kuwait Times, JournalArta)",
+  "media_id": "18145999996722879",
+  "file": "posts/2026-12-23/feed_ahli_nassr_final_today.jpg"
  }
 ]
