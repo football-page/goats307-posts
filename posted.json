@@ -6079,5 +6079,21 @@
   "media_id": "18153372487605371",
   "time": "2026-12-23T15:20+02:00",
   "file": "posts/2026-12-23/story_supercup_titles.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "story",
+  "time": "2026-12-23T16:25+02:00",
+  "file": "posts/2026-12-23/story_pl_table_1712.jpg",
+  "description": "Story-only Premier League table after 21 Dec: Arsenal 37, Man City 31, Brighton 30, Liverpool 29, Leeds 27 (all 16 played); bottom: Crystal Palace 12, Ipswich 12, Man Utd 11 (VAVEL, Football Web Pages)",
+  "media_id": "17962517940282383"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "feed",
+  "time": "2026-12-23T16:26+02:00",
+  "file": "posts/2026-12-23/feed_laliga_table_md17.jpg",
+  "description": "LaLiga table after MD17: Barcelona 51 (18), Real Madrid 43 (18), Atletico 38 (18), Betis 31 (17), Sevilla 29 (17); Barca 8 pts clear (LaLiga.com, VAVEL)",
+  "media_id": "18044166140896794"
  }
 ]
