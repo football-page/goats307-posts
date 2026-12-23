@@ -3,14 +3,21 @@
   "date": "2026-12-23",
   "item": "Egyptian PL R12 late results 22 Dec: National Bank 2-2 Canal, Ghazl El Mahalla 1-1 Arab Contractors (scorers)",
   "kind": "result",
-  "reason": "only 365Scores confirms; Akhbarelyom refused fetch, Winwin page was an older match; 15:00 recheck: foot-africa pages refused fetch, Goal page was a 2022 match",
+  "reason": "only 365Scores confirms; Akhbarelyom refused fetch, Winwin page was an older match; 15:00 recheck: foot-africa pages refused fetch, Goal page was a 2022 match; 16:00 recheck: search found only old matches (Goal/Kooora 2021, btolat Oct)",
   "added_at": "2026-12-23T13:36+02:00"
  },
  {
   "date": "2026-12-23",
   "item": "Al Nassr: Nawaf Boushal injury worry before Super Cup final (Kooora headline)",
   "kind": "news",
-  "reason": "Kooora fetch needed permission (unanswered); no second source found; 15:00 recheck: Alwatan + Asharq Al-Awsat (21 Dec) agree he was hurt v Al Kholood and awaited tests, but no update on his status for tonight's final",
+  "reason": "Kooora fetch needed permission (unanswered); no second source found; 15:00 recheck: Alwatan + Asharq Al-Awsat (21 Dec) agree he was hurt v Al Kholood and awaited tests, but no update on his status for tonight's final; 16:00 recheck: Livescore (undated) + Asharq Al-Awsat 21 Dec say tests awaited; no confirmed update for tonight",
   "added_at": "2026-12-23T14:20+02:00"
+ },
+ {
+  "date": "2026-12-23",
+  "item": "Liga Portugal 22 Dec: Sporting CP 3-1 Estoril, Braga 3-2 Academico de Viseu (scorers)",
+  "kind": "result",
+  "reason": "only footballwebpages lists the scores; ESPN/Sporting.pt/footballcritic pages were older matches",
+  "added_at": "2026-12-23T16:20+02:00"
  }
 ]
