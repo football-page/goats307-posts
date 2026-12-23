@@ -6047,5 +6047,21 @@
   "description": "Today's match card: Saudi Super Cup final Al Ahli v Al Nassr, 19:00 Mecca, Jaber Al-Ahmad International Stadium, Kuwait; Ahli beat Al Qadsiah 2-0, Nassr beat Al Kholood 2-0 (Joao Felix, Mane) in semis (Kooora, Kuwait Times, JournalArta)",
   "media_id": "18145999996722879",
   "file": "posts/2026-12-23/feed_ahli_nassr_final_today.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "story",
+  "time": "2026-12-23T13:35+02:00",
+  "description": "Story-only fixtures: Botola Pro tonight (Mecca): 19:00 RS Berkane v Wydad Temara, 21:00 MAS Fes v Moghreb Tetouan, 23:00 AS FAR v Amal Tiznit (channels omitted) - LiveScore, Ahdath Alyom",
+  "media_id": "18135146560693300",
+  "file": "posts/2026-12-23/story_botola_tonight_2312.jpg"
+ },
+ {
+  "date": "2026-12-23",
+  "type": "story",
+  "time": "2026-12-23T13:36+02:00",
+  "description": "Story-only fixtures: Egyptian Premier League tonight (Mecca): 18:00 Al Masry v El Gouna, 21:00 Smouha v Pyramids, 21:00 Zamalek v Tala'ea El Gaish (channels omitted: single source) - LiveScore, Ahdath Alyom",
+  "media_id": "18421575463085180",
+  "file": "posts/2026-12-23/story_egypt_tonight_2312.jpg"
  }
 ]
