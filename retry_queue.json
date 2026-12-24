@@ -1,37 +1,16 @@
 [
  {
-  "date": "2026-12-23",
-  "item": "Egyptian PL R12 late results 22 Dec: National Bank 2-2 Canal, Ghazl El Mahalla 1-1 Arab Contractors (scorers)",
-  "kind": "result",
-  "reason": "only 365Scores confirms; Akhbarelyom refused fetch, Winwin page was an older match; 15:00 recheck: foot-africa pages refused fetch, Goal page was a 2022 match; 16:00 recheck: search found only old matches (Goal/Kooora 2021, btolat Oct); 17:00: no new second source found; 18:00: no new second source / update found; 19:00: not rechecked in depth (live final priority), still unconfirmed; 20:00: not rechecked in depth (Super Cup FT + quiz Reel priority), still unconfirmed; 21:00: not rechecked in depth, still unconfirmed; 22:00: not rechecked in depth (Zamalek/Pyramids results priority), still unconfirmed; 23:00: not rechecked in depth (feed cap 10/10 reached; Botola/Masry Stories priority), still unconfirmed; 00:00 (24 Dec): not rechecked in depth (round-up reel priority), still unconfirmed",
-  "added_at": "2026-12-23T13:36+02:00"
- },
- {
-  "date": "2026-12-23",
-  "item": "Al Nassr: Nawaf Boushal injury worry before Super Cup final (Kooora headline)",
-  "kind": "news",
-  "reason": "Kooora fetch needed permission (unanswered); no second source found; 15:00 recheck: Alwatan + Asharq Al-Awsat (21 Dec) agree he was hurt v Al Kholood and awaited tests, but no update on his status for tonight's final; 16:00 recheck: Livescore (undated) + Asharq Al-Awsat 21 Dec say tests awaited; no confirmed update for tonight; 17:00 recheck: only Goal/LiveScore (hamstring, tests pending); expected-XI piece (Asharq Al-Awsat 22 Dec) lists him starting; no official update; 18:00: no new second source / update found; 19:00: not rechecked in depth (live final priority), still unconfirmed; 20:00: not rechecked in depth (Super Cup FT + quiz Reel priority), still unconfirmed; 21:00: not rechecked in depth, still unconfirmed; 22:00: not rechecked in depth (Zamalek/Pyramids results priority), still unconfirmed; 23:00: not rechecked in depth (feed cap 10/10 reached; Botola/Masry Stories priority), still unconfirmed; 00:00 (24 Dec): not rechecked in depth (round-up reel priority), still unconfirmed",
-  "added_at": "2026-12-23T14:20+02:00"
- },
- {
-  "date": "2026-12-23",
-  "item": "Liga Portugal 22 Dec: Sporting CP 3-1 Estoril, Braga 3-2 Academico de Viseu (scorers)",
-  "kind": "result",
-  "reason": "only footballwebpages lists the scores; ESPN/Sporting.pt/footballcritic pages were older matches; 17:00: no new second source found; 18:00: no new second source / update found; 19:00: not rechecked in depth (live final priority), still unconfirmed; 20:00: not rechecked in depth (Super Cup FT + quiz Reel priority), still unconfirmed; 21:00: not rechecked in depth, still unconfirmed; 22:00: not rechecked in depth (Zamalek/Pyramids results priority), still unconfirmed; 23:00: not rechecked in depth (feed cap 10/10 reached; Botola/Masry Stories priority), still unconfirmed; 00:00 (24 Dec): not rechecked in depth (round-up reel priority), still unconfirmed",
-  "added_at": "2026-12-23T16:20+02:00"
- },
- {
-  "date": "2026-12-23",
-  "item": "Women's World Cup 2027 play-off final phase to be held in Rabat, Morocco on 26 Feb (Venezuela v South Africa, Austria v El Salvador, Haiti v Ghana)",
-  "kind": "news",
-  "reason": "ties confirmed by FIFA (10 Dec); Rabat venue and 26 Feb date only in Asharq Al-Awsat/Reuters (23 Dec) - need a second source; 19:00: not rechecked in depth (live final priority), still unconfirmed; 20:00: not rechecked in depth (Super Cup FT + quiz Reel priority), still unconfirmed; 21:00: FIFA final-phase draw page (10 Dec) says centralised venue 'to be confirmed'; Morocco World News Dec article fetch needed permission (unanswered) - still unconfirmed; 22:00: not rechecked in depth (Zamalek/Pyramids results priority), still unconfirmed; 23:00: not rechecked in depth (feed cap 10/10 reached; Botola/Masry Stories priority), still unconfirmed; 00:00 (24 Dec): not rechecked in depth (round-up reel priority), still unconfirmed",
-  "added_at": "2026-12-23T18:20+02:00"
- },
- {
   "date": "2026-12-24",
   "item": "Botola Pro R11: AS FAR 2-0 Amal Tiznit (23 Dec) - Ouarkhane pen 31', Marmouk 69' (LiveScore only, at 90+2')",
   "kind": "result",
-  "reason": "only LiveScore shows it (in-play snapshot, no FT marker); Sofascore/FotMob/Afreeque copies were pre-match or first half",
+  "reason": "only LiveScore shows it (in-play snapshot, no FT marker); Sofascore/FotMob/Afreeque copies were pre-match or first half; 12:00 (24 Dec): search found only pre-match/streaming pages, still unconfirmed",
   "added_at": "2026-12-24T00:15+02:00"
+ },
+ {
+  "date": "2026-12-24",
+  "item": "Barcelona extend Marc Bernal's contract to 30 June 2031 (Football Espana/Yahoo 24 Dec, citing reports; Sport/Goal report signed)",
+  "kind": "news",
+  "reason": "no official club announcement found; Goal/Sport and Football Espana are press reports - wait for fcbarcelona.com or second confirmation",
+  "added_at": "2026-12-24T12:30+02:00"
  }
 ]
