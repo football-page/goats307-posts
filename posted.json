@@ -6260,5 +6260,19 @@
   "file": "posts/2026-12-24/story_nassr_wasl_next.jpg",
   "description": "Story-only next match: Al Nassr v Al Wasl, AFC Champions League Elite league stage, Sun 27 Dec 2026 (kick-off time/venue omitted: sources disagree) - FanCode, The Stats Zone (SportyTrader agrees on date)",
   "media_id": "18118911320581100"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "story",
+  "description": "Story-only H2H stat + 'who wins tonight?': Ceramica Cleopatra v Al Ahly (Egyptian PL R12, 24 Dec, 21:00 Mecca) - 16 meetings, Ahly 13 W, 3 D, Ceramica 0 W, goals 33-9 - btolat, Vetogate",
+  "media_id": "18146128981620247",
+  "published_at": "2026-12-24T18:30+02:00"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "feed",
+  "description": "Official: Al Ahly extend Mohamed Hany contract to 2030 (announced on club site 22 Dec; previous deal to end of this season; 3 extra seasons) - Maspero (MENA), Arab Time",
+  "media_id": "17921625837559511",
+  "published_at": "2026-12-24T18:31+02:00"
  }
 ]
