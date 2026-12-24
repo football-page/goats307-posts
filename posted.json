@@ -6327,5 +6327,13 @@
   "description": "Match Reel FT (from retry queue): Botola Pro R11 Casablanca derby Raja 3-2 Wydad (24 Dec) - El Amloud 8', 90+ winner; Ghanfoula 14', Hassouni pen 23'; Dahmani 42'; HT 2-2; Lahrar saved Wydad late penalty (winner-from-penalty and table omitted: single source) - Akhbarona, Lesiteinfo, Al Jazeera",
   "media_id": "18008712561001916",
   "published_at": "2026-12-24T23:20+02:00"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "reel",
+  "time": "2026-12-25T01:05+02:00",
+  "file": "posts/2026-12-25/reel_roundup_2412.mp4",
+  "description": "Nightly round-up reel (24 Dec results, made 25 Dec 00:10) published silently by Claude in 01:00 fallback (Razi did not post it): Raja 3-2 Wydad, Ceramica 2-2 Al Ahly, Al Ittihad 2-0 ZED, Petrojet 0-1 Modern Sport",
+  "media_id": "18086445869749123"
  }
 ]
