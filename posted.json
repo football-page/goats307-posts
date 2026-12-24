@@ -6304,5 +6304,13 @@
   "file": "posts/2026-12-24/story_ittihad_zed_ft.jpg",
   "description": "Story-only FT (from retry queue): Egyptian PL R12 Al Ittihad Alexandria 2-0 ZED (24 Dec) - Yousry Waheed 60', Mohamed Tony 81'; floodlight stoppage 30+ min (standings omitted: single source) - Ahram Gate, Ahdath Alyom",
   "media_id": "18086402963376011"
+ },
+ {
+  "date": "2026-12-24",
+  "type": "feed",
+  "time": "2026-12-24T22:30+02:00",
+  "file": "posts/2026-12-24/feed_ceramica_ahly_ft.jpg",
+  "description": "FT (from retry queue): Egyptian PL R12 Ceramica Cleopatra 2-2 Al Ahly (24 Dec) - Gradisar 24', 29'; Ben Sharki 51', 70'; Ahly 2nd 27 pts, Ceramica 5th 21 pts - Cairo24, Kolelkoora (+Ahl Masr News)",
+  "media_id": "18157821079543789"
  }
 ]
