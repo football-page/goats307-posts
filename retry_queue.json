@@ -1,23 +1,23 @@
 [
  {
   "date": "2026-12-24",
-  "item": "Botola Pro R11: AS FAR 2-0 Amal Tiznit (23 Dec) - Ouarkhane pen 31', Marmouk 69' (LiveScore only, at 90+2')",
-  "kind": "result",
-  "reason": "only LiveScore shows it (in-play snapshot, no FT marker); Sofascore/FotMob/Afreeque copies were pre-match or first half; 12:00 (24 Dec): search found only pre-match/streaming pages, still unconfirmed; 13:00: foot-africa page failed, no new FT source found, still unconfirmed; 14:00: search found no FT report, still unconfirmed; 15:00: no new FT source found in search, still unconfirmed; 16:00: search found no FT report, still unconfirmed; 17:00: search found only pre-match pages, still unconfirmed; 18:00: search found only old/pre-match pages, still unconfirmed",
-  "added_at": "2026-12-24T00:15+02:00"
- },
- {
-  "date": "2026-12-24",
   "item": "Zamalek official statement to Egyptian FA: 5 demands on refereeing after Tala'ea El Gaish match (rebuild referees committee, probe, no more matches for Mohamed El-Ghazy, review decisions, publish VAR/referee criteria)",
   "kind": "news",
-  "reason": "only Masrawy readable (football-eg page failed); needs a second source; 16:00: search found only older Zamalek statements (2021, 2025), still unconfirmed; 17:00: Btolat match was Dec 2024 statement (different match), Akhbar El Yom blocked; still no second source; 18:00: search returned only older statements (2021, Feb/Oct 2026), still no second source",
+  "reason": "only Masrawy readable (football-eg page failed); needs a second source; 16:00: search found only older Zamalek statements (2021, 2025), still unconfirmed; 17:00: Btolat match was Dec 2024 statement (different match), Akhbar El Yom blocked; still no second source; 18:00: search returned only older statements (2021, Feb/Oct 2026), still no second source; 19:00: not re-found in search, still no second source",
   "added_at": "2026-12-24T15:30+02:00"
  },
  {
   "date": "2026-12-24",
   "item": "Stat: Fermin Lopez ends calendar 2026 with 18 goals and 21 assists (FC Barcelona site teaser, via Barca Blaugranes sidebar)",
   "kind": "news",
-  "reason": "only a sidebar teaser seen; FCB article not found, Barca Blaugranes page needed permission; needs two sources; 17:00: FCB 'Fermín alcanza la decena' (9 Dec) gives season stats only (10 goals, 8 assists in 19), no calendar-2026 totals; still unconfirmed; 18:00: FCB 'numbers better than ever' (Apr 2026) and Goal/LiveScore piece give season stats only, no calendar-2026 totals; still unconfirmed",
+  "reason": "only a sidebar teaser seen; FCB article not found, Barca Blaugranes page needed permission; needs two sources; 17:00: FCB 'Fermín alcanza la decena' (9 Dec) gives season stats only (10 goals, 8 assists in 19), no calendar-2026 totals; still unconfirmed; 18:00: FCB 'numbers better than ever' (Apr 2026) and Goal/LiveScore piece give season stats only, no calendar-2026 totals; still unconfirmed; 19:00: Yahoo/Barca Blaugranes roundup again cites only the FCB card, no second source",
   "added_at": "2026-12-24T16:25+02:00"
+ },
+ {
+  "date": "2026-12-24",
+  "item": "Egyptian PL FT: Al Ittihad Alexandria v ZED (24 Dec) - match was 0-0 at HT after floodlight stoppage",
+  "kind": "result",
+  "reason": "still in progress at 19:00 run (second half); check FT in two sources at 20:00",
+  "added_at": "2026-12-24T19:25+02:00"
  }
 ]
