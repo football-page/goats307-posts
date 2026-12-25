@@ -1,16 +1,16 @@
 [
  {
   "date": "2026-12-25",
-  "item": "UAE ADNOC Pro League R12 Al Jazeera v Al Dhafra (kick-off 15:50 Mecca) - full-time result",
+  "item": "Iraqi Stars League R18 Gas Al Shamal v Al Naft (kick-off 15:30 Mecca, Nowruz Stadium) - full-time result",
   "kind": "result",
-  "reason": "still in progress at the 16:00 run; verify FT score/scorers in two sources",
+  "reason": "17:00 run: only Shafaq News (+ hathalyoum republish) reports FT Al Naft 1-1 Gas Al Shamal (Hussam Jadallah 3', Rida Fadel 90+1'); need a second independent source",
   "added_at": "2026-12-25T16:10+02:00"
  },
  {
   "date": "2026-12-25",
-  "item": "Iraqi Stars League R18 Gas Al Shamal v Al Naft (kick-off 15:30 Mecca, Nowruz Stadium) - full-time result",
+  "item": "Jordanian Pro League R12 Al Ramtha v Al Wehdat (kick-off 17:00 Mecca) - full-time result",
   "kind": "result",
-  "reason": "still in progress at the 16:00 run (only an old Oct R11 result found); verify FT in two sources",
-  "added_at": "2026-12-25T16:10+02:00"
+  "reason": "17:00 run: live pages stale/unreadable (winwin HT 0-0 undated, Sofascore stale); verify FT in two sources",
+  "added_at": "2026-12-25T17:25+02:00"
  }
 ]
