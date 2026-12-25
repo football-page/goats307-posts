@@ -6438,5 +6438,17 @@
   "time": "2026-12-25T19:15+02:00",
   "description": "FT (from retry queue): Jordanian Pro League R12 Al Ramtha 2-2 Al Wehdat (25 Dec, King Abdullah II Stadium) - Wehdat: Firas Shalabiya 49', Mohammad Abu Hazim 55'; Ramtha: Ezzeddine Abu Aqoula 74', Hijazi Maher 82' - Roya News, Hala News, Al Balad News",
   "media_id": "18116103410222302"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "description": "FT (from retry queue): UAE ADNOC Pro League R12 Shabab Al Ahli 1-2 Al Wahda (25 Dec) - Wahda: Facundo (51'/52' disputed, minute omitted), Benteke 70' header; Shabab: Santos 81' pen; HT 0-0 - Al Bayan, Emarat Al Youm",
+  "media_id": "18669113143035197"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "reel",
+  "description": "Creative Reel (goal quiz #20): who scored this goal? - Wahbi Khazri, Tunisia 1-0 France, World Cup 2022 Group D, 30 Nov 2022",
+  "media_id": "18204453574389732"
  }
 ]

@@ -1,9 +1,9 @@
 [
  {
   "date": "2026-12-25",
-  "item": "UAE ADNOC Pro League R12 Shabab Al Ahli v Al Wahda (kick-off 18:35 Mecca) - full-time result",
-  "kind": "result",
-  "reason": "19:00 run: match still in progress; FotMob/Flashscore pages stale or empty, no confirmed live score",
-  "added_at": "2026-12-25T19:10+02:00"
+  "item": "Algerian Ligue 1 R11 Algiers derby USM Alger v MC Alger (kick-off 18:00 Algeria / 20:00 Mecca) - live score / full-time result",
+  "kind": "live",
+  "reason": "20:00 run: no live source with a current score reached (Al Jazeera live blog still pre-match copy, 365Scores no score, foot-africa failed, sportytrader live page needed permission)",
+  "added_at": "2026-12-25T20:25+02:00"
  }
 ]
