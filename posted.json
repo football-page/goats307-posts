@@ -6335,5 +6335,29 @@
   "file": "posts/2026-12-25/reel_roundup_2412.mp4",
   "description": "Nightly round-up reel (24 Dec results, made 25 Dec 00:10) published silently by Claude in 01:00 fallback (Razi did not post it): Raja 3-2 Wydad, Ceramica 2-2 Al Ahly, Al Ittihad 2-0 ZED, Petrojet 0-1 Modern Sport",
   "media_id": "18086445869749123"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "story",
+  "time": "2026-12-25T12:20+02:00",
+  "file": "posts/2026-12-25/story_algiers_derby_today.jpg",
+  "description": "Story-only kick-off card: Algerian Ligue 1 R11 Algiers derby USM Alger v MC Alger tonight, 20:00 Mecca, 5 July 1962 Stadium, Algerian Channel 6 (standings omitted: single source) - Cairo Mubasher, Youlyou, Headtopics",
+  "media_id": "18084832535774541"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "story",
+  "time": "2026-12-25T12:21+02:00",
+  "file": "posts/2026-12-25/story_iraq_r18_today.jpg",
+  "description": "Story-only fixtures: Iraqi Stars League R18 today (Mecca/Baghdad): 14:00 Al Shorta v Al Quwa Al Jawiya, 15:30 Gas Al Shamal v Al Naft, 16:30 Al Zawraa v Al Karma, 18:00 Al Minaa v Al Jolan - 964media, Arqam",
+  "media_id": "18129217111932646"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "time": "2026-12-25T12:22+02:00",
+  "file": "posts/2026-12-25/feed_shorta_jawiya_today.jpg",
+  "description": "Today's match card: Iraqi Stars League R18 Al Shorta v Al Quwa Al Jawiya, 14:00 Mecca/Baghdad, Al-Shaab International Stadium, Iraqi Sports channel (standings/H2H omitted: single source) - 365Scores, 964media, Cairo Mubasher",
+  "media_id": "18102629183447016"
  }
 ]
