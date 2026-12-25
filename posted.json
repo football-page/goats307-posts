@@ -6359,5 +6359,21 @@
   "file": "posts/2026-12-25/feed_shorta_jawiya_today.jpg",
   "description": "Today's match card: Iraqi Stars League R18 Al Shorta v Al Quwa Al Jawiya, 14:00 Mecca/Baghdad, Al-Shaab International Stadium, Iraqi Sports channel (standings/H2H omitted: single source) - 365Scores, 964media, Cairo Mubasher",
   "media_id": "18102629183447016"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "story",
+  "time": "2026-12-25T13:20+02:00",
+  "file": "posts/2026-12-25/story_zemraoui_2029.jpg",
+  "description": "Story-only news: Wydad officially extend Oussama Zemraoui contract to 2029 (club statement 20 Dec) - Hespress, YSScores",
+  "media_id": "18224372578347117"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "time": "2026-12-25T13:21+02:00",
+  "file": "posts/2026-12-25/feed_shabab_wahda_today.jpg",
+  "description": "Today's match card: UAE ADNOC Pro League R12 Shabab Al Ahli v Al Wahda, 18:35 Mecca / 19:35 UAE, Abu Dhabi Sports (stadium and table omitted: single source) - 365Scores, Cairo Mubasher",
+  "media_id": "18126215782966022"
  }
 ]
