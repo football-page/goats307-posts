@@ -6375,5 +6375,21 @@
   "file": "posts/2026-12-25/feed_shabab_wahda_today.jpg",
   "description": "Today's match card: UAE ADNOC Pro League R12 Shabab Al Ahli v Al Wahda, 18:35 Mecca / 19:35 UAE, Abu Dhabi Sports (stadium and table omitted: single source) - 365Scores, Cairo Mubasher",
   "media_id": "18126215782966022"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "story",
+  "time": "2026-12-25T14:15+02:00",
+  "file": "posts/2026-12-25/story_afternoon_arab_fixtures.jpg",
+  "description": "Story-only fixtures (Mecca): 15:50 Al Jazeera v Al Dhafra (UAE), 16:00 Bizertin v Sakiet Eddaier and Stade Tunisien v Chabab Al Omrane (Tunisia R12) - Arqam, Al Weeam, Ahram Gate",
+  "media_id": "18087066233764970"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "time": "2026-12-25T14:16+02:00",
+  "file": "posts/2026-12-25/feed_ramtha_wehdat_today.jpg",
+  "description": "Today's match card: Jordanian Pro League R12 Al Ramtha v Al Wehdat, 17:00 Mecca/Amman (venue, standings, channel omitted: single source) - 365Scores, Al Weeam",
+  "media_id": "18112759667320495"
  }
 ]
