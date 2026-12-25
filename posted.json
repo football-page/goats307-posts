@@ -6457,5 +6457,13 @@
   "time": "2026-12-25T21:35+02:00",
   "description": "FT (from retry queue): Algerian Ligue 1 R11 Algiers derby USM Alger 2-0 MC Alger (25 Dec, 5 July 1962 Stadium) - scorers/red card omitted (single source: Awras) - Awras, Flashscore",
   "media_id": "18173602654490530"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "file": "posts/2026-12-25/feed_kawkab_fath_ft.jpg",
+  "description": "FT: Moroccan Botola R12 Kawkab Marrakech 0-0 Fath Rabat (25 Dec, El Harti Stadium) - Kawkab provisionally top 21 pts, Fath 10th 14 pts - Hesport, Maroc24, Ahdath Alyoum",
+  "media_id": "18662574721007495",
+  "time": "2026-12-25T22:25+02:00"
  }
 ]
