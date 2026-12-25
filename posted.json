@@ -6391,5 +6391,21 @@
   "file": "posts/2026-12-25/feed_ramtha_wehdat_today.jpg",
   "description": "Today's match card: Jordanian Pro League R12 Al Ramtha v Al Wehdat, 17:00 Mecca/Amman (venue, standings, channel omitted: single source) - 365Scores, Al Weeam",
   "media_id": "18112759667320495"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "story",
+  "time": "2026-12-25T15:25+02:00",
+  "file": "posts/2026-12-25/story_algiers_derby_predict.jpg",
+  "description": "Story-only prediction card: who wins tonight's Algiers derby USM Alger v MC Alger (Algerian Ligue 1 R11, 20:00 Mecca) - no odds - Cairo Mubasher, Youlyou",
+  "media_id": "17960062293039040"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "time": "2026-12-25T15:26+02:00",
+  "file": "posts/2026-12-25/feed_shorta_jawiya_ft.jpg",
+  "description": "FT (from retry queue): Iraqi Stars League R18 Al Shorta 0-1 Al Quwa Al Jawiya (25 Dec) - sub Murad Mohammed 67'; HT 0-0; Jawiya 10th 23 pts, Shorta 8th 26 pts - Al-Mada, Shafaq News (+FilGoal score)",
+  "media_id": "18082569491453329"
  }
 ]
