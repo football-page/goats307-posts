@@ -6450,5 +6450,12 @@
   "type": "reel",
   "description": "Creative Reel (goal quiz #20): who scored this goal? - Wahbi Khazri, Tunisia 1-0 France, World Cup 2022 Group D, 30 Nov 2022",
   "media_id": "18204453574389732"
+ },
+ {
+  "date": "2026-12-25",
+  "type": "feed",
+  "time": "2026-12-25T21:35+02:00",
+  "description": "FT (from retry queue): Algerian Ligue 1 R11 Algiers derby USM Alger 2-0 MC Alger (25 Dec, 5 July 1962 Stadium) - scorers/red card omitted (single source: Awras) - Awras, Flashscore",
+  "media_id": "18173602654490530"
  }
 ]
