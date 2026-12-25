@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2026-12-25",
+  "item": "UAE ADNOC Pro League R12 Al Jazeera v Al Dhafra (kick-off 15:50 Mecca) - full-time result",
+  "kind": "result",
+  "reason": "still in progress at the 16:00 run; verify FT score/scorers in two sources",
+  "added_at": "2026-12-25T16:10+02:00"
+ },
+ {
+  "date": "2026-12-25",
+  "item": "Iraqi Stars League R18 Gas Al Shamal v Al Naft (kick-off 15:30 Mecca, Nowruz Stadium) - full-time result",
+  "kind": "result",
+  "reason": "still in progress at the 16:00 run (only an old Oct R11 result found); verify FT in two sources",
+  "added_at": "2026-12-25T16:10+02:00"
+ }
+]
