@@ -6640,5 +6640,17 @@
   "type": "story",
   "description": "Story-only FT: Scottish Premiership Kilmarnock 1-4 Rangers (Fernandez opener, minute omitted: 6' vs 7'; Rangers stay top) - MySportsTab, Brit Brief",
   "media_id": "18015096585007500"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "story",
+  "description": "Story-only FT (from retry queue): Scottish Premiership Celtic 1-1 Motherwell (Colby Donovan stoppage-time equaliser; Levitt opener omitted: single source) - Sky Sports, VAVEL",
+  "media_id": "18156508333568005"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "story",
+  "description": "Story-only FT (from retry queue): Botola Pro R12 Moghreb Tetouan 0-2 AS FAR (Anas Bach 7', 57'; FAR provisionally 2nd) - Hespress, Alyaoum24",
+  "media_id": "18118510949257319"
  }
 ]
