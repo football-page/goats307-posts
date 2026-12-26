@@ -6606,5 +6606,19 @@
   "file": "posts/2026-12-26/feed_everton_sunderland_ft.jpg",
   "description": "FT: PL Boxing Day Everton 0-2 Sunderland (Nilson Angulo 41', Noah Sadiki 70'); table positions omitted - ESPN, VAVEL",
   "media_id": "18125540039594994"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "2026-12-26T20:25+02:00",
+  "type": "feed",
+  "description": "FT: PL Boxing Day Fulham 0-4 Brighton (Hinshelwood 6' 50', Kostoulas, Ayari; Kostoulas/Ayari minutes omitted: sources differ/single); Brighton up to 2nd - Sky Sports, ESPN, AFP (Yahoo). Caption also mentions Fulham fans booing Arbeloa (Sky only - single source, flagged)",
+  "media_id": "18151613992575532"
+ },
+ {
+  "date": "2026-12-26",
+  "time": "2026-12-26T20:27+02:00",
+  "type": "reel",
+  "description": "Creative Reel (player stats): Zabiri vs Lamine Yamal LaLiga 2026-27 to 26.12.2026 - goals 13 v 12 (3rd/4th), Yamal 11 assists (LaLiga leader), 23 G+A; Raphinha 24, Mbappe 17 above - VAVEL, TopScorersFootball",
+  "media_id": "18000339245844877"
  }
 ]
