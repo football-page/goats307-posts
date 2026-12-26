@@ -1,16 +1,9 @@
 [
  {
   "date": "2026-12-26",
-  "item": "Botola Pro R12 Moghreb Tetouan v AS FAR (KO 21:00 Mecca) - live score / FT",
+  "item": "PL Newcastle v Man City (KO 23:00 Mecca) - live score / FT",
   "kind": "live",
-  "reason": "21:00 run: only korabia showed a score (0-1 FAR at HT, no scorer, no timestamp); all other pages were previews or older meetings; 22:00 run: FT 2-0 FAR (Anas Bach 7', 57') only in alyaoum24 (365scores match page still pre-match), no second post-match source yet",
-  "added_at": "2026-12-26T21:35+02:00"
- },
- {
-  "date": "2026-12-26",
-  "item": "Scottish Premiership Celtic v Motherwell FT (26 Dec)",
-  "kind": "result",
-  "reason": "22:00 run: sources conflict (VAVEL link box 1-1, Brit Brief says Celtic defeat); ESPN page pre-match",
-  "added_at": "2026-12-26T22:20+02:00"
+  "reason": "23:00 run: only 101greatgoals had live events (1-2 at 45': Haaland 17', Murphy 41', Doku 44'; updated 20:47 UTC, >10 min old); Sky/beIN/NBC pages pre-match or unavailable, NUFC page failed",
+  "added_at": "2026-12-26T23:15+02:00"
  }
 ]
