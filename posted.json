@@ -6652,5 +6652,21 @@
   "type": "story",
   "description": "Story-only FT (from retry queue): Botola Pro R12 Moghreb Tetouan 0-2 AS FAR (Anas Bach 7', 57'; FAR provisionally 2nd) - Hespress, Alyaoum24",
   "media_id": "18118510949257319"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "story",
+  "time": "2026-12-27T00:30+02:00",
+  "file": "posts/2026-12-27/story_nassr_wasl_today.jpg",
+  "description": "Story-only kick-off card: ACL Elite league stage (rearranged MD3) Al Nassr v Al Wasl today 27 Dec, 19:00 Mecca, Al Awwal Park Riyadh (TV omitted) - 101GreatGoals, AfricaSoccer",
+  "media_id": "18119096501162924"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "feed",
+  "time": "2026-12-27T00:31+02:00",
+  "file": "posts/2026-12-27/feed_newcastle_city_ft.jpg",
+  "description": "FT (from retry queue): PL Boxing Day 26 Dec Newcastle 1-2 Man City (Haaland 17', Jacob Murphy 41', Doku 44' assisted by Haaland) - 101GreatGoals, Dongqiudi, FotMob",
+  "media_id": "18090377750565330"
  }
 ]
