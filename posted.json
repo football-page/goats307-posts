@@ -6590,5 +6590,21 @@
   "description": "Story-only prediction card: Riyadh derby Al Nassr v Al Hilal opens 2027, Fri 1 Jan 2027, Roshn League R17, Al Awwal Park, leader v runner-up - who wins? (kick-off time and points omitted: sources disagree / single source) - Kooora, Cairo Mubasher (Hihi2 agrees)",
   "media_id": "18132293303490791",
   "time": "2026-12-26T18:12+02:00"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "story",
+  "time": "2026-12-26T19:20+02:00",
+  "file": "posts/2026-12-26/story_spurs_bournemouth_ft.jpg",
+  "description": "Story-only FT: PL Boxing Day Tottenham 1-0 Bournemouth (Maddison goal; minute omitted: single source) - Football Insider, Evening Standard/AOL (Brit Brief agrees)",
+  "media_id": "18002870115022724"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "feed",
+  "time": "2026-12-26T19:21+02:00",
+  "file": "posts/2026-12-26/feed_everton_sunderland_ft.jpg",
+  "description": "FT: PL Boxing Day Everton 0-2 Sunderland (Nilson Angulo 41', Noah Sadiki 70'); table positions omitted - ESPN, VAVEL",
+  "media_id": "18125540039594994"
  }
 ]
