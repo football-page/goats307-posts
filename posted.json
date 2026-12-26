@@ -6495,5 +6495,21 @@
   "file": "posts/2026-12-26/quiz20_answer_story.jpg",
   "description": "Story-only quiz answer (quiz #20): scorer Wahbi Khazri - World Cup 2022 Group D, 30 Nov 2022, Education City Stadium, Tunisia 1-0 France - Al Jazeera, Sky Sports",
   "media_id": "18417874924092878"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "story",
+  "time": "2026-12-26T12:20+02:00",
+  "file": "posts/2026-12-26/story_pl_boxing_day_fixtures.jpg",
+  "description": "Story-only fixtures: PL Boxing Day 26 Dec (Mecca): 15:30 Villa v Leeds; 18:00 Everton v Sunderland, Fulham v Brighton, Ipswich v Brentford, Spurs v Bournemouth; 20:30 Hull v Liverpool; 23:00 Newcastle v Man City - PinkNews, Khel Now (Sport News Africa, Stadium Rant agree)",
+  "media_id": "18163261291542943"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "feed",
+  "time": "2026-12-26T12:21+02:00",
+  "file": "posts/2026-12-26/feed_hull_liverpool_today.jpg",
+  "description": "Today's match card: PL Boxing Day Hull City v Liverpool, 20:30 Mecca (17:30 UK), MKM Stadium (TV omitted) - PinkNews, Sport News Africa",
+  "media_id": "18145256245558061"
  }
 ]
