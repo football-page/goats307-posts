@@ -6511,5 +6511,21 @@
   "file": "posts/2026-12-26/feed_hull_liverpool_today.jpg",
   "description": "Today's match card: PL Boxing Day Hull City v Liverpool, 20:30 Mecca (17:30 UK), MKM Stadium (TV omitted) - PinkNews, Sport News Africa",
   "media_id": "18145256245558061"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "story",
+  "time": "2026-12-26T13:20+02:00",
+  "file": "posts/2026-12-26/story_botola_r12_tonight.jpg",
+  "description": "Story-only fixtures: Botola Pro tonight 26 Dec (Mecca): 19:00 Ittihad Tawarga v Renaissance Zemamra, 21:00 Moghreb Tetouan v AS FAR, 23:00 CODM Meknes v MAS Fes, Arryadia - Goal AR, Ahram Gate",
+  "media_id": "18093897077294424"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "feed",
+  "time": "2026-12-26T13:21+02:00",
+  "file": "posts/2026-12-26/feed_villa_leeds_today.jpg",
+  "description": "Today's match card: PL Boxing Day Aston Villa v Leeds, 15:30 Mecca (12:30 UK), Villa Park; Leeds 5th, Villa 7th two points behind; Joao Gomes suspended (red v Chelsea) - Leeds United site, Sports Mole",
+  "media_id": "17894293749475855"
  }
 ]
