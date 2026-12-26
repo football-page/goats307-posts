@@ -6567,5 +6567,21 @@
   "media_id": "18108354632655402",
   "time": "2026-12-26T16:33+02:00",
   "file": "posts/2026-12-26/feed_villa_leeds_ft.jpg"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "story",
+  "time": "2026-12-26T17:20+02:00",
+  "file": "posts/2026-12-26/story_espanyol_barca_derby.jpg",
+  "description": "Story-only prediction card: Catalan derby Espanyol v Barcelona opens 2027, Sat 2 Jan 2027, LaLiga MD18 - who wins? (kick-off time/venue omitted: time zone unclear) - LaLiga, ESPN",
+  "media_id": "17999147625116751"
+ },
+ {
+  "date": "2026-12-26",
+  "type": "feed",
+  "time": "2026-12-26T17:21+02:00",
+  "file": "posts/2026-12-26/feed_ronaldo_out_wasl.jpg",
+  "description": "Injury news: Ronaldo will miss Al Nassr v Al Wasl (ACL Elite, Sun 27 Dec, Al Awwal Park) after injury in Saudi Super Cup final; club gave no injury type or duration (muscle/kick-off omitted: single source) - Okaz, Al Khaleej",
+  "media_id": "18111137690374569"
  }
 ]
