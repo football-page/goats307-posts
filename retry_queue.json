@@ -1,3 +1,9 @@
 [
-  {"date": "2026-12-27", "item": "Egyptian PL round 13 Pyramids v Zamalek (live/FT): afreeque (8') and Almasdar24 (HT) agree Pyramids 1-0, Nasser Maher 6' pen; Zamalek missed pen 41' (Almasdar24 only)", "kind": "live", "reason": "No source updated within ~10 min; LiveScore page conflicts (shows a 60' pen 0-1 FT, likely stale/other match); second-half score unconfirmed", "added_at": "2026-12-27T21:25+02:00"}
+ {
+  "date": "2026-12-27",
+  "item": "Egyptian PL round 13 Pyramids v Zamalek (live/FT): afreeque (8') and Almasdar24 (HT) agree Pyramids 1-0, Nasser Maher 6' pen; Zamalek missed pen 41' (Almasdar24 only)",
+  "kind": "live",
+  "reason": "22:00 re-check: Youm7 live blog says FT Pyramids 1-0 (Nasser Maher 6' pen; Dabbagh missed pen 41'; two Zamalek goals ruled offside). No second source with FT yet (Almashhad 38', Jadwal 32', Egypttelegraph HT, Flashscore og:title 1-0 without status)",
+  "added_at": "2026-12-27T22:20+02:00"
+ }
 ]
