@@ -6776,5 +6776,21 @@
   "type": "feed",
   "description": "FT (from retry queue): ACL Elite 27 Dec Al Nassr 1-2 Al Wasl (Serginho 18', Taremi 66' for Al Wasl; Mohammed Marran 90+ for Al Nassr); red card omitted (single source) - Dongqiudi, Akhbrna (Almashhad confirms first two goals)",
   "media_id": "18387456844243982"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "story",
+  "time": "2026-12-27T21:27+02:00",
+  "file": "posts/2026-12-27/story_seriea_table_2026.jpg",
+  "description": "Story-only table snapshot: Serie A after MD16 (last round of 2026) - Lazio 42 (5 clear of Inter 37), Milan 35, Roma 33, Como 33, Juventus 27 (unbeaten claim omitted: single source) - AFP via theScore/Ahram, Sport.ua",
+  "media_id": "18133071827296403"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "feed",
+  "time": "2026-12-27T21:28+02:00",
+  "file": "posts/2026-12-27/feed_manutd_forest_ft.jpg",
+  "description": "FT: PL MD17 27 Dec Man Utd 2-0 Nottingham Forest (Tielemans 47', Rashford 51' assisted by Bruno Fernandes); Utd 14 pts, out of relegation zone for now (Tielemans assist omitted: sources conflict) - Sky Sports, beIN SPORTS, Khel Now",
+  "media_id": "18145755085628512"
  }
 ]
