@@ -3,7 +3,14 @@
   "date": "2026-12-27",
   "item": "Scottish Premiership Edinburgh derby Hearts v Hibernian (Tynecastle, 12:00 UK) final score - possible Story-only result",
   "kind": "result",
-  "reason": "Sky Sports live page (13:56 UK) showed Hearts 1-0 (Altena 68') still live; a Hibs Observer headline says 2-1 but the page refuses fetching; no second readable post-match source",
+  "reason": "Sky Sports live page (13:56 UK) showed Hearts 1-0 (Altena 68') still live; a Hibs Observer headline says 2-1 but the page refuses fetching; no second readable post-match source; 18:00 run: searches still return only older derbies (2025 Sky/ESPN pages), still unconfirmed",
   "added_at": "2026-12-27T17:20+02:00"
+ },
+ {
+  "date": "2026-12-27",
+  "item": "ACL Elite Al Nassr v Al Wasl (19:00 Mecca) live score Story / full-time result",
+  "kind": "live",
+  "reason": "18:00 run: kick-off just happened; only Sofascore (0-0, ~3', undated) readable; ESPN empty, FanCode no score, foot-africa refused",
+  "added_at": "2026-12-27T18:15+02:00"
  }
 ]
