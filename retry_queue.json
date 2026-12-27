@@ -1,1 +1,9 @@
-[]
+[
+ {
+  "date": "2026-12-27",
+  "item": "Scottish Premiership Edinburgh derby Hearts v Hibernian (Tynecastle, 12:00 UK) final score - possible Story-only result",
+  "kind": "result",
+  "reason": "Sky Sports live page (13:56 UK) showed Hearts 1-0 (Altena 68') still live; a Hibs Observer headline says 2-1 but the page refuses fetching; no second readable post-match source",
+  "added_at": "2026-12-27T17:20+02:00"
+ }
+]
