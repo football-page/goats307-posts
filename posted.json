@@ -6814,5 +6814,13 @@
   "description": "Match reel FT: PL MD17 27 Dec Crystal Palace 1-1 Arsenal (Havertz 71', Disasi 80' header from free-kick); Arsenal top, 4 pts ahead of Man City; Odegaard assist omitted (single source) - CPFC official, Sweden Herald (TT), Jadwal",
   "media_id": "18163631905515609",
   "time": "2026-12-27T23:21+02:00"
+ },
+ {
+  "date": "2026-12-28",
+  "type": "reel",
+  "time": "2026-12-28T01:05+02:00",
+  "file": "posts/2026-12-28/reel_roundup_2712.mp4",
+  "description": "Nightly round-up reel (27 Dec results: Palace 1-1 Arsenal, Al Nassr 1-2 Al Wasl, Coventry 1-3 Chelsea, Pyramids 1-0 Zamalek, Man Utd 2-0 Forest) - Part D fallback, published by Claude without sound (Razi did not post it)",
+  "media_id": "18385488583209481"
  }
 ]
