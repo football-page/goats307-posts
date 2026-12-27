@@ -6676,5 +6676,29 @@
   "file": "posts/2026-12-27/reel_roundup_2612.mp4",
   "description": "Nightly round-up reel (Part D fallback, published silently by Claude): PL Boxing Day - Newcastle 1-2 Man City, Fulham 0-4 Brighton, Hull 1-1 Liverpool, Villa 2-0 Leeds, Everton 0-2 Sunderland",
   "media_id": "18112321643196638"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "story",
+  "time": "2026-12-27T12:20+02:00",
+  "file": "posts/2026-12-27/story_pl_27dec_fixtures.jpg",
+  "description": "Story-only fixtures: PL MD17 Sun 27 Dec (Mecca): 17:00 Coventry v Chelsea, 19:30 Man Utd v Forest, 22:00 Crystal Palace v Arsenal (leaders) - 101GreatGoals, SI",
+  "media_id": "17874331803659900"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "story",
+  "time": "2026-12-27T12:21+02:00",
+  "file": "posts/2026-12-27/story_nassr_wasl_predict.jpg",
+  "description": "Story-only prediction card: ACL Elite Al Nassr v Al Wasl tonight 19:00 Mecca - who will win? Al Nassr won 3 of last 4 meetings (Ronaldo not mentioned) - Khel Now, 101GreatGoals",
+  "media_id": "18144570832779384"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "feed",
+  "time": "2026-12-27T12:22+02:00",
+  "file": "posts/2026-12-27/feed_palace_arsenal_today.jpg",
+  "description": "Today's match card: PL MD17 Crystal Palace v Arsenal, 22:00 Mecca, Selhurst Park; Arsenal leaders (gap omitted, pre-Boxing Day figure); Saka and Mateta out injured (TV omitted) - Sports Mole, Khel Now",
+  "media_id": "18004832613045683"
  }
 ]
