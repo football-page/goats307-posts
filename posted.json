@@ -6708,5 +6708,21 @@
   "file": "posts/2026-12-27/story_pyramids_zamalek_today.jpg",
   "description": "Story-only kick-off card: Egyptian PL Pyramids v Zamalek tonight 27 Dec, 21:00 Mecca (20:00 Cairo); leaders Pyramids 34 v 3rd Zamalek 26 (stadium/TV/absences omitted: single source) - Masrawy, btolat (table also Youm7/Alweeam)",
   "media_id": "18124229246467644"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "story",
+  "time": "2026-12-27T14:15+02:00",
+  "file": "posts/2026-12-27/story_botola_27dec_fixtures.jpg",
+  "description": "Story-only fixtures (from retry queue): Botola Pro tonight 27 Dec - Amal Tiznit v Raja, Wydad v Hassania Agadir, Difaa El Jadida v RS Berkane (Widad Temara v Ittihad Tanger also listed; kick-off times omitted: second source time zone unstated) - btolat, LiveScores",
+  "media_id": "18168363742444206"
+ },
+ {
+  "date": "2026-12-27",
+  "type": "feed",
+  "time": "2026-12-27T14:16+02:00",
+  "file": "posts/2026-12-27/feed_inzaghi_surgery.jpg",
+  "description": "Official news: Al Hilal coach Simone Inzaghi had emergency surgery (type omitted: club did not disclose; appendix only in media reports); awaiting tests to set return to Riyadh; assistant Massimiliano Farris leads training; Hilal top by 3 pts over Al Nassr before Friday derby - Al Jazeera, Sky News Arabia (club statement)",
+  "media_id": "18467887114192210"
  }
 ]
