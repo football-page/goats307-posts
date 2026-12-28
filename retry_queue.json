@@ -3,21 +3,7 @@
   "date": "2026-12-28",
   "item": "Kevin De Bruyne Napoli -> PSV transfer (deal to 2028, ~EUR 7m reported)",
   "kind": "news",
-  "reason": "Not officially announced by PSV or Napoli yet; fee differs between reports (EUR 5m vs 7m); 15:00 re-check: still no official club announcement (ESPN, Goal report pending deal); 16:00 re-check: still no official PSV/Napoli announcement (latest: News Minimalist 21 Dec 'announcement expected'); 17:00 re-check: still no official PSV/Napoli announcement; 18:00 re-check: still no official PSV/Napoli announcement; 19:00 re-check: still no official PSV/Napoli announcement; 20:00 re-check: still no official PSV/Napoli announcement (only 'move edges closer' reports); 21:00 re-check: still no official PSV/Napoli announcement",
+  "reason": "Not officially announced by PSV or Napoli yet; fee differs between reports (EUR 5m vs 7m); 15:00 re-check: still no official club announcement (ESPN, Goal report pending deal); 16:00 re-check: still no official PSV/Napoli announcement (latest: News Minimalist 21 Dec 'announcement expected'); 17:00 re-check: still no official PSV/Napoli announcement; 18:00 re-check: still no official PSV/Napoli announcement; 19:00 re-check: still no official PSV/Napoli announcement; 20:00 re-check: still no official PSV/Napoli announcement (only 'move edges closer' reports); 21:00 re-check: still no official PSV/Napoli announcement; 22:00 re-check: still no official PSV/Napoli announcement",
   "added_at": "2026-12-28T13:20+02:00"
- },
- {
-  "date": "2026-12-28",
-  "item": "Story-only results: Egyptian PL R13 El Gouna 0-1 Ghazl El Mahalla (Ahmed Otman 37'), Al Mokawloon 1-0 Abu Qir Fertilizers (Ahmed Magdy Kahraba 78', Abu Qir red card 48')",
-  "kind": "result",
-  "reason": "Full-time score only in Yallakora so far; Maspero (HT, Otman 37') and Koraplus (in-progress 1-0, Kahraba 78') confirm goals but not the final whistle; youm7 section needed a web permission (skipped); 20:00 re-check: Goal/WinWin pages found only older meetings (2025), foot-africa failed - still single-source FT; 21:00 re-check: no second full-time source found",
-  "added_at": "2026-12-28T19:15+02:00"
- },
- {
-  "date": "2026-12-28",
-  "item": "Egyptian PL R13 Al Ahly v Al Ittihad Alexandria (HT 1-0, Zizo penalty 45+2)",
-  "kind": "live",
-  "reason": "21:00 run: HT 1-0 confirmed by Ahram, Youm7, Vetogate, Cairo24 (~20:55) but no source updated in the last 10 min for the second half; penalty minute differs (45/46/47). Re-check as full-time result next run.",
-  "added_at": "2026-12-28T21:10+02:00"
  }
 ]
