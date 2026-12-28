@@ -3,7 +3,14 @@
   "date": "2026-12-28",
   "item": "Kevin De Bruyne Napoli -> PSV transfer (deal to 2028, ~EUR 7m reported)",
   "kind": "news",
-  "reason": "Not officially announced by PSV or Napoli yet; fee differs between reports (EUR 5m vs 7m); 15:00 re-check: still no official club announcement (ESPN, Goal report pending deal); 16:00 re-check: still no official PSV/Napoli announcement (latest: News Minimalist 21 Dec 'announcement expected'); 17:00 re-check: still no official PSV/Napoli announcement; 18:00 re-check: still no official PSV/Napoli announcement",
+  "reason": "Not officially announced by PSV or Napoli yet; fee differs between reports (EUR 5m vs 7m); 15:00 re-check: still no official club announcement (ESPN, Goal report pending deal); 16:00 re-check: still no official PSV/Napoli announcement (latest: News Minimalist 21 Dec 'announcement expected'); 17:00 re-check: still no official PSV/Napoli announcement; 18:00 re-check: still no official PSV/Napoli announcement; 19:00 re-check: still no official PSV/Napoli announcement",
   "added_at": "2026-12-28T13:20+02:00"
+ },
+ {
+  "date": "2026-12-28",
+  "item": "Story-only results: Egyptian PL R13 El Gouna 0-1 Ghazl El Mahalla (Ahmed Otman 37'), Al Mokawloon 1-0 Abu Qir Fertilizers (Ahmed Magdy Kahraba 78', Abu Qir red card 48')",
+  "kind": "result",
+  "reason": "Full-time score only in Yallakora so far; Maspero (HT, Otman 37') and Koraplus (in-progress 1-0, Kahraba 78') confirm goals but not the final whistle; youm7 section needed a web permission (skipped)",
+  "added_at": "2026-12-28T19:15+02:00"
  }
 ]
