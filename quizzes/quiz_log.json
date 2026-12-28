@@ -226,7 +226,8 @@
   "goal": "Gareth Bale 64th-minute overhead kick from Marcelo's chipped cross, about two minutes after coming on for Isco; UEFA Champions League final, 26 May 2018, NSC Olimpiyskiy, Kyiv; Real Madrid 3-1 Liverpool (Benzema 51', Mane 55', Bale 64', 83')",
   "answer": "غاريث بيل",
   "answer_sources": "ESPN report 510387 (26 May 2018, NSC Olimpiyskiy Kiev, 3-1, Bale 64' and 83', Benzema 51', Mane 55'), FourFourTwo (Kiev, 3-1, Marcelo's chipped cross, 122 seconds after replacing Isco), Sky Sports (Marcelo cross, moments after coming on)",
-  "status": "published",
-  "media_id": "18104746070430219"
+  "status": "answered",
+  "media_id": "18104746070430219",
+  "answer_story_media_id": "18107661401530722"
  }
 ]
