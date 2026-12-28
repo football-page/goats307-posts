@@ -6877,5 +6877,19 @@
   "description": "Story-only fixtures: PL Tue 29 Dec (Mecca): 22:30 Tottenham v Brighton, 22:30 Hull v Leeds, 23:15 Everton v Man City - Sports Illustrated, Football Web Pages",
   "media_id": "17913637107330012",
   "time": "2026-12-28T15:20+02:00"
+ },
+ {
+  "date": "2026-12-28",
+  "type": "story",
+  "time": "2026-12-28T16:20+02:00",
+  "description": "Story-only PL table after MD17: 1 Arsenal 38, 2 Man City 34, 3 Brighton 33, 4 Liverpool 30; Man Utd 14 out of bottom three - Nacionale, News.am Sport (consistent with logged MD17 results)",
+  "media_id": "18185493553431560"
+ },
+ {
+  "date": "2026-12-28",
+  "type": "feed",
+  "time": "2026-12-28T16:21+02:00",
+  "description": "Stat card: Ronaldo 35 goals in calendar 2026 so far (32 Al Nassr, 3 Portugal at World Cup); career 992, 8 short of 1,000 - Bolavip/World Soccer Talk (30 by 24 Nov) + goals 988-992 (Sky News Arabia, Asharq), cr7counter 35",
+  "media_id": "18215445793371178"
  }
 ]
