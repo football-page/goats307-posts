@@ -13,19 +13,59 @@
   "father": "أبو سامي, the father. Grey hair, moustache, brown shirt. Strict, works hard, thinks football is a waste of time, but loves his son. (CAST['father'])",
   "coach": "المدرّب أبو خليل (old coach), introduced in episode 2. Bald with white side hair, white moustache, dark tracksuit. Former player whose career ended through injury. (CAST['coach'])"
  },
- "places": ["alley (sunset, chalk goal on the wall)", "home (night, lamp)", "night_wall (brick wall under a street lamp)"],
- "places_to_add": ["old dirt pitch at dawn (training with Abu Khalil)", "municipal stadium (trial day)", "club stadium at night"],
+ "places": [
+  "alley (sunset, chalk goal on the wall)",
+  "home (night, lamp)",
+  "night_wall (brick wall under a street lamp)"
+ ],
+ "places_to_add": [
+  "old dirt pitch at dawn (training with Abu Khalil)",
+  "municipal stadium (trial day)",
+  "club stadium at night"
+ ],
  "episodes": [
-  {"n": 1, "name": "البداية", "status": "made", "video": "posts/anime/ep01_albidaya.mp4", "code": "anime/ep01/",
-   "summary": "Sami plays daily in the alley and dreams of the big stadium. His shot breaks a neighbour's window; his father tells him football won't feed him and to forget the dream. Sad night in the rain. On a wall he finds a poster: player trials for 'نادي المدينة', ages 16-19, Friday at the municipal stadium. 'هذه فرصتي!' Cliffhanger: next episode 'المدرّب العجوز'."}
+  {
+   "n": 1,
+   "name": "البداية",
+   "status": "published",
+   "video": "posts/anime/ep01_albidaya.mp4",
+   "code": "anime/ep01/",
+   "summary": "Sami plays daily in the alley and dreams of the big stadium. His shot breaks a neighbour's window; his father tells him football won't feed him and to forget the dream. Sad night in the rain. On a wall he finds a poster: player trials for 'نادي المدينة', ages 16-19, Friday at the municipal stadium. 'هذه فرصتي!' Cliffhanger: next episode 'المدرّب العجوز'.",
+   "media_id": "17920812996473685",
+   "published_date": "2026-12-28"
+  }
  ],
  "plan": [
-  {"n": 2, "name": "المدرّب العجوز", "idea": "Sami trains alone at dawn on an old dirt pitch and keeps failing at shooting. An old man watching (Abu Khalil) laughs, then shows him one perfect shot. He agrees to train Sami until Friday on one condition: never give up. Cliffhanger: the training is harder than Sami imagined."},
-  {"n": 3, "name": "التدريب", "idea": "Training montage: running at sunrise, sand bags, cones, juggling counter climbing. Sami secretly trains after school; his father almost catches him. Abu Khalil reveals the scar on his knee. Cliffhanger: the father finds Sami's football boots hidden under the bed."},
-  {"n": 4, "name": "السر", "idea": "Father confronts Sami. Sami tells him about the trial. Father refuses and leaves. At night the father looks at an old photo of himself in a football shirt: he also had a dream once. Cliffhanger: Friday morning, the father's chair is empty."},
-  {"n": 5, "name": "يوم التجربة", "idea": "Municipal stadium, 100 boys, nervous Sami. First drill goes badly; a rival boy (new character: tall, confident, red headband) mocks him. Abu Khalil in the stands shouts his advice. Cliffhanger: the scout calls Sami's number for the final match."},
-  {"n": 6, "name": "الدقيقة الأخيرة", "idea": "Trial match, 0-0, last minute. Close-up, heartbeat, Sami remembers everyone's words. He scores with the shot Abu Khalil taught him. In the stands: his father has come. Cliffhanger: the scout walks towards Sami with a paper."},
-  {"n": 7, "name": "القرار", "idea": "The scout offers Sami a place in the youth team, but training is in another city. Father and son finally talk. Season 1 finale: father gives his blessing; Sami leaves on the bus with the orange plastic ball. 'نهاية الموسم الأول' + question: do you want season 2?"}
+  {
+   "n": 2,
+   "name": "المدرّب العجوز",
+   "idea": "Sami trains alone at dawn on an old dirt pitch and keeps failing at shooting. An old man watching (Abu Khalil) laughs, then shows him one perfect shot. He agrees to train Sami until Friday on one condition: never give up. Cliffhanger: the training is harder than Sami imagined."
+  },
+  {
+   "n": 3,
+   "name": "التدريب",
+   "idea": "Training montage: running at sunrise, sand bags, cones, juggling counter climbing. Sami secretly trains after school; his father almost catches him. Abu Khalil reveals the scar on his knee. Cliffhanger: the father finds Sami's football boots hidden under the bed."
+  },
+  {
+   "n": 4,
+   "name": "السر",
+   "idea": "Father confronts Sami. Sami tells him about the trial. Father refuses and leaves. At night the father looks at an old photo of himself in a football shirt: he also had a dream once. Cliffhanger: Friday morning, the father's chair is empty."
+  },
+  {
+   "n": 5,
+   "name": "يوم التجربة",
+   "idea": "Municipal stadium, 100 boys, nervous Sami. First drill goes badly; a rival boy (new character: tall, confident, red headband) mocks him. Abu Khalil in the stands shouts his advice. Cliffhanger: the scout calls Sami's number for the final match."
+  },
+  {
+   "n": 6,
+   "name": "الدقيقة الأخيرة",
+   "idea": "Trial match, 0-0, last minute. Close-up, heartbeat, Sami remembers everyone's words. He scores with the shot Abu Khalil taught him. In the stands: his father has come. Cliffhanger: the scout walks towards Sami with a paper."
+  },
+  {
+   "n": 7,
+   "name": "القرار",
+   "idea": "The scout offers Sami a place in the youth team, but training is in another city. Father and son finally talk. Season 1 finale: father gives his blessing; Sami leaves on the bus with the orange plastic ball. 'نهاية الموسم الأول' + question: do you want season 2?"
+  }
  ],
  "rules": [
   "Keep the cast, looks and names consistent; add a new character to anime_lib.CAST only when the plan calls for it, and log it here.",
