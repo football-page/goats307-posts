@@ -7050,5 +7050,17 @@
   "type": "story",
   "description": "Story-only prediction card: who wins Fulham v Arsenal (PL, Wed 30 Dec 22:30 Mecca, Craven Cottage); leader Arsenal 38 pts - no odds - Sky Sports, Sport News Africa",
   "media_id": "18134044330903534"
+ },
+ {
+  "date": "2026-12-29",
+  "type": "story",
+  "description": "Story-only table snapshot: Roshn Saudi League before R17 - 1 Al Hilal 43 pts (16 games), 2 Al Nassr 40 (16); R17 opens with Riyadh derby Fri 1 Jan - The Saudi Times, House of Saud",
+  "media_id": "18127711930978702"
+ },
+ {
+  "date": "2026-12-29",
+  "type": "feed",
+  "description": "Official transfer: Villarreal sign French-Algerian winger Ilyes Hamache (23) from SC Cambuur, contract to 30 June 2032; 7 goals in 16 Eredivisie games this season - Dorsal16, FutbolFantasy (Wikipedia for stats)",
+  "media_id": "18184856512447899"
  }
 ]
