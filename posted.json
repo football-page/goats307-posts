@@ -6993,5 +6993,21 @@
   "description": "Nightly round-up reel (made 00:00 run 29 Dec) for Mon 28 Dec Egyptian PL: Al Ahly 3-0 Al Ittihad, El Gouna 0-1 Ghazl El Mahalla, Arab Contractors 1-0 Abu Qir, Al Qanah 0-0 Petrojet - published silent by Claude at 01:00 fallback (Razi had not posted it)",
   "media_id": "18398850130230219",
   "time": "2026-12-29T01:05+02:00"
+ },
+ {
+  "date": "2026-12-29",
+  "type": "story",
+  "time": "2026-12-29T12:20+02:00",
+  "file": "posts/2026-12-29/story_porto_nacional_ft.jpg",
+  "description": "Story-only FT (from retry queue): Liga Portugal MD16 28 Dec FC Porto 3-1 Nacional (Samu 12', Borja Sainz 33', Bednarek 49'; Njoya 20' for Nacional); points/lead omitted (sources inconsistent) - ESPN, Gulf News",
+  "media_id": "17971544709078773"
+ },
+ {
+  "date": "2026-12-29",
+  "type": "feed",
+  "time": "2026-12-29T12:20+02:00",
+  "file": "posts/2026-12-29/feed_everton_city_today.jpg",
+  "description": "Today's match card: PL MD18 Everton v Man City, 23:15 Mecca (20:15 GMT), Hill Dickinson Stadium; City 2nd, 4 pts behind Arsenal; Everton 3 straight league defeats; Grealish ineligible v parent club; last meeting 3-3 May 2026 (TV omitted) - Man City official, Sports Mole, Daily Star (AFP), AfricaSoccer",
+  "media_id": "18131788042911537"
  }
 ]
