@@ -7192,5 +7192,17 @@
   "type": "story",
   "description": "Story-only prediction card: who wins the Riyadh derby Al Nassr v Al Hilal (Roshn Saudi League R17, last round of first half, Fri 1 Jan 2027, Al-Awwal Park; kick-off omitted - Sofascore 16:30 UTC vs 365Scores 13:00 UTC disagree) - Sofascore, 365Scores, Alkhaleej",
   "media_id": "17921839011493124"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "story",
+  "description": "Story-only Iraq Stars League R19: tonight 19:00 Baghdad Al Quwa Al Jawiya v Al Jolan, Nawroz v Erbil; yesterday Al Talaba 1-1 Al Mosul (Talaba GK sent off <30s) - Kalima, Almada",
+  "media_id": "18123469838466604"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "story",
+  "description": "Story-only fixtures: PL tonight 30 Dec (Mecca): Fulham v Arsenal 22:30, Aston Villa v Liverpool 23:15, Ipswich v Chelsea 23:15 - Football Web Pages, LiveScore",
+  "media_id": "17937288204166066"
  }
 ]
