@@ -151,12 +151,49 @@ def _night_wall():
     return add_light(img, lamp.filter(ImageFilter.GaussianBlur(140)))
 
 
+def _dirt_pitch():
+    """Old dirt pitch at dawn (episode 2+): rusty goal on the right, houses far away."""
+    img = vgrad((120, 150, 210), (255, 175, 120))  # dawn sky
+    d = ImageDraw.Draw(img)
+    sun = Image.new("RGB", (W, H))
+    ImageDraw.Draw(sun).ellipse([250, 900, 830, 1480], fill=(120, 80, 30))
+    img = add_light(img, sun.filter(ImageFilter.GaussianBlur(120)))
+    d = ImageDraw.Draw(img)
+    d.ellipse([450, 1080, 630, 1260], fill=(255, 230, 160))  # rising sun
+    rnd = random.Random(5)
+    x = -30
+    while x < W:  # far houses
+        w = rnd.randrange(90, 170)
+        top = rnd.randrange(1060, 1180)
+        d.rectangle([x, top, x + w, 1300], fill=(110, 90, 120))
+        if rnd.random() < .5:
+            d.rectangle([x + w // 3, top + 30, x + w // 3 + 26, top + 60], fill=(255, 210, 120))
+        x += w + 6
+    d.rectangle([0, 1300, W, H], fill=(170, 120, 80))  # dirt
+    for _ in range(140):
+        px, py = rnd.randrange(W), rnd.randrange(1310, H)
+        d.ellipse([px - 4, py - 2, px + 4, py + 2], fill=(145, 100, 65))
+    for _ in range(25):  # dry grass tufts
+        px, py = rnd.randrange(W), rnd.randrange(1320, H)
+        for k in range(4):
+            d.line([(px, py), (px - 12 + k * 8, py - 22)], fill=(120, 140, 70), width=3)
+    d.line([(0, 1520), (W, 1440)], fill=(225, 210, 190), width=6)  # faded chalk line
+    # rusty goal (posts x 640..1010, bar y 1150, ground 1480)
+    for gx in range(660, 1000, 34):
+        d.line([(gx, 1160), (gx + 20, 1470)], fill=(200, 200, 200), width=2)
+    for gy in range(1180, 1470, 34):
+        d.line([(650, gy), (1000, gy)], fill=(200, 200, 200), width=2)
+    d.line([(640, 1480), (640, 1150), (1010, 1150), (1010, 1480)], fill=(150, 80, 50), width=16)
+    d.line([(640, 1150), (1010, 1150)], fill=(190, 110, 70), width=6)
+    return img
+
+
 PLACES = {}
 
 
 def place(name):
     if name not in PLACES:
-        PLACES[name] = {"alley": _alley, "home": _home, "night_wall": _night_wall}[name]()
+        PLACES[name] = {"alley": _alley, "home": _home, "night_wall": _night_wall, "dirt_pitch": _dirt_pitch}[name]()
     return PLACES[name].copy()
 
 
