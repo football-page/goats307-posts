@@ -16,10 +16,10 @@
  "places": [
   "alley (sunset, chalk goal on the wall)",
   "home (night, lamp)",
-  "night_wall (brick wall under a street lamp)"
+  "night_wall (brick wall under a street lamp)",
+  "dirt_pitch (old dirt pitch at dawn, rusty goal on the right; added ep02)"
  ],
  "places_to_add": [
-  "old dirt pitch at dawn (training with Abu Khalil)",
   "municipal stadium (trial day)",
   "club stadium at night"
  ],
@@ -33,14 +33,19 @@
    "summary": "Sami plays daily in the alley and dreams of the big stadium. His shot breaks a neighbour's window; his father tells him football won't feed him and to forget the dream. Sad night in the rain. On a wall he finds a poster: player trials for 'نادي المدينة', ages 16-19, Friday at the municipal stadium. 'هذه فرصتي!' Cliffhanger: next episode 'المدرّب العجوز'.",
    "media_id": "17920812996473685",
    "published_date": "2026-12-28"
-  }
- ],
- "plan": [
+  },
   {
    "n": 2,
    "name": "المدرّب العجوز",
-   "idea": "Sami trains alone at dawn on an old dirt pitch and keeps failing at shooting. An old man watching (Abu Khalil) laughs, then shows him one perfect shot. He agrees to train Sami until Friday on one condition: never give up. Cliffhanger: the training is harder than Sami imagined."
-  },
+   "status": "published",
+   "video": "posts/anime/ep02_almudarrib.mp4",
+   "code": "anime/ep02/",
+   "summary": "Dawn on an old dirt pitch: Sami keeps shooting over the bar. An old man laughs ('you kick hard but without your head'), then curls one perfect shot into the top corner. He introduces himself as Abu Khalil and will train Sami until Friday on one condition: never give up. Sami promises. Cliffhanger: the training will be harder than he imagined; next episode 'التدريب'.",
+   "media_id": "18401102545225410",
+   "published_date": "2026-12-30"
+  }
+ ],
+ "plan": [
   {
    "n": 3,
    "name": "التدريب",

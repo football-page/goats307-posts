@@ -7204,5 +7204,13 @@
   "type": "story",
   "description": "Story-only fixtures: PL tonight 30 Dec (Mecca): Fulham v Arsenal 22:30, Aston Villa v Liverpool 23:15, Ipswich v Chelsea 23:15 - Football Web Pages, LiveScore",
   "media_id": "17937288204166066"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "reel",
+  "time": "2026-12-30T18:25+02:00",
+  "file": "posts/anime/ep02_almudarrib.mp4",
+  "description": "Anime episode 2: حلم المهاجم - الحلقة 2: المدرّب العجوز (original fiction series, posts/anime/ep02_almudarrib.mp4)",
+  "media_id": "18401102545225410"
  }
 ]
