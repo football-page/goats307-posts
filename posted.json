@@ -7147,5 +7147,29 @@
   "file": "posts/2026-12-30/reel_roundup_2912.mp4",
   "description": "Nightly round-up reel 29 Dec (Hull 0-5 Leeds, Tottenham 1-1 Brighton, ZED 1-0 Smouha, Tala'ea El Gaish 1-1 Ceramica) - published by Claude at 01:00 fallback, silent (Razi did not post it)",
   "media_id": "18031954208945279"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "story",
+  "description": "Answer Story for Quiz 22: scorer Thierry Henry - Real Madrid 0-1 Arsenal, UCL R16 1st leg, 21 Feb 2006, Bernabeu, 47' (UEFA.com, ESPN)",
+  "media_id": "18322394056303526"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "story",
+  "description": "Story-only Liga Portugal top 3 after MD16: 1 Porto 46, 2 Benfica 43, 3 Sporting 33 (beIN, El Tiempo)",
+  "media_id": "17947103709398254"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "feed",
+  "description": "FT result (from retry queue): Liga Portugal MD16 29 Dec Benfica 3-1 Sporting (Zalazar 5'; Pavlidis 25', Prestianni 34', Lukebakio 90+1') - beIN, PortuGOAL",
+  "media_id": "18080501489502041"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "feed",
+  "description": "FT result (from retry queue): PL MD18 29 Dec Everton 0-0 Man City (Tarkowski cleared Haaland volley off line, Rulli PL debut; City 2nd, 3 pts behind Arsenal with a game more) - mancity.com, Sky Sports. Note: caption says 'رأسية' (header) but it was a volley - Razi to edit caption",
+  "media_id": "18384791068241975"
  }
 ]
