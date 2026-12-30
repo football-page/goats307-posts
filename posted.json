@@ -7271,5 +7271,13 @@
   "file": "posts/2026-12-31/feed_fulham_arsenal_ft.jpg",
   "description": "FT result (from retry queue): PL MD18 30 Dec Fulham 1-2 Arsenal (Bassey 12'; Hincapie 20', Tzolis 41'); Arsenal 6 pts clear of Man City - VAVEL, Arseblog (JustArsenal)",
   "media_id": "18126426853976376"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "reel",
+  "time": "2026-12-31T01:05+02:00",
+  "file": "posts/2026-12-31/reel_roundup_3012.mp4",
+  "description": "Nightly round-up reel (made 31 Dec 00:30, published silent by Claude in 01:00 fallback - Razi did not post): Fulham 1-2 Arsenal, Wydad 1-0 AS FAR, RS Berkane 1-0 FUS Rabat, Al Quwa Al Jawiya 1-0 Al Jolan",
+  "media_id": "18122213510124922"
  }
 ]
