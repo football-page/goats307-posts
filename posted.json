@@ -7247,5 +7247,21 @@
   "description": "FT result (from retry queue): Iraq Stars League R19 30 Dec Al Quwa Al Jawiya 1-0 Al Jolan (Haitham Al-Juwaini 34'), Jawiya 10th 26 pts; also Nawroz 2-1 Erbil - INA, Shafaq",
   "media_id": "18069854369798196",
   "time": "2026-12-30T21:31+02:00"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "story",
+  "time": "2026-12-30T22:07+02:00",
+  "file": "posts/2026-12-30/story_fulham_arsenal_live.jpg",
+  "description": "Live Story: PL Fulham 1-1 Arsenal, first half (~33'): Bassey 12', Hincapie equaliser - Jadwal Live, TNT Sports, VAVEL",
+  "media_id": "17948684391391452"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "reel",
+  "time": "2026-12-30T22:28+02:00",
+  "file": "posts/2026-12-30/reel_wydad_far_ft.mp4",
+  "description": "FT match reel (from retry queue): Botola Pro postponed R8 Moroccan Clasico Wydad 1-0 AS FAR (Silvere Ganvoula 4'), Stade Mohammed V; points omitted (sources inconsistent) - Alyaoum24, Al3omk (Soccerway score)",
+  "media_id": "18108196610670074"
  }
 ]
