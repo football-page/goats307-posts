@@ -7233,5 +7233,19 @@
   "description": "Creative Reel (player stats): Messi vs Mbappe calendar year 2026 to 30.12.2026 - Mbappe 50 goals (Inshorts, Sport.ua); Messi 41 goals, 21 assists, 50 games, 62 G/A (WST, 442 Perfil, ESPN goals), 30 Inter Miami + 11 Argentina, 8 WC goals",
   "media_id": "17897061483457481",
   "time": "2026-12-30T20:26+02:00"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "story",
+  "description": "Story-only Iraq Stars League table after R19 (30 Dec): Nawroz 3rd 32 pts, Erbil 6th 28, Al Jolan 9th 27 - INA, Shafaq",
+  "media_id": "18098727872497164",
+  "time": "2026-12-30T21:30+02:00"
+ },
+ {
+  "date": "2026-12-30",
+  "type": "feed",
+  "description": "FT result (from retry queue): Iraq Stars League R19 30 Dec Al Quwa Al Jawiya 1-0 Al Jolan (Haitham Al-Juwaini 34'), Jawiya 10th 26 pts; also Nawroz 2-1 Erbil - INA, Shafaq",
+  "media_id": "18069854369798196",
+  "time": "2026-12-30T21:31+02:00"
  }
 ]
