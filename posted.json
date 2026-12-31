@@ -7389,5 +7389,19 @@
   "description": "FT result (from retry queue): Roshn Saudi League R17 31 Dec Al Ittihad 2-2 Al Taawoun (En-Nesyri 29', Sharahili 88'; Hamdallah 57', Mohammed Al-Aqel 90+3'); Ittihad 5th 34 pts, Taawoun 15th 13 pts - Al Arabiya, Dora (+Al Mashhad)",
   "media_id": "18059615927593508",
   "time": "2026-12-31T22:12+02:00"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "description": "Story-only fixture: Egypt Cup R16 Al Ahly v Petrojet Fri 1 Jan 2027 18:00 Mecca (17:00 Cairo), Al Salam Stadium; winner meets Arab Contractors in QF - Masrawy, Youm7",
+  "file": "posts/2026-12-31/story_ahly_petrojet_cup.jpg",
+  "media_id": "18134765110882521"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "feed",
+  "description": "Official: Real Madrid agreement with Man Utd for JJ Gabriel (16, England youth international), joins Madrid youth academy; contract length/fee omitted (single source) - USA Today, YSScores (+Football Today)",
+  "file": "posts/2026-12-31/feed_jj_gabriel_madrid.jpg",
+  "media_id": "18124022267470061"
  }
 ]
