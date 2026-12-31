@@ -7342,5 +7342,21 @@
   "type": "feed",
   "description": "FT result: Egypt Cup R16 31 Dec Zamalek 0-1 Al-Sharqiya Enppi (Saif El-Khashab header, 2nd half); Zamalek eliminated, Enppi to QF - Yallakora, Masrawy (+Flashscore, Koraplus)",
   "media_id": "18295935022289493"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "time": "2026-12-31T18:20+02:00",
+  "file": "posts/2026-12-31/story_ettifaq_fayha_ft.jpg",
+  "description": "Story-only FT (from retry queue): Roshn Saudi League R17 Al Ettifaq 2-1 Al Fayha (Larsson 3', Musa Dembele 56'; Fashion Sakala 90+1'), Dammam; Muskera red card omitted (single source) - Ajel, Ahwal (SPA)",
+  "media_id": "18000939966026078"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "feed",
+  "time": "2026-12-31T18:21+02:00",
+  "file": "posts/2026-12-31/feed_pyramids_ahlybank_ft.jpg",
+  "description": "FT result (from retry queue): Egypt Cup R16 Pyramids 1-0 Al Ahly Bank aet (0-0 after 90; Ahmed Abdel-Qader pen in extra time, minute 94/95 disputed so omitted; Nazir Ben Bouali (Pyramids) red 103'); Pyramids face Al Masry in QF - Cairo24, Vetogate (+FotMob, Masrawy)",
+  "media_id": "18664473520027163"
  }
 ]
