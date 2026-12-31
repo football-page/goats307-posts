@@ -240,5 +240,15 @@
   "status": "answered",
   "media_id": "18193007428420370",
   "answer_story_media_id": "18322394056303526"
+ },
+ {
+  "date": "2026-12-31",
+  "spec": "quizzes/quiz_23_vanpersie_spain_2014.json",
+  "video": "posts/2026-12-31/quiz_23.mp4",
+  "goal": "Robin van Persie 44th-minute diving header: Daley Blind's long ball (~40 yards) from the left near halfway, full-length looping header over Iker Casillas who was off his line, equaliser for 1-1; FIFA World Cup 2014 Group B, 13 Jun 2014, Arena Fonte Nova, Salvador; Spain 1-5 Netherlands",
+  "answer": "روبن فان بيرسي",
+  "answer_sources": "ESPN report 383301 (13 Jun 2014, 1-5, Van Persie 44' & 72', Blind 40-yard pass, looping header over Casillas), Sky Sports report 305744 (Group B, Blind cross, header over keeper to level), FIFA.com #WorldCupAtHome (13 Jun 2014, Arena Fonte Nova, Salvador), theScore 'Anatomy of a Classic Goal'",
+  "status": "published",
+  "media_id": "18127186534950014"
  }
 ]

@@ -7358,5 +7358,29 @@
   "file": "posts/2026-12-31/feed_pyramids_ahlybank_ft.jpg",
   "description": "FT result (from retry queue): Egypt Cup R16 Pyramids 1-0 Al Ahly Bank aet (0-0 after 90; Ahmed Abdel-Qader pen in extra time, minute 94/95 disputed so omitted; Nazir Ben Bouali (Pyramids) red 103'); Pyramids face Al Masry in QF - Cairo24, Vetogate (+FotMob, Masrawy)",
   "media_id": "18664473520027163"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "time": "2026-12-31T20:20+02:00",
+  "file": "posts/2026-12-31/story_kholood_hazem_ft.jpg",
+  "description": "Story-only FT (from retry queue): Roshn Saudi League R17 Al Kholood 1-3 Al Hazem (Acolatse 33', Pululu 60' pen, Sayoud 88'; Coba da Costa 70' pen); Al Hazem 16 pts, 11th - Sabq, Vetogate (+Jadwal Live, Slaati)",
+  "media_id": "18121141046035272"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "time": "2026-12-31T20:21+02:00",
+  "file": "posts/2026-12-31/story_riyadh_derby_predict.jpg",
+  "description": "Story-only prediction question: who wins Riyadh derby Al Nassr v Al Hilal, R17, Fri 1 Jan 2027 19:30 Mecca (no odds)",
+  "media_id": "18295639741293085"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "reel",
+  "time": "2026-12-31T20:22+02:00",
+  "file": "posts/2026-12-31/quiz_23.mp4",
+  "description": "Creative Reel (goal quiz 23): who scored this goal? - Van Persie diving header, Spain 1-5 Netherlands, WC 2014 group B, 13 Jun 2014 (answer story due 1 Jan)",
+  "media_id": "18127186534950014"
  }
 ]
