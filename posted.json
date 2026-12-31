@@ -7315,5 +7315,19 @@
   "file": "posts/2026-12-31/story_riyadh_derby_summit.jpg",
   "description": "Story-only derby summit card: Roshn Saudi League R17 Al Nassr v Al Hilal Fri 1 Jan 2027 19:30 Mecca, Al-Awwal Park; Al Hilal 1st 43 pts, Al Nassr 2nd 40 after 16 games - Sofascore, WST, YSscores",
   "media_id": "17919503889570987"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "file": "posts/2026-12-31/story_barca_derby_absences.jpg",
+  "description": "Story-only news: De Jong (left calf) and Christensen (muscle) ruled out of Espanyol v Barcelona derby, LaLiga MD18 Sat 2 Jan 2027 23:00 Mecca (RCDE Stadium); Lamine Yamal back in group training - Forbes, AS-Goal (+365Scores for time, Yahoo/Barca Universal for Yamal)",
+  "media_id": "18448926238178769"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "feed",
+  "file": "posts/2026-12-31/feed_courtois_injury.jpg",
+  "description": "Courtois right-ankle injury in Real Madrid open training at Alfredo Di Stefano 31 Dec, club medical report; doubtful for Getafe Sun 3 Jan (Bernabeu); 3-week estimate (The Athletic) omitted as not official - Madrid Universal, Asharq Sports (+Youm7, Goal)",
+  "media_id": "18023505365746755"
  }
 ]
