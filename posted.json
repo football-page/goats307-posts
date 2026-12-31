@@ -7279,5 +7279,17 @@
   "file": "posts/2026-12-31/reel_roundup_3012.mp4",
   "description": "Nightly round-up reel (made 31 Dec 00:30, published silent by Claude in 01:00 fallback - Razi did not post): Fulham 1-2 Arsenal, Wydad 1-0 AS FAR, RS Berkane 1-0 FUS Rabat, Al Quwa Al Jawiya 1-0 Al Jolan",
   "media_id": "18122213510124922"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "description": "Story-only fixtures: Roshn Saudi League R17 today Thu 31 Dec (Mecca): 16:10 Al Ettifaq v Al Fayha, 18:10 Al Kholood v Al Hazem, 20:00 Al Ittihad v Al Taawoun - ESPN, LiveScore (posts/2026-12-31/story_saudi_r17_today.jpg)",
+  "media_id": "18111021233402761"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "feed",
+  "description": "FT result (from retry queue): PL MD18 30 Dec Aston Villa 2-5 Liverpool (Torres 21', McGinn 26' pen; Nyoni 45+, Mac Allister 62', Chiesa 71', Koumas 87', Wirtz 89'); Mings red 40'; Wirtz goal + 2 assists - Fox Sports, theScore (posts/2026-12-31/feed_villa_liverpool_ft.jpg)",
+  "media_id": "18041252660897141"
  }
 ]
