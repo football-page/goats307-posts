@@ -7291,5 +7291,21 @@
   "type": "feed",
   "description": "FT result (from retry queue): PL MD18 30 Dec Aston Villa 2-5 Liverpool (Torres 21', McGinn 26' pen; Nyoni 45+, Mac Allister 62', Chiesa 71', Koumas 87', Wirtz 89'); Mings red 40'; Wirtz goal + 2 assists - Fox Sports, theScore (posts/2026-12-31/feed_villa_liverpool_ft.jpg)",
   "media_id": "18041252660897141"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "story",
+  "time": "2026-12-31T13:20+02:00",
+  "file": "posts/2026-12-31/story_pl_table_md18.jpg",
+  "description": "Story-only PL table top after MD18 (incl. 30 Dec): Arsenal 41, Man City 35, Brighton 34, Liverpool 33, Leeds 30, Chelsea 29 - Sports Mole, PLNorge (+30 Dec results)",
+  "media_id": "18429824023157223"
+ },
+ {
+  "date": "2026-12-31",
+  "type": "feed",
+  "time": "2026-12-31T13:21+02:00",
+  "file": "posts/2026-12-31/feed_ipswich_chelsea_ft.jpg",
+  "description": "FT result (from retry queue): PL MD18 30 Dec Ipswich 0-4 Chelsea (Caicedo 37', 50'; Rogers 78'; Joao Pedro 83'); Chelsea 13 shots on target - Goal, Gulf News (AFP)",
+  "media_id": "18128719829290558"
  }
 ]
