@@ -7535,5 +7535,22 @@
   "description": "Story-only fixtures list Sat 2 Jan 2027 (Mecca): Brighton v Man Utd 15:30, Arsenal v Ipswich 18:00, Liverpool v Coventry 18:00, Espanyol v Barcelona 23:00 - Football Web Pages, EnterpriseAM",
   "media_id": "18136039000951197",
   "time": "2027-01-01T23:12+02:00"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "feed",
+  "time": "2027-01-02T00:25+02:00",
+  "file": "posts/2027-01-02/feed_leeds_everton_ft.jpg",
+  "description": "FT result: PL MD19 (1 Jan) Leeds 3-1 Everton, Elland Road (Okafor 9', Longstaff 24', Calvert-Lewin 45'; Alcaraz 80'); Leeds 33 pts - ESPN, beIN Sports",
+  "media_id": "18140301850775960"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "reel",
+  "time": "2027-01-02T00:20+02:00",
+  "file": "posts/2027-01-02/reel_roundup_0101.mp4",
+  "description": "Nightly round-up reel (made 2 Jan 00:20, waiting_for_razi, NOT yet published): Al Nassr 0-1 Al Hilal, Leeds 3-1 Everton, NEOM 2-2 Al Ahli, Al Ahly 2-0 Petrojet aet, Abha 2-0 Al Fateh",
+  "media_id": null,
+  "status": "waiting_for_razi"
  }
 ]
