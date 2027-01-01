@@ -43,14 +43,19 @@
    "summary": "Dawn on an old dirt pitch: Sami keeps shooting over the bar. An old man laughs ('you kick hard but without your head'), then curls one perfect shot into the top corner. He introduces himself as Abu Khalil and will train Sami until Friday on one condition: never give up. Sami promises. Cliffhanger: the training will be harder than he imagined; next episode 'التدريب'.",
    "media_id": "18401102545225410",
    "published_date": "2026-12-30"
-  }
- ],
- "plan": [
+  },
   {
    "n": 3,
    "name": "التدريب",
-   "idea": "Training montage: running at sunrise, sand bags, cones, juggling counter climbing. Sami secretly trains after school; his father almost catches him. Abu Khalil reveals the scar on his knee. Cliffhanger: the father finds Sami's football boots hidden under the bed."
-  },
+   "status": "published",
+   "video": "posts/anime/ep03_altadrib.mp4",
+   "code": "anime/ep03/",
+   "summary": "Training montage at the dirt pitch: dawn runs with sand bags on the ankles, cone dribbling drill, juggling counter climbs to 50. Abu Khalil shows the knee scar that ended his career at 20: 'train your mind before your feet'. Evening: Sami sneaks home late, father asks where he was, Sami lies that he was studying at a friend's. Cliffhanger: next morning the father finds football boots hidden under the bed; next episode 'السر'.",
+   "media_id": "18126208744978072",
+   "published_date": "2027-01-01"
+  }
+ ],
+ "plan": [
   {
    "n": 4,
    "name": "السر",
