@@ -7543,5 +7543,13 @@
   "file": "posts/2027-01-02/feed_leeds_everton_ft.jpg",
   "description": "FT result: PL MD19 (1 Jan) Leeds 3-1 Everton, Elland Road (Okafor 9', Longstaff 24', Calvert-Lewin 45'; Alcaraz 80'); Leeds 33 pts - ESPN, beIN Sports",
   "media_id": "18140301850775960"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "reel",
+  "time": "2027-01-02T01:05+02:00",
+  "file": "posts/2027-01-02/reel_roundup_0101.mp4",
+  "description": "Nightly round-up reel (published by Claude at 01:00 fallback, silent; made 02.01 00:20): Al Nassr 0-1 Al Hilal, Leeds 3-1 Everton, NEOM 2-2 Al Ahli, Al Ahly 2-0 Petrojet (Egypt Cup, AET), Abha 2-0 Al Fateh",
+  "media_id": "17934938277438894"
  }
 ]
