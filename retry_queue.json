@@ -1,16 +1,16 @@
 [
  {
   "date": "2027-01-01",
-  "item": "NEOM v Al Ahli, Roshn League R17 (KO 17:00 Mecca, Tabuk) - live/FT score",
-  "kind": "live",
-  "reason": "All live pages (FotMob, Sofascore, Fox Sports, LiveScores) returned pre-kick-off cached copies; score could not be confirmed; 18:00 run: LiveScore 2-2 at 70' (Galeno 9', Kinteh OG 45+1', Galeno 49', Masouras 67'), FilGoal sidebar 2-2 'انتهت' - only one source shows full-time, scorers only on one source",
+  "item": "Al Ahly v Petrojet, Egypt Cup R16 (KO 18:00 Mecca) - result",
+  "kind": "result",
+  "reason": "Match just kicked off at 17:00 Hebron; no live source updated yet; 18:00 run: still 0-0 at half-time in Roayah/Masrawy, no second-half update found; 19:00 run: Vetogate 0-0 at 75', Roayah 0-0 at HT, no full-time report found yet",
   "added_at": "2027-01-01T17:20+02:00"
  },
  {
   "date": "2027-01-01",
-  "item": "Al Ahly v Petrojet, Egypt Cup R16 (KO 18:00 Mecca) - result",
-  "kind": "result",
-  "reason": "Match just kicked off at 17:00 Hebron; no live source updated yet; 18:00 run: still 0-0 at half-time in Roayah/Masrawy, no second-half update found",
-  "added_at": "2027-01-01T17:20+02:00"
+  "item": "Al Nassr v Al Hilal, Roshn League R17 Riyadh derby (KO 19:30 Mecca) - live/FT score",
+  "kind": "live",
+  "reason": "19:00 run: only Dongqiudi shows live (Al Hilal 1-0 up at 31', scorer unclear); VAVEL/LiveScore/FotMob copies pre-match or wrong match - live Story skipped",
+  "added_at": "2027-01-01T19:15+02:00"
  }
 ]
