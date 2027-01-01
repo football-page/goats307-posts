@@ -7504,5 +7504,21 @@
   "description": "Creative Reel (player stats): Kane vs Toney calendar 2026 to 31.12.2026 - Kane 56 goals in 57 (41 Bayern + 15 England), Toney 53 (Al Ahli/England) 2nd worldwide; top 4: Kane 56, Toney 53, Mbappe 50, Beljo 50 - beIN SPORTS, Ballon d'Or, foot.mundo, 1news.az",
   "media_id": "17990809175928964",
   "time": "2027-01-01T20:16+02:00"
+ },
+ {
+  "date": "2027-01-01",
+  "type": "story",
+  "time": "2027-01-01T21:10+02:00",
+  "file": "posts/2027-01-01/story_espanyol_barca_predict.jpg",
+  "description": "Story-only prediction question: who wins Catalan derby Espanyol v Barcelona, LaLiga MD18, Sat 2 Jan 2027 23:00 Mecca (no odds) - Forbes, AS-Goal",
+  "media_id": "18159647314555668"
+ },
+ {
+  "date": "2027-01-01",
+  "type": "feed",
+  "time": "2027-01-01T21:11+02:00",
+  "file": "posts/2027-01-01/feed_riyadh_derby_ft.jpg",
+  "description": "FT result (from retry queue): Roshn League R17 Riyadh derby Al Nassr 0-1 Al Hilal (Sultan Mandash 29', assist Summerville), Al-Awwal Park; Al Hilal 46 pts 1st, Al Nassr 40 2nd, gap 6; Gharib red card omitted (sources disagree: Ajel red, Almashhad overturned by VAR) - Ajel, YSScores (+Al-Ain, Almashhad)",
+  "media_id": "18433927351157240"
  }
 ]
