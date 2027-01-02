@@ -7591,5 +7591,21 @@
   "type": "feed",
   "description": "Real Madrid: Endrick broken left foot in training (official medical report 31 Dec), needs surgery, out ~3-5 months; Real Madrid v Getafe Sun 3 Jan, Bernabeu; metatarsal number and injury date omitted (sources differ) - Football Espana, Yahoo/OneFootball (+Africasoccer) (posts/2027-01-02/feed_endrick_fracture.jpg)",
   "media_id": "17973302436215064"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "time": "2027-01-02T15:15+02:00",
+  "file": "posts/2027-01-02/story_liverpool_coventry_kickoff.jpg",
+  "description": "Story-only kick-off card: PL MD19 Liverpool v Coventry Sat 2 Jan 2027 18:00 Mecca (15:00 GMT), Anfield; Liverpool coming off 5-2 win v Aston Villa; Van Dijk doubt, Ekitike and Endo out - Sports Mole, Khel Now",
+  "media_id": "18122739992028685"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "feed",
+  "time": "2027-01-02T15:16+02:00",
+  "file": "posts/2027-01-02/feed_benitez_ipswich.jpg",
+  "description": "Official: Rafa Benitez appointed Ipswich manager (2 Jan 2027), contract to 2029, replaces Gary O'Neil (sacked Dec); Ipswich bottom, winless in 12 PL games; interim Sone Aluko v Arsenal today; first game v Coventry Wed - Sky Sports, The Athletic (via RealGM), Yahoo",
+  "media_id": "18672959074003545"
  }
 ]
