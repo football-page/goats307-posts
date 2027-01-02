@@ -1,1 +1,16 @@
-[]
+[
+ {
+  "date": "2027-01-02",
+  "item": "Roshn League R17 Al Diriyah v Al Shabab - shown as postponed (FotMob only)",
+  "kind": "news",
+  "reason": "postponement seen in one source only; second source needed",
+  "added_at": "2027-01-02T19:25+02:00"
+ },
+ {
+  "date": "2027-01-02",
+  "item": "Roshn League R17 Al Faisaly v Al Riyadh result and Al Qadsiah v Al Khaleej status",
+  "kind": "result",
+  "reason": "source pages failed/needed permission; no two sources",
+  "added_at": "2027-01-02T19:25+02:00"
+ }
+]
