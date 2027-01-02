@@ -251,5 +251,15 @@
   "status": "answered",
   "media_id": "18127186534950014",
   "answer_story_media_id": "18141279976675120"
+ },
+ {
+  "date": "2027-01-02",
+  "spec": "quizzes/quiz_24_james_uruguay_2014.json",
+  "video": "posts/2027-01-02/quiz_24.mp4",
+  "goal": "James Rodriguez 28th-minute goal: Abel Aguilar header, chest control ~22-30 yards out, left-foot volley on the turn in off the underside of the crossbar past Fernando Muslera; FIFA World Cup 2014 round of 16, 28 Jun 2014, Maracana, Rio de Janeiro; Colombia 2-0 Uruguay (James 28', 50')",
+  "answer": "خاميس رودريغيز",
+  "answer_sources": "Sky Sports report 316791 (2-0, James 28' & 50', Aguilar header, chest 22 yards, left-foot volley in off bar over Muslera), Irish Times 28 Jun 2014 (Aguilar looped header, in off underside of crossbar), FourFourTwo 28 Jun 2014 (chest control, left-foot volley, in off underside of crossbar)",
+  "status": "published",
+  "media_id": "17982578702938003"
  }
 ]

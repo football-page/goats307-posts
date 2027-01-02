@@ -7655,5 +7655,37 @@
   "description": "FT result: PL MD19 Liverpool 2-1 Coventry, Anfield (Torp 42' C; Liverpool 2nd-half equaliser, scorer/minute disputed so omitted; Mac Allister stoppage-time winner from corner) - Sky Sports, theScore (+Anfield Index, SSBCrack) (posts/2027-01-02/feed_liverpool_coventry_ft.jpg)",
   "media_id": "18133804918849895",
   "time": "2027-01-02T19:20+02:00"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "time": "2027-01-02T20:25+02:00",
+  "file": "posts/2027-01-02/story_arsenal_ipswich_ft.jpg",
+  "description": "Story-only result: PL MD19 Arsenal 2-0 Ipswich, Emirates (Odegaard both goals, 2nd half; minutes omitted, sources differ on 2nd); Arsenal 7 pts clear at top, Ipswich bottom - Sky Sports, Flashscore",
+  "media_id": "18122256287122911"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "time": "2027-01-02T20:25+02:00",
+  "file": "posts/2027-01-02/story_faisaly_riyadh_ft.jpg",
+  "description": "Story-only result (from retry queue): Roshn League R17 Al Faisaly 3-1 Al Riyadh (Bongonda 10'); Al Faisaly 11th 17 pts, Al Riyadh 16th 13 pts - Ajel, Al Weeam",
+  "media_id": "18159282067550772"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "time": "2027-01-02T20:26+02:00",
+  "file": "posts/2027-01-02/story_roshn_postponed.jpg",
+  "description": "Story-only news (from retry queue): Saudi Pro League officially postponed R17 Al Diriyah v Al Shabab and Al Qadsiah v Al Khaleej (2 Jan) as a precaution over current developments in the region; new dates later - Okaz, Al Mashhad",
+  "media_id": "18409775737201231"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "reel",
+  "time": "2027-01-02T20:28+02:00",
+  "file": "posts/2027-01-02/quiz_24.mp4",
+  "description": "Creative Reel (goal quiz 24): who scored this goal? James Rodriguez chest-and-volley v Uruguay, WC 2014 R16, 28 Jun 2014, Maracana, Colombia 2-0 Uruguay",
+  "media_id": "17982578702938003"
  }
 ]
