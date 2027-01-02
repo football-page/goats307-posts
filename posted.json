@@ -7607,5 +7607,19 @@
   "file": "posts/2027-01-02/feed_benitez_ipswich.jpg",
   "description": "Official: Rafa Benitez appointed Ipswich manager (2 Jan 2027), contract to 2029, replaces Gary O'Neil (sacked Dec); Ipswich bottom, winless in 12 PL games; interim Sone Aluko v Arsenal today; first game v Coventry Wed - Sky Sports, The Athletic (via RealGM), Yahoo",
   "media_id": "18672959074003545"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "description": "Story-only result: Serie A MD17 Cagliari 2-1 Genoa, Unipol Domus (Sow 24' G; Sugamele 28', 47'); Cagliari 11th 20 pts, Genoa 14th 17 pts - ESPN, Football Italia",
+  "media_id": "18083726435430792",
+  "time": "2027-01-02T16:10+02:00"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "feed",
+  "description": "FT result (from retry queue): PL MD19 Brighton 4-2 Man Utd, Amex (De Cuyper 9', Hinshelwood 49', Gomez 69', Gross late; Struijk OG 47', Mbeumo 50') - The Independent live blog, TNT Sports, Red Devil Armada",
+  "media_id": "18156279049556587",
+  "time": "2027-01-02T16:50+02:00"
  }
 ]
