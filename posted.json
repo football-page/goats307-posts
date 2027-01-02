@@ -7621,5 +7621,11 @@
   "description": "FT result (from retry queue): PL MD19 Brighton 4-2 Man Utd, Amex (De Cuyper 9', Hinshelwood 49', Gomez 69', Gross late; Struijk OG 47', Mbeumo 50') - The Independent live blog, TNT Sports, Red Devil Armada",
   "media_id": "18156279049556587",
   "time": "2027-01-02T16:50+02:00"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "description": "Story-only result: LaLiga MD18 Rayo Vallecano 1-2 Atletico Madrid, Vallecas (Alvarez 21', Alvaro Garcia 45' R, Giuliano Simeone 68') - EFE/Infobae, El Debate (score also Sky Sports)",
+  "media_id": "17913102900671690"
  }
 ]
