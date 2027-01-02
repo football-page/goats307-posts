@@ -7627,5 +7627,19 @@
   "type": "story",
   "description": "Story-only result: LaLiga MD18 Rayo Vallecano 1-2 Atletico Madrid, Vallecas (Alvarez 21', Alvaro Garcia 45' R, Giuliano Simeone 68') - EFE/Infobae, El Debate (score also Sky Sports)",
   "media_id": "17913102900671690"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "description": "Story-only result (from retry queue): Serie A MD17 Torino 2-1 Venezia, Olimpico Grande Torino (Casadei 7', Kike Perez 29' V, Che Adams 86') - Sofascore, Football Italia",
+  "media_id": "17985784695170587",
+  "time": "2027-01-02T18:20+02:00"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "feed",
+  "description": "FT result: Serie A MD17 Fiorentina 5-2 Lazio, Franchi - leaders Lazio's first league defeat; Pellegrino 5', 49', Gnonto 12', Ndour 64' (+Mandas OG 53' per Italpress/Football Italia); Lazio: Frattesi 24', Taylor pen late - Football Italia, Italpress, Il Fatto Quotidiano",
+  "media_id": "18115522354942123",
+  "time": "2027-01-02T18:21+02:00"
  }
 ]
