@@ -7563,5 +7563,21 @@
   "type": "feed",
   "description": "Today's match card: LaLiga MD18 Catalan derby Espanyol v Barcelona Sat 2 Jan 2027 23:00 Mecca (21:00 Spain), RCDE Stadium Cornella; Barca leaders; TV and points omitted (not confirmed by two sources) - ESPN MX, Libero (posts/2027-01-02/feed_espanyol_barca_today.jpg)",
   "media_id": "18127494634948759"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "story",
+  "time": "2027-01-02T13:15+02:00",
+  "file": "posts/2027-01-02/story_laliga_table_md17.jpg",
+  "description": "Story-only LaLiga table top 5 before MD18: Barcelona 51, Real Madrid 43, Atletico 38, Betis 31, Sevilla 29 - 101GreatGoals, LaLiga Update",
+  "media_id": "18157601833555356"
+ },
+ {
+  "date": "2027-01-02",
+  "type": "feed",
+  "time": "2027-01-02T13:16+02:00",
+  "file": "posts/2027-01-02/feed_yamal_fit_derby.jpg",
+  "description": "Barca news: Flick says Lamine Yamal able to start v Espanyol (minutes unknown) after ~1 month out (injury in 2-1 win v Atletico, 2 Dec); Gerard Martin suspended; De Jong, Christensen out - ESPN, SI (+AFP/Daily Star)",
+  "media_id": "18230034166355418"
  }
 ]
